@@ -1,0 +1,297 @@
+fileFormatVersion: 2
+guid: b9b39c26fc7c7c04694c538cce0d6d5a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6843336479233372957
+    second: Dengshe_NEW_14_Knockback_0
+  - first:
+      213: -4896864674600236948
+    second: Dengshe_NEW_14_Knockback_1
+  - first:
+      213: -7179913731141724647
+    second: Dengshe_NEW_14_Knockback_2
+  - first:
+      213: -3283460140546785266
+    second: Dengshe_NEW_14_Knockback_3
+  - first:
+      213: 1892332597709034618
+    second: Dengshe_NEW_14_Knockback_4
+  - first:
+      213: 5726042038840183662
+    second: Dengshe_NEW_14_Knockback_5
+  - first:
+      213: 6491643468866404984
+    second: Dengshe_NEW_14_Knockback_01
+  - first:
+      213: -7746649373093570151
+    second: Dengshe_NEW_14_Knockback_02
+  - first:
+      213: 2573199726838488438
+    second: Dengshe_NEW_14_Knockback_03
+  - first:
+      213: -1623172776052663637
+    second: Dengshe_NEW_14_Knockback_04
+  - first:
+      213: -6540812002640231107
+    second: Dengshe_NEW_14_Knockback_05
+  - first:
+      213: 8662631650702983294
+    second: Dengshe_NEW_14_Knockback_06
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_14_Knockback_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872444a3753f61a50800000000000000
+      internalID: 6491643468866404984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_14_Knockback_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999514d407f5e7490800000000000000
+      internalID: -7746649373093570151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_14_Knockback_03
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d1756a487d5b320800000000000000
+      internalID: 2573199726838488438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_14_Knockback_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baadb4ac5f45979e0800000000000000
+      internalID: -1623172776052663637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_14_Knockback_05
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d358408632e5a35a0800000000000000
+      internalID: -6540812002640231107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_14_Knockback_06
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e700538f699d73870800000000000000
+      internalID: 8662631650702983294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_14_Knockback_0: 6843336479233372957
+      Dengshe_NEW_14_Knockback_01: 6491643468866404984
+      Dengshe_NEW_14_Knockback_02: -7746649373093570151
+      Dengshe_NEW_14_Knockback_03: 2573199726838488438
+      Dengshe_NEW_14_Knockback_04: -1623172776052663637
+      Dengshe_NEW_14_Knockback_05: -6540812002640231107
+      Dengshe_NEW_14_Knockback_06: 8662631650702983294
+      Dengshe_NEW_14_Knockback_1: -4896864674600236948
+      Dengshe_NEW_14_Knockback_2: -7179913731141724647
+      Dengshe_NEW_14_Knockback_3: -3283460140546785266
+      Dengshe_NEW_14_Knockback_4: 1892332597709034618
+      Dengshe_NEW_14_Knockback_5: 5726042038840183662
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

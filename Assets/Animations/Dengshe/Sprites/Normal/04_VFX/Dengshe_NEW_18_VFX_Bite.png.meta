@@ -1,0 +1,401 @@
+fileFormatVersion: 2
+guid: 80efa73925cab3847a7862df1532b854
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5973769293345016143
+    second: Dengshe_NEW_18_VFX_Bite_0
+  - first:
+      213: 2290686218352218781
+    second: Dengshe_NEW_18_VFX_Bite_1
+  - first:
+      213: -2882987776520002279
+    second: Dengshe_NEW_18_VFX_Bite_2
+  - first:
+      213: 2170655594597545663
+    second: Dengshe_NEW_18_VFX_Bite_3
+  - first:
+      213: 5505176640980904513
+    second: Dengshe_NEW_18_VFX_Bite_4
+  - first:
+      213: -1933405660799360023
+    second: Dengshe_NEW_18_VFX_Bite_5
+  - first:
+      213: -3400851588864464131
+    second: Dengshe_NEW_18_VFX_Bite_6
+  - first:
+      213: -121061534396592846
+    second: Dengshe_NEW_18_VFX_Bite_7
+  - first:
+      213: 6888113065533603931
+    second: Dengshe_NEW_18_VFX_Bite_8
+  - first:
+      213: -6596114476100412153
+    second: Dengshe_NEW_18_VFX_Bite_9
+  - first:
+      213: -4305655721298206771
+    second: Dengshe_NEW_18_VFX_Bite_10
+  - first:
+      213: 7611553182959739604
+    second: Dengshe_NEW_18_VFX_Bite_11
+  - first:
+      213: 4195470872154536869
+    second: Dengshe_NEW_18_VFX_Bite_12
+  - first:
+      213: 7061504555343186940
+    second: Dengshe_NEW_18_VFX_Bite_13
+  - first:
+      213: -8226122992504538231
+    second: Dengshe_NEW_18_VFX_Bite_14
+  - first:
+      213: 8515627937139886232
+    second: Dengshe_NEW_18_VFX_Bite_15
+  - first:
+      213: 7802063685864497778
+    second: Dengshe_NEW_18_VFX_Bite_16
+  - first:
+      213: -6987418377549793444
+    second: Dengshe_NEW_18_VFX_Bite_17
+  - first:
+      213: 1594398451228810653
+    second: Dengshe_NEW_18_VFX_Bite_18
+  - first:
+      213: 7105937639393717724
+    second: Dengshe_NEW_18_VFX_Bite_01
+  - first:
+      213: -2750395549976625188
+    second: Dengshe_NEW_18_VFX_Bite_02
+  - first:
+      213: 2040097623742181433
+    second: Dengshe_NEW_18_VFX_Bite_03
+  - first:
+      213: -4603292461950162437
+    second: Dengshe_NEW_18_VFX_Bite_04
+  - first:
+      213: 1310090715989349133
+    second: Dengshe_NEW_18_VFX_Bite_05
+  - first:
+      213: -7044667801735454676
+    second: Dengshe_NEW_18_VFX_Bite_06
+  - first:
+      213: -5278190770031825421
+    second: Dengshe_NEW_18_VFX_Bite_07
+  - first:
+      213: -2210226530752371672
+    second: Dengshe_NEW_18_VFX_Bite_08
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_18_VFX_Bite_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdde32852ac5d9260800000000000000
+      internalID: 7105937639393717724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_18_VFX_Bite_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdff3dbc1d1a4d9d0800000000000000
+      internalID: -2750395549976625188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_18_VFX_Bite_03
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930754adaf1ef4c10800000000000000
+      internalID: 2040097623742181433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_18_VFX_Bite_04
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf92a3825e1dd10c0800000000000000
+      internalID: -4603292461950162437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_18_VFX_Bite_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d031516a0906e2210800000000000000
+      internalID: 1310090715989349133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_18_VFX_Bite_06
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c202de465ff4c3e90800000000000000
+      internalID: -7044667801735454676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_18_VFX_Bite_07
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fde18fa57910c6b0800000000000000
+      internalID: -5278190770031825421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_18_VFX_Bite_08
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8246c593ea2b351e0800000000000000
+      internalID: -2210226530752371672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_18_VFX_Bite_0: 5973769293345016143
+      Dengshe_NEW_18_VFX_Bite_01: 7105937639393717724
+      Dengshe_NEW_18_VFX_Bite_02: -2750395549976625188
+      Dengshe_NEW_18_VFX_Bite_03: 2040097623742181433
+      Dengshe_NEW_18_VFX_Bite_04: -4603292461950162437
+      Dengshe_NEW_18_VFX_Bite_05: 1310090715989349133
+      Dengshe_NEW_18_VFX_Bite_06: -7044667801735454676
+      Dengshe_NEW_18_VFX_Bite_07: -5278190770031825421
+      Dengshe_NEW_18_VFX_Bite_08: -2210226530752371672
+      Dengshe_NEW_18_VFX_Bite_1: 2290686218352218781
+      Dengshe_NEW_18_VFX_Bite_10: -4305655721298206771
+      Dengshe_NEW_18_VFX_Bite_11: 7611553182959739604
+      Dengshe_NEW_18_VFX_Bite_12: 4195470872154536869
+      Dengshe_NEW_18_VFX_Bite_13: 7061504555343186940
+      Dengshe_NEW_18_VFX_Bite_14: -8226122992504538231
+      Dengshe_NEW_18_VFX_Bite_15: 8515627937139886232
+      Dengshe_NEW_18_VFX_Bite_16: 7802063685864497778
+      Dengshe_NEW_18_VFX_Bite_17: -6987418377549793444
+      Dengshe_NEW_18_VFX_Bite_18: 1594398451228810653
+      Dengshe_NEW_18_VFX_Bite_2: -2882987776520002279
+      Dengshe_NEW_18_VFX_Bite_3: 2170655594597545663
+      Dengshe_NEW_18_VFX_Bite_4: 5505176640980904513
+      Dengshe_NEW_18_VFX_Bite_5: -1933405660799360023
+      Dengshe_NEW_18_VFX_Bite_6: -3400851588864464131
+      Dengshe_NEW_18_VFX_Bite_7: -121061534396592846
+      Dengshe_NEW_18_VFX_Bite_8: 6888113065533603931
+      Dengshe_NEW_18_VFX_Bite_9: -6596114476100412153
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

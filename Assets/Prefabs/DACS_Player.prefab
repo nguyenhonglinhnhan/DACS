@@ -232,7 +232,28 @@ MonoBehaviour:
   combo3Knockback: 8
   airAttackKnockback: 10
   comboResetTime: 0.8
+  airAttackRestoresMana: 0
+  hoverWhenAirAttack: 1
+  airAttackLungeSpeed: 2
   maxHealth: 100
+  maxMana: 100
+  blockManaCostPerSecond: 10
+  combo2ManaCost: 10
+  combo3ManaCost: 10
+  basicAttackManaGain: 10
+  requireHitToRestoreMana: 1
+  currentMana: 0
+  manaFillImage: {fileID: 0}
+  manaText: {fileID: 0}
+  specialManaCost: 30
+  specialAttackDamage: 40
+  specialProjectileSpeed: 12
+  specialProjectileRange: 10
+  specialAttackWindup: 0.2
+  specialAttackSpawnPoint: {fileID: 0}
+  hoverWhenCastInAir: 1
+  autoTarget: 1
+  targetRange: 10
 --- !u!114 &3787007027800651288
 MonoBehaviour:
   m_ObjectHideFlags: 0

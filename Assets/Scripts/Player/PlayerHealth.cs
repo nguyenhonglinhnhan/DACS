@@ -1,4 +1,4 @@
-﻿using System.Collections;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -14,15 +14,20 @@ public class PlayerHealth : MonoBehaviour
 
     private Animator anim;
     private Rigidbody2D rb;
+    private PlayerController playerController;
     private bool isDead;
     private Coroutine fillCoroutine;
     private float animationSpeed = 0.2f; // Tốc độ rút máu mượt
+
+    public bool IsDead => isDead;
+    public float CurrentHP => currentHP;
 
     void Start()
     {
         currentHP = maxHP;
         anim = GetComponent<Animator>();
         rb = GetComponent<Rigidbody2D>();
+        playerController = GetComponent<PlayerController>();
 
         // THẦN CHÚ: Tự động đi lùng sục trong các Object con để tìm Thanh máu và Chữ số
         healthBarFill = GetComponentInChildren<Image>(true);
@@ -35,6 +40,12 @@ public class PlayerHealth : MonoBehaviour
     public void TakeDamage(float damage)
     {
         if (isDead) return;
+
+        if (playerController != null && playerController.IsBlocking)
+        {
+            Debug.Log("Player đỡ được đòn tấn công.");
+            return;
+        }
 
         float previousHP = currentHP;
         currentHP -= damage;

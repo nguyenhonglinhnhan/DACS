@@ -1,0 +1,357 @@
+fileFormatVersion: 2
+guid: c7ac7e533ab84b640aec3733a7f174bf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2278796281339208424
+    second: Dengshe_NEW_07_Attack_LongNha_EnrageRed_0
+  - first:
+      213: 8706243439408729063
+    second: Dengshe_NEW_07_Attack_LongNha_EnrageRed_1
+  - first:
+      213: -5929384665357159339
+    second: Dengshe_NEW_07_Attack_LongNha_EnrageRed_2
+  - first:
+      213: -8020584151501928007
+    second: Dengshe_NEW_07_Attack_LongNha_EnrageRed_3
+  - first:
+      213: -8537540444319308501
+    second: Dengshe_NEW_07_Attack_LongNha_EnrageRed_4
+  - first:
+      213: -8935359255297593553
+    second: Dengshe_NEW_07_Attack_LongNha_EnrageRed_5
+  - first:
+      213: -6512334957091596150
+    second: Dengshe_NEW_07_Attack_LongNha_EnrageRed_6
+  - first:
+      213: 2999162274070782624
+    second: Dengshe_NEW_07_Attack_LongNha_EnrageRed_7
+  - first:
+      213: 971883325342659657
+    second: Dengshe_NEW_07_Attack_LongNha_EnrageRed_01
+  - first:
+      213: -4478192390155597359
+    second: Dengshe_NEW_07_Attack_LongNha_EnrageRed_02
+  - first:
+      213: -1187931130890927817
+    second: Dengshe_NEW_07_Attack_LongNha_EnrageRed_03
+  - first:
+      213: 8145983893361890920
+    second: Dengshe_NEW_07_Attack_LongNha_EnrageRed_04
+  - first:
+      213: -3697455722490319443
+    second: Dengshe_NEW_07_Attack_LongNha_EnrageRed_05
+  - first:
+      213: 8545343552362312111
+    second: Dengshe_NEW_07_Attack_LongNha_EnrageRed_06
+  - first:
+      213: 4427778230800375499
+    second: Dengshe_NEW_07_Attack_LongNha_EnrageRed_07
+  - first:
+      213: 7236747468423942969
+    second: Dengshe_NEW_07_Attack_LongNha_EnrageRed_08
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_07_Attack_LongNha_EnrageRed_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944bc223cb2dc7d00800000000000000
+      internalID: 971883325342659657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_07_Attack_LongNha_EnrageRed_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d90be46fb34ad1c0800000000000000
+      internalID: -4478192390155597359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_07_Attack_LongNha_EnrageRed_03
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7314e9d2eee938fe0800000000000000
+      internalID: -1187931130890927817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_07_Attack_LongNha_EnrageRed_04
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86693e511395c0170800000000000000
+      internalID: 8145983893361890920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_07_Attack_LongNha_EnrageRed_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadaa304c9fffacc0800000000000000
+      internalID: -3697455722490319443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_07_Attack_LongNha_EnrageRed_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1fa3a8fa8279670800000000000000
+      internalID: 8545343552362312111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_07_Attack_LongNha_EnrageRed_07
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce501f67d0a27d30800000000000000
+      internalID: 4427778230800375499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_07_Attack_LongNha_EnrageRed_08
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933dd980b771e6460800000000000000
+      internalID: 7236747468423942969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_07_Attack_LongNha_EnrageRed_0: -2278796281339208424
+      Dengshe_NEW_07_Attack_LongNha_EnrageRed_01: 971883325342659657
+      Dengshe_NEW_07_Attack_LongNha_EnrageRed_02: -4478192390155597359
+      Dengshe_NEW_07_Attack_LongNha_EnrageRed_03: -1187931130890927817
+      Dengshe_NEW_07_Attack_LongNha_EnrageRed_04: 8145983893361890920
+      Dengshe_NEW_07_Attack_LongNha_EnrageRed_05: -3697455722490319443
+      Dengshe_NEW_07_Attack_LongNha_EnrageRed_06: 8545343552362312111
+      Dengshe_NEW_07_Attack_LongNha_EnrageRed_07: 4427778230800375499
+      Dengshe_NEW_07_Attack_LongNha_EnrageRed_08: 7236747468423942969
+      Dengshe_NEW_07_Attack_LongNha_EnrageRed_1: 8706243439408729063
+      Dengshe_NEW_07_Attack_LongNha_EnrageRed_2: -5929384665357159339
+      Dengshe_NEW_07_Attack_LongNha_EnrageRed_3: -8020584151501928007
+      Dengshe_NEW_07_Attack_LongNha_EnrageRed_4: -8537540444319308501
+      Dengshe_NEW_07_Attack_LongNha_EnrageRed_5: -8935359255297593553
+      Dengshe_NEW_07_Attack_LongNha_EnrageRed_6: -6512334957091596150
+      Dengshe_NEW_07_Attack_LongNha_EnrageRed_7: 2999162274070782624
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

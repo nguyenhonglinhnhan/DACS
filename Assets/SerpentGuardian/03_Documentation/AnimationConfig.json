@@ -1,0 +1,5197 @@
+{
+  "character": "SerpentGuardian",
+  "map": "Co dien Dang Xa",
+  "pixelsPerUnitSuggested": 256,
+  "frameSize": [
+    1024,
+    1024
+  ],
+  "order": "top-left row-major",
+  "unityRectOrigin": "bottom-left",
+  "sheets": [
+    {
+      "id": 1,
+      "name": "Idle",
+      "path": "01_Animations/01_Idle.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 2048,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "fpsSuggested": 8,
+      "loop": true,
+      "loopHoldFrames": [],
+      "sourceFile": "Idle.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "scale": 1.7249,
+      "sourceEdgeFrames": [
+        "01(R)",
+        "02(L/R)",
+        "03(L/R)",
+        "04(L/R)",
+        "05(R)",
+        "06(L/R)",
+        "07(L/R)",
+        "08(L/R)"
+      ],
+      "notes": [
+        "Dùng phiên bản màu trầm thứ hai, khôi phục đúng ID ảnh.",
+        "Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "01_Idle_01",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            445,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            155,
+            250,
+            900,
+            993
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "01_Idle_02",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            445,
+            0,
+            899,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            141,
+            247,
+            922,
+            994
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "01_Idle_03",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            899,
+            0,
+            1343,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            146,
+            252,
+            912,
+            994
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "01_Idle_04",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1343,
+            0,
+            1774,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            162,
+            245,
+            905,
+            994
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "01_Idle_05",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            443,
+            458,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            150,
+            250,
+            919,
+            993
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "01_Idle_06",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            458,
+            443,
+            901,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            153,
+            254,
+            917,
+            996
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "01_Idle_07",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            901,
+            443,
+            1343,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            151,
+            259,
+            913,
+            994
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "01_Idle_08",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1343,
+            443,
+            1774,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            151,
+            252,
+            894,
+            994
+          ]
+        }
+      ],
+      "sourceFileId": "file_000000009cac8211820954da31eb890f",
+      "sha256": "8fdbdaba36817b1ebbd85bef230eeb637f16f3b1429ac587f4e6b926fa018057",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 8
+      }
+    },
+    {
+      "id": 2,
+      "name": "Move",
+      "path": "01_Animations/02_Move.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 2048,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "fpsSuggested": 10,
+      "loop": true,
+      "loopHoldFrames": [],
+      "sourceFile": "a_clean_sprite_sheet_game_assets_composition_a.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "scale": 1.7961,
+      "sourceEdgeFrames": [
+        "03(R)",
+        "04(L)"
+      ],
+      "notes": [
+        "Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "02_Move_01",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            443,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            255,
+            250,
+            959,
+            994
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "02_Move_02",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            443,
+            0,
+            886,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            238,
+            268,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "02_Move_03",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            886,
+            0,
+            1322,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            217,
+            329,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "02_Move_04",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1322,
+            0,
+            1774,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            188,
+            394,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "02_Move_05",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            443,
+            447,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            215,
+            387,
+            1000,
+            992
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "02_Move_06",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            447,
+            443,
+            886,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            219,
+            365,
+            1000,
+            992
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "02_Move_07",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            886,
+            443,
+            1335,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            224,
+            315,
+            1000,
+            996
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "02_Move_08",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1335,
+            443,
+            1774,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            232,
+            265,
+            945,
+            994
+          ]
+        }
+      ],
+      "sourceFileId": "file_00000000c7f08211ab6f87c8fdcc96b8",
+      "sha256": "fef88390f9219404562603f823bd00819765363757b74ec4a41ca54d1e465fc3",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 8
+      }
+    },
+    {
+      "id": 3,
+      "name": "Attack",
+      "path": "01_Animations/03_Attack.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 2048,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "fpsSuggested": 12,
+      "loop": false,
+      "loopHoldFrames": [],
+      "sourceFile": "xà_vệ_chuỗi_đòn_thương_linh_xà.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "scale": 1.9892,
+      "sourceEdgeFrames": [
+        "05(R)",
+        "06(L)"
+      ],
+      "notes": [
+        "Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "03_Attack_01",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            438,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            160,
+            248,
+            954,
+            994
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "03_Attack_02",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            438,
+            0,
+            884,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            140,
+            262,
+            991,
+            994
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "03_Attack_03",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            884,
+            0,
+            1322,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            176,
+            336,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "03_Attack_04",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1322,
+            0,
+            1774,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            135,
+            399,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "03_Attack_05",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            443,
+            477,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            69,
+            393,
+            1000,
+            992
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "03_Attack_06",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            477,
+            443,
+            887,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            204,
+            342,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "03_Attack_07",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            887,
+            443,
+            1330,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            198,
+            282,
+            982,
+            992
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "03_Attack_08",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1330,
+            443,
+            1774,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            168,
+            250,
+            954,
+            992
+          ]
+        }
+      ],
+      "sourceFileId": "file_000000005d3c82118b0859143b79f919",
+      "sha256": "1bfe9438b44b24edd88218d81abc643598c7561e1f57911cd30290b5ed1f75ea",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 8
+      }
+    },
+    {
+      "id": 4,
+      "name": "SweepAttack",
+      "path": "01_Animations/04_SweepAttack.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 2048,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "fpsSuggested": 12,
+      "loop": false,
+      "loopHoldFrames": [],
+      "sourceFile": "Sweep.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "scale": 1.8182,
+      "sourceEdgeFrames": [
+        "05(R)",
+        "06(L/R)",
+        "07(L)"
+      ],
+      "notes": [
+        "Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "04_SweepAttack_01",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            454,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            192,
+            247,
+            925,
+            998
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "04_SweepAttack_02",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            454,
+            0,
+            896,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            232,
+            208,
+            961,
+            997
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "04_SweepAttack_03",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            896,
+            0,
+            1340,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            248,
+            270,
+            973,
+            997
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "04_SweepAttack_04",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1340,
+            0,
+            1774,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            260,
+            279,
+            1000,
+            997
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "04_SweepAttack_05",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            443,
+            477,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            165,
+            297,
+            1000,
+            997
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "04_SweepAttack_06",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            477,
+            443,
+            919,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            215,
+            296,
+            1000,
+            996
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "04_SweepAttack_07",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            919,
+            443,
+            1330,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            256,
+            283,
+            920,
+            996
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "04_SweepAttack_08",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1330,
+            443,
+            1774,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            192,
+            245,
+            870,
+            994
+          ]
+        }
+      ],
+      "sourceFileId": "file_000000006c308207bff6737d2a7b5848",
+      "sha256": "ce5738b577d057be174aabb50c5fc6d1bfdafbd7a8b270f45376a65618c49cc8",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 8
+      }
+    },
+    {
+      "id": 5,
+      "name": "HeavyAttack",
+      "path": "01_Animations/05_HeavyAttack.png",
+      "frames": 12,
+      "columns": 4,
+      "rows": 3,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 3072,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "fpsSuggested": 12,
+      "loop": false,
+      "loopHoldFrames": [],
+      "sourceFile": "a_clean_transparent_background_sprite_sheet_image.png",
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "scale": 2.2356,
+      "sourceEdgeFrames": [],
+      "notes": [],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "05_HeavyAttack_01",
+          "rect": {
+            "x": 0,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            372,
+            362
+          ],
+          "contentBoundsTopLeft": [
+            224,
+            250,
+            962,
+            994
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "05_HeavyAttack_02",
+          "rect": {
+            "x": 1024,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            372,
+            0,
+            733,
+            362
+          ],
+          "contentBoundsTopLeft": [
+            221,
+            252,
+            986,
+            994
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "05_HeavyAttack_03",
+          "rect": {
+            "x": 2048,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            733,
+            0,
+            1096,
+            362
+          ],
+          "contentBoundsTopLeft": [
+            228,
+            277,
+            993,
+            995
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "05_HeavyAttack_04",
+          "rect": {
+            "x": 3072,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1096,
+            0,
+            1448,
+            362
+          ],
+          "contentBoundsTopLeft": [
+            237,
+            256,
+            968,
+            992
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "05_HeavyAttack_05",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            362,
+            349,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            221,
+            239,
+            952,
+            995
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "05_HeavyAttack_06",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            349,
+            362,
+            686,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            165,
+            236,
+            795,
+            994
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "05_HeavyAttack_07",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            686,
+            362,
+            1076,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            260,
+            259,
+            1000,
+            995
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "05_HeavyAttack_08",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1076,
+            362,
+            1448,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            191,
+            308,
+            1000,
+            997
+          ]
+        },
+        {
+          "frame": 9,
+          "name": "05_HeavyAttack_09",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            724,
+            366,
+            1086
+          ],
+          "contentBoundsTopLeft": [
+            209,
+            330,
+            1000,
+            992
+          ]
+        },
+        {
+          "frame": 10,
+          "name": "05_HeavyAttack_10",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            366,
+            724,
+            726,
+            1086
+          ],
+          "contentBoundsTopLeft": [
+            235,
+            326,
+            1000,
+            992
+          ]
+        },
+        {
+          "frame": 11,
+          "name": "05_HeavyAttack_11",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            726,
+            724,
+            1084,
+            1086
+          ],
+          "contentBoundsTopLeft": [
+            248,
+            272,
+            986,
+            992
+          ]
+        },
+        {
+          "frame": 12,
+          "name": "05_HeavyAttack_12",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1084,
+            724,
+            1448,
+            1086
+          ],
+          "contentBoundsTopLeft": [
+            219,
+            243,
+            940,
+            992
+          ]
+        }
+      ],
+      "sourceFileId": "file_000000005b248211a3c3afb722e0f799",
+      "sha256": "796dc7a6c172d1bcba783049ed59e37c6ec27df6ba6a77052e8a267769061bec",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 12
+      }
+    },
+    {
+      "id": 6,
+      "name": "ComboAttack",
+      "path": "01_Animations/06_ComboAttack.png",
+      "frames": 16,
+      "columns": 4,
+      "rows": 4,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 4096,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "fpsSuggested": 14,
+      "loop": false,
+      "loopHoldFrames": [],
+      "sourceFile": "a_clean_png_sprite_sheet_image_transparent_backgr.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "scale": 2.543,
+      "sourceEdgeFrames": [
+        "04(R)",
+        "05(R)",
+        "06(L)"
+      ],
+      "notes": [
+        "Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "06_ComboAttack_01",
+          "rect": {
+            "x": 0,
+            "y": 3072,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            304,
+            313
+          ],
+          "contentBoundsTopLeft": [
+            265,
+            247,
+            934,
+            995
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "06_ComboAttack_02",
+          "rect": {
+            "x": 1024,
+            "y": 3072,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            304,
+            0,
+            615,
+            313
+          ],
+          "contentBoundsTopLeft": [
+            230,
+            267,
+            955,
+            992
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "06_ComboAttack_03",
+          "rect": {
+            "x": 2048,
+            "y": 3072,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            615,
+            0,
+            932,
+            313
+          ],
+          "contentBoundsTopLeft": [
+            237,
+            310,
+            985,
+            994
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "06_ComboAttack_04",
+          "rect": {
+            "x": 3072,
+            "y": 3072,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            932,
+            0,
+            1254,
+            313
+          ],
+          "contentBoundsTopLeft": [
+            212,
+            359,
+            1000,
+            992
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "06_ComboAttack_05",
+          "rect": {
+            "x": 0,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            313,
+            293,
+            627
+          ],
+          "contentBoundsTopLeft": [
+            283,
+            402,
+            1000,
+            995
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "06_ComboAttack_06",
+          "rect": {
+            "x": 1024,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            293,
+            313,
+            627,
+            627
+          ],
+          "contentBoundsTopLeft": [
+            280,
+            338,
+            1000,
+            992
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "06_ComboAttack_07",
+          "rect": {
+            "x": 2048,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            627,
+            313,
+            940,
+            627
+          ],
+          "contentBoundsTopLeft": [
+            293,
+            326,
+            941,
+            992
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "06_ComboAttack_08",
+          "rect": {
+            "x": 3072,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            940,
+            313,
+            1254,
+            627
+          ],
+          "contentBoundsTopLeft": [
+            252,
+            326,
+            1000,
+            995
+          ]
+        },
+        {
+          "frame": 9,
+          "name": "06_ComboAttack_09",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            627,
+            328,
+            940
+          ],
+          "contentBoundsTopLeft": [
+            229,
+            308,
+            1000,
+            995
+          ]
+        },
+        {
+          "frame": 10,
+          "name": "06_ComboAttack_10",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            328,
+            627,
+            608,
+            940
+          ],
+          "contentBoundsTopLeft": [
+            298,
+            290,
+            959,
+            994
+          ]
+        },
+        {
+          "frame": 11,
+          "name": "06_ComboAttack_11",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            608,
+            627,
+            916,
+            940
+          ],
+          "contentBoundsTopLeft": [
+            240,
+            285,
+            939,
+            994
+          ]
+        },
+        {
+          "frame": 12,
+          "name": "06_ComboAttack_12",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            916,
+            627,
+            1254,
+            940
+          ],
+          "contentBoundsTopLeft": [
+            222,
+            262,
+            944,
+            994
+          ]
+        },
+        {
+          "frame": 13,
+          "name": "06_ComboAttack_13",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            940,
+            312,
+            1254
+          ],
+          "contentBoundsTopLeft": [
+            223,
+            298,
+            973,
+            995
+          ]
+        },
+        {
+          "frame": 14,
+          "name": "06_ComboAttack_14",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            312,
+            940,
+            632,
+            1254
+          ],
+          "contentBoundsTopLeft": [
+            230,
+            333,
+            998,
+            994
+          ]
+        },
+        {
+          "frame": 15,
+          "name": "06_ComboAttack_15",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            632,
+            940,
+            928,
+            1254
+          ],
+          "contentBoundsTopLeft": [
+            286,
+            295,
+            947,
+            994
+          ]
+        },
+        {
+          "frame": 16,
+          "name": "06_ComboAttack_16",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            928,
+            940,
+            1254,
+            1254
+          ],
+          "contentBoundsTopLeft": [
+            255,
+            255,
+            924,
+            992
+          ]
+        }
+      ],
+      "sourceFileId": "file_0000000016c48211927e4f4b12d0dc72",
+      "sha256": "f9c120c2ea84f52a54e8dbc0bcc4811ac49415bd6eb926e5dc9c46d2beefe3f1",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 16
+      }
+    },
+    {
+      "id": 7,
+      "name": "Defense",
+      "path": "01_Animations/07_Defense.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 2048,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "fpsSuggested": 10,
+      "loop": false,
+      "loopHoldFrames": [
+        4,
+        5,
+        6
+      ],
+      "sourceFile": "a_clean_transparent_background_sprite_sheet_illu.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "scale": 1.8878,
+      "sourceEdgeFrames": [],
+      "notes": [
+        "Chọn biến thể nền trong suốt đầu tiên, không chọn bản nền trắng."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "07_Defense_01",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            442,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            184,
+            246,
+            958,
+            995
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "07_Defense_02",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            442,
+            0,
+            902,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            158,
+            267,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "07_Defense_03",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            902,
+            0,
+            1351,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            179,
+            277,
+            1000,
+            996
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "07_Defense_04",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1351,
+            0,
+            1774,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            234,
+            239,
+            980,
+            992
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "07_Defense_05",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            443,
+            456,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            230,
+            299,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "07_Defense_06",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            456,
+            443,
+            914,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            196,
+            299,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "07_Defense_07",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            914,
+            443,
+            1343,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            251,
+            290,
+            1000,
+            992
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "07_Defense_08",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1343,
+            443,
+            1774,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            187,
+            261,
+            953,
+            993
+          ]
+        }
+      ],
+      "sourceFileId": "file_00000000b08c8211954c8e0215eaf22c",
+      "sha256": "8b9c1febdbd82771c02b26fbdc3406530e9cabbe64ba4c37ef62549cf58e0283",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 8
+      }
+    },
+    {
+      "id": 8,
+      "name": "Parry",
+      "path": "01_Animations/08_Parry.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 2048,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "fpsSuggested": 14,
+      "loop": false,
+      "loopHoldFrames": [],
+      "sourceFile": "a_clean_transparent_background_sprite_sheet_illust.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "scale": 1.8005,
+      "sourceEdgeFrames": [
+        "04(R)",
+        "05(R)",
+        "06(L/R)"
+      ],
+      "notes": [
+        "Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "08_Parry_01",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            444,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            195,
+            248,
+            912,
+            993
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "08_Parry_02",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            444,
+            0,
+            868,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            220,
+            257,
+            908,
+            992
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "08_Parry_03",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            868,
+            0,
+            1302,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            215,
+            290,
+            901,
+            994
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "08_Parry_04",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1302,
+            0,
+            1774,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            204,
+            301,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "08_Parry_05",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            443,
+            469,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            188,
+            275,
+            1000,
+            993
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "08_Parry_06",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            469,
+            443,
+            919,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            190,
+            275,
+            1000,
+            993
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "08_Parry_07",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            919,
+            443,
+            1330,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            253,
+            263,
+            914,
+            994
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "08_Parry_08",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1330,
+            443,
+            1774,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            193,
+            250,
+            910,
+            994
+          ]
+        }
+      ],
+      "sourceFileId": "file_0000000025d08211850343b1c588fd7d",
+      "sha256": "f11957511afcb70f8e0b8e02a2d803b9106df81e639ea534317c98a8cd8cba1a",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 8
+      }
+    },
+    {
+      "id": 9,
+      "name": "CounterAttack",
+      "path": "01_Animations/09_CounterAttack.png",
+      "frames": 12,
+      "columns": 4,
+      "rows": 3,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 3072,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "fpsSuggested": 14,
+      "loop": false,
+      "loopHoldFrames": [],
+      "sourceFile": "a_clean_high_detail_sprite_sheet_on_a_transparent.png",
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "scale": 2.209,
+      "sourceEdgeFrames": [
+        "06(R)",
+        "07(L/R)",
+        "08(L)"
+      ],
+      "notes": [
+        "Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "09_CounterAttack_01",
+          "rect": {
+            "x": 0,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            366,
+            362
+          ],
+          "contentBoundsTopLeft": [
+            231,
+            248,
+            947,
+            995
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "09_CounterAttack_02",
+          "rect": {
+            "x": 1024,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            366,
+            0,
+            732,
+            362
+          ],
+          "contentBoundsTopLeft": [
+            203,
+            283,
+            963,
+            994
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "09_CounterAttack_03",
+          "rect": {
+            "x": 2048,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            732,
+            0,
+            1086,
+            362
+          ],
+          "contentBoundsTopLeft": [
+            251,
+            334,
+            978,
+            994
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "09_CounterAttack_04",
+          "rect": {
+            "x": 3072,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1086,
+            0,
+            1448,
+            362
+          ],
+          "contentBoundsTopLeft": [
+            242,
+            400,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "09_CounterAttack_05",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            362,
+            362,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            220,
+            360,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "09_CounterAttack_06",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            362,
+            362,
+            722,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            211,
+            380,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "09_CounterAttack_07",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            722,
+            362,
+            1059,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            256,
+            385,
+            1000,
+            995
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "09_CounterAttack_08",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1059,
+            362,
+            1448,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            205,
+            378,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 9,
+          "name": "09_CounterAttack_09",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            724,
+            368,
+            1086
+          ],
+          "contentBoundsTopLeft": [
+            216,
+            334,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 10,
+          "name": "09_CounterAttack_10",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            368,
+            724,
+            728,
+            1086
+          ],
+          "contentBoundsTopLeft": [
+            254,
+            312,
+            996,
+            995
+          ]
+        },
+        {
+          "frame": 11,
+          "name": "09_CounterAttack_11",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            728,
+            724,
+            1086,
+            1086
+          ],
+          "contentBoundsTopLeft": [
+            231,
+            290,
+            942,
+            995
+          ]
+        },
+        {
+          "frame": 12,
+          "name": "09_CounterAttack_12",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1086,
+            724,
+            1448,
+            1086
+          ],
+          "contentBoundsTopLeft": [
+            203,
+            248,
+            943,
+            995
+          ]
+        }
+      ],
+      "sourceFileId": "file_0000000060648211ae95e058231b2149",
+      "sha256": "f4d382da07e45a373487293374c15f43fc60b8dd143dfe755acb08b65f666ce0",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 12
+      }
+    },
+    {
+      "id": 10,
+      "name": "Dodge",
+      "path": "01_Animations/10_Dodge.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 2048,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "fpsSuggested": 14,
+      "loop": false,
+      "loopHoldFrames": [],
+      "sourceFile": "a_clean_high_detail_fantasy_game_sprite_sheet_c.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "scale": 1.8049,
+      "sourceEdgeFrames": [],
+      "notes": [],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "10_Dodge_01",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            446,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            223,
+            250,
+            905,
+            994
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "10_Dodge_02",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            446,
+            0,
+            870,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            248,
+            312,
+            909,
+            992
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "10_Dodge_03",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            870,
+            0,
+            1309,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            258,
+            395,
+            978,
+            992
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "10_Dodge_04",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1309,
+            0,
+            1774,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            206,
+            514,
+            1000,
+            992
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "10_Dodge_05",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            443,
+            458,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            222,
+            530,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "10_Dodge_06",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            458,
+            443,
+            889,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            239,
+            443,
+            961,
+            993
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "10_Dodge_07",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            889,
+            443,
+            1323,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            261,
+            319,
+            927,
+            994
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "10_Dodge_08",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1323,
+            443,
+            1774,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            221,
+            252,
+            894,
+            994
+          ]
+        }
+      ],
+      "sourceFileId": "file_0000000056bc82119bd495b4910543e9",
+      "sha256": "bce02fe226dc18d932f96bcdbc2d0e79143de6e73c7dff46c60ab8f0378c9ccb",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 8
+      }
+    },
+    {
+      "id": 11,
+      "name": "Hurt",
+      "path": "01_Animations/11_Hurt.png",
+      "frames": 4,
+      "columns": 4,
+      "rows": 1,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 1024,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "fpsSuggested": 12,
+      "loop": false,
+      "loopHoldFrames": [],
+      "sourceFile": "a_clean_sprite_sheet_style_illustration_on_a_trans.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "scale": 1.3578,
+      "sourceEdgeFrames": [
+        "01(R)",
+        "02(L/R)",
+        "03(L)"
+      ],
+      "notes": [
+        "Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "11_Hurt_01",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            545,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            192,
+            249,
+            899,
+            993
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "11_Hurt_02",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            545,
+            0,
+            1090,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            163,
+            266,
+            903,
+            994
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "11_Hurt_03",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1090,
+            0,
+            1629,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            216,
+            373,
+            945,
+            994
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "11_Hurt_04",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1629,
+            0,
+            2172,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            181,
+            260,
+            909,
+            993
+          ]
+        }
+      ],
+      "sourceFileId": "file_0000000076ac8211b80d5cf0467392ee",
+      "sha256": "662c72110f61d36d99391cae585fd5166df322c7ddf5d5a3310ddfb524be6c90",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 4
+      }
+    },
+    {
+      "id": 12,
+      "name": "Knockback",
+      "path": "01_Animations/12_Knockback.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 2048,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "fpsSuggested": 12,
+      "loop": false,
+      "loopHoldFrames": [],
+      "sourceFile": "Knockback.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "scale": 1.8182,
+      "sourceEdgeFrames": [
+        "02(R)",
+        "03(L/R)",
+        "04(L)",
+        "05(R)"
+      ],
+      "notes": [
+        "Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "12_Knockback_01",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            443,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            196,
+            250,
+            883,
+            994
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "12_Knockback_02",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            443,
+            0,
+            854,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            157,
+            305,
+            850,
+            994
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "12_Knockback_03",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            854,
+            0,
+            1328,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            61,
+            316,
+            923,
+            994
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "12_Knockback_04",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1328,
+            0,
+            1774,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            77,
+            388,
+            830,
+            993
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "12_Knockback_05",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            443,
+            466,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            24,
+            390,
+            855,
+            992
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "12_Knockback_06",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            466,
+            443,
+            910,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            108,
+            368,
+            912,
+            992
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "12_Knockback_07",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            910,
+            443,
+            1340,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            183,
+            332,
+            950,
+            992
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "12_Knockback_08",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1340,
+            443,
+            1774,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            185,
+            257,
+            900,
+            993
+          ]
+        }
+      ],
+      "sourceFileId": "file_000000001cd08211976e322e8b738506",
+      "sha256": "413f931be4bb2a1caede11877347e7abfb014630408e66095573607177a83a74",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 8
+      }
+    },
+    {
+      "id": 13,
+      "name": "Die",
+      "path": "01_Animations/13_Die.png",
+      "frames": 12,
+      "columns": 4,
+      "rows": 3,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 3072,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "fpsSuggested": 10,
+      "loop": false,
+      "loopHoldFrames": [],
+      "sourceFile": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "scale": 2.1958,
+      "sourceEdgeFrames": [
+        "04(R)"
+      ],
+      "notes": [
+        "Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "13_Die_01",
+          "rect": {
+            "x": 0,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            362,
+            362
+          ],
+          "contentBoundsTopLeft": [
+            187,
+            248,
+            918,
+            992
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "13_Die_02",
+          "rect": {
+            "x": 1024,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            362,
+            0,
+            724,
+            362
+          ],
+          "contentBoundsTopLeft": [
+            200,
+            281,
+            971,
+            992
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "13_Die_03",
+          "rect": {
+            "x": 2048,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            724,
+            0,
+            1093,
+            362
+          ],
+          "contentBoundsTopLeft": [
+            176,
+            285,
+            968,
+            994
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "13_Die_04",
+          "rect": {
+            "x": 3072,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1093,
+            0,
+            1448,
+            362
+          ],
+          "contentBoundsTopLeft": [
+            180,
+            377,
+            946,
+            994
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "13_Die_05",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            362,
+            362,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            205,
+            371,
+            971,
+            995
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "13_Die_06",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            362,
+            362,
+            724,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            165,
+            417,
+            947,
+            992
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "13_Die_07",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            724,
+            362,
+            1084,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            178,
+            425,
+            942,
+            994
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "13_Die_08",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1084,
+            362,
+            1448,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            169,
+            445,
+            949,
+            994
+          ]
+        },
+        {
+          "frame": 9,
+          "name": "13_Die_09",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            724,
+            358,
+            1086
+          ],
+          "contentBoundsTopLeft": [
+            152,
+            498,
+            901,
+            994
+          ]
+        },
+        {
+          "frame": 10,
+          "name": "13_Die_10",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            358,
+            724,
+            714,
+            1086
+          ],
+          "contentBoundsTopLeft": [
+            141,
+            577,
+            868,
+            994
+          ]
+        },
+        {
+          "frame": 11,
+          "name": "13_Die_11",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            714,
+            724,
+            1078,
+            1086
+          ],
+          "contentBoundsTopLeft": [
+            110,
+            630,
+            854,
+            995
+          ]
+        },
+        {
+          "frame": 12,
+          "name": "13_Die_12",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1078,
+            724,
+            1448,
+            1086
+          ],
+          "contentBoundsTopLeft": [
+            106,
+            654,
+            868,
+            997
+          ]
+        }
+      ],
+      "sourceFileId": "file_00000000b61482079800cb7ec8233c4e",
+      "sha256": "fa77272aab646eecabe3daf05881218d9040de7d226030b5b4ef5f29df23a7fc",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 12
+      }
+    },
+    {
+      "id": 14,
+      "name": "Spawn",
+      "path": "01_Animations/14_Spawn.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 2048,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "fpsSuggested": 10,
+      "loop": false,
+      "loopHoldFrames": [],
+      "sourceFile": "a_clean_high_detail_fantasy_game_sprite_sheet_on.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "scale": 1.8734,
+      "sourceEdgeFrames": [],
+      "notes": [],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "14_Spawn_01",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            457,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            165,
+            563,
+            939,
+            994
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "14_Spawn_02",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            457,
+            0,
+            892,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            184,
+            471,
+            954,
+            992
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "14_Spawn_03",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            892,
+            0,
+            1334,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            214,
+            406,
+            999,
+            994
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "14_Spawn_04",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1334,
+            0,
+            1774,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            203,
+            333,
+            988,
+            994
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "14_Spawn_05",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            443,
+            452,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            214,
+            261,
+            999,
+            992
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "14_Spawn_06",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            452,
+            443,
+            897,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            209,
+            263,
+            970,
+            996
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "14_Spawn_07",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            897,
+            443,
+            1334,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            229,
+            258,
+            950,
+            996
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "14_Spawn_08",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1334,
+            443,
+            1774,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            225,
+            250,
+            922,
+            996
+          ]
+        }
+      ],
+      "sourceFileId": "file_00000000d494821197f85067f8917e58",
+      "sha256": "2e7f0ee4d07ae36c050fabc8ad3e53d5091a4390b94381f10154b7245c2a204d",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 8
+      }
+    },
+    {
+      "id": 15,
+      "name": "Skill",
+      "path": "01_Animations/15_Skill.png",
+      "frames": 12,
+      "columns": 4,
+      "rows": 3,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 3072,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "fpsSuggested": 12,
+      "loop": false,
+      "loopHoldFrames": [],
+      "sourceFile": "a_high_detail_sprite_sheet_illustration_a_clean_t.png",
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "scale": 2.0702,
+      "sourceEdgeFrames": [
+        "03(T)"
+      ],
+      "notes": [
+        "Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "15_Skill_01",
+          "rect": {
+            "x": 0,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            363,
+            362
+          ],
+          "contentBoundsTopLeft": [
+            228,
+            363,
+            880,
+            994
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "15_Skill_02",
+          "rect": {
+            "x": 1024,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            363,
+            0,
+            694,
+            362
+          ],
+          "contentBoundsTopLeft": [
+            239,
+            257,
+            779,
+            994
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "15_Skill_03",
+          "rect": {
+            "x": 2048,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            694,
+            0,
+            1066,
+            362
+          ],
+          "contentBoundsTopLeft": [
+            259,
+            255,
+            843,
+            992
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "15_Skill_04",
+          "rect": {
+            "x": 3072,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1066,
+            0,
+            1448,
+            362
+          ],
+          "contentBoundsTopLeft": [
+            282,
+            356,
+            961,
+            992
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "15_Skill_05",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            362,
+            336,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            284,
+            385,
+            874,
+            994
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "15_Skill_06",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            336,
+            362,
+            688,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            270,
+            408,
+            926,
+            994
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "15_Skill_07",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            688,
+            362,
+            992,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            266,
+            443,
+            881,
+            994
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "15_Skill_08",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            992,
+            362,
+            1448,
+            724
+          ],
+          "contentBoundsTopLeft": [
+            56,
+            466,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 9,
+          "name": "15_Skill_09",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            724,
+            380,
+            1086
+          ],
+          "contentBoundsTopLeft": [
+            234,
+            412,
+            1000,
+            992
+          ]
+        },
+        {
+          "frame": 10,
+          "name": "15_Skill_10",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            380,
+            724,
+            732,
+            1086
+          ],
+          "contentBoundsTopLeft": [
+            228,
+            385,
+            915,
+            992
+          ]
+        },
+        {
+          "frame": 11,
+          "name": "15_Skill_11",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            732,
+            724,
+            1092,
+            1086
+          ],
+          "contentBoundsTopLeft": [
+            241,
+            363,
+            901,
+            994
+          ]
+        },
+        {
+          "frame": 12,
+          "name": "15_Skill_12",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1092,
+            724,
+            1448,
+            1086
+          ],
+          "contentBoundsTopLeft": [
+            233,
+            348,
+            885,
+            994
+          ]
+        }
+      ],
+      "sourceFileId": "file_00000000292482118041dc0fa93cfb83",
+      "sha256": "1e246274e8ebbf4a19a1a62c62952e872eea3a071a03fabdea1ff7d4872d8d0f",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 12
+      }
+    },
+    {
+      "id": 16,
+      "name": "SpecialAttack",
+      "path": "01_Animations/16_SpecialAttack.png",
+      "frames": 16,
+      "columns": 4,
+      "rows": 4,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 4096,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "fpsSuggested": 14,
+      "loop": false,
+      "loopHoldFrames": [],
+      "sourceFile": "a_clean_transparent_background_sprite_sheet_png_l.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "scale": 2.7407,
+      "sourceEdgeFrames": [
+        "08(R)"
+      ],
+      "notes": [
+        "Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "16_SpecialAttack_01",
+          "rect": {
+            "x": 0,
+            "y": 3072,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            312,
+            313
+          ],
+          "contentBoundsTopLeft": [
+            180,
+            249,
+            917,
+            994
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "16_SpecialAttack_02",
+          "rect": {
+            "x": 1024,
+            "y": 3072,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            312,
+            0,
+            608,
+            313
+          ],
+          "contentBoundsTopLeft": [
+            167,
+            159,
+            847,
+            995
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "16_SpecialAttack_03",
+          "rect": {
+            "x": 2048,
+            "y": 3072,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            608,
+            0,
+            918,
+            313
+          ],
+          "contentBoundsTopLeft": [
+            145,
+            255,
+            800,
+            992
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "16_SpecialAttack_04",
+          "rect": {
+            "x": 3072,
+            "y": 3072,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            918,
+            0,
+            1254,
+            313
+          ],
+          "contentBoundsTopLeft": [
+            183,
+            192,
+            961,
+            995
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "16_SpecialAttack_05",
+          "rect": {
+            "x": 0,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            313,
+            299,
+            627
+          ],
+          "contentBoundsTopLeft": [
+            131,
+            241,
+            827,
+            995
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "16_SpecialAttack_06",
+          "rect": {
+            "x": 1024,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            299,
+            313,
+            607,
+            627
+          ],
+          "contentBoundsTopLeft": [
+            186,
+            260,
+            822,
+            995
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "16_SpecialAttack_07",
+          "rect": {
+            "x": 2048,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            607,
+            313,
+            944,
+            627
+          ],
+          "contentBoundsTopLeft": [
+            205,
+            279,
+            1000,
+            994
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "16_SpecialAttack_08",
+          "rect": {
+            "x": 3072,
+            "y": 2048,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            944,
+            313,
+            1254,
+            627
+          ],
+          "contentBoundsTopLeft": [
+            170,
+            326,
+            1000,
+            995
+          ]
+        },
+        {
+          "frame": 9,
+          "name": "16_SpecialAttack_09",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            627,
+            318,
+            940
+          ],
+          "contentBoundsTopLeft": [
+            202,
+            296,
+            994,
+            992
+          ]
+        },
+        {
+          "frame": 10,
+          "name": "16_SpecialAttack_10",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            318,
+            627,
+            633,
+            940
+          ],
+          "contentBoundsTopLeft": [
+            197,
+            216,
+            970,
+            994
+          ]
+        },
+        {
+          "frame": 11,
+          "name": "16_SpecialAttack_11",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            633,
+            627,
+            943,
+            940
+          ],
+          "contentBoundsTopLeft": [
+            213,
+            252,
+            978,
+            995
+          ]
+        },
+        {
+          "frame": 12,
+          "name": "16_SpecialAttack_12",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            943,
+            627,
+            1254,
+            940
+          ],
+          "contentBoundsTopLeft": [
+            208,
+            164,
+            956,
+            994
+          ]
+        },
+        {
+          "frame": 13,
+          "name": "16_SpecialAttack_13",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            940,
+            314,
+            1254
+          ],
+          "contentBoundsTopLeft": [
+            183,
+            214,
+            961,
+            995
+          ]
+        },
+        {
+          "frame": 14,
+          "name": "16_SpecialAttack_14",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            314,
+            940,
+            636,
+            1254
+          ],
+          "contentBoundsTopLeft": [
+            158,
+            334,
+            980,
+            992
+          ]
+        },
+        {
+          "frame": 15,
+          "name": "16_SpecialAttack_15",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            636,
+            940,
+            936,
+            1254
+          ],
+          "contentBoundsTopLeft": [
+            175,
+            257,
+            901,
+            994
+          ]
+        },
+        {
+          "frame": 16,
+          "name": "16_SpecialAttack_16",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            936,
+            940,
+            1254,
+            1254
+          ],
+          "contentBoundsTopLeft": [
+            178,
+            260,
+            921,
+            995
+          ]
+        }
+      ],
+      "sourceFileId": "file_00000000c0148211a62438b660f70b9e",
+      "sha256": "cb2bed480741815b91400c72695d3a3200c95e4738e1da4b9ed151d69ba29bbf",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 16
+      }
+    },
+    {
+      "id": 17,
+      "name": "VFX_Sweep",
+      "path": "02_VFX/17_VFX_Sweep.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 2048,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "fpsSuggested": 16,
+      "loop": false,
+      "loopHoldFrames": [],
+      "sourceFile": "a_clean_sprite_sheet_style_png_image_a_transparen.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "scale": 2.1357,
+      "sourceEdgeFrames": [],
+      "notes": [
+        "Giữ alpha bán trong suốt; làm mềm biên 5 px nguồn, có thể giảm sương ở rìa."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "17_VFX_Sweep_01",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            443,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            393,
+            385,
+            874,
+            761
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "17_VFX_Sweep_02",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            443,
+            0,
+            887,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            157,
+            323,
+            917,
+            806
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "17_VFX_Sweep_03",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            887,
+            0,
+            1330,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            88,
+            238,
+            981,
+            862
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "17_VFX_Sweep_04",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1330,
+            0,
+            1774,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            42,
+            165,
+            980,
+            895
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "17_VFX_Sweep_05",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            443,
+            443,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            45,
+            125,
+            981,
+            905
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "17_VFX_Sweep_06",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            443,
+            443,
+            887,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            76,
+            140,
+            980,
+            870
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "17_VFX_Sweep_07",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            887,
+            443,
+            1330,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            146,
+            183,
+            934,
+            798
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "17_VFX_Sweep_08",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1330,
+            443,
+            1774,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            273,
+            222,
+            850,
+            769
+          ]
+        }
+      ],
+      "sourceFileId": "file_00000000e944821194cc2499e16ddfa8",
+      "sha256": "d2bf665c73b69fb5e307c4e2f2bc1b30b1892b5d0dee20e0487f35b2419a57ed",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 8
+      }
+    },
+    {
+      "id": 18,
+      "name": "VFX_Thrust",
+      "path": "02_VFX/18_VFX_Thrust.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 2048,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "fpsSuggested": 16,
+      "loop": false,
+      "loopHoldFrames": [],
+      "sourceFile": "a_clean_png_sprite_sheet_fx_sequence_on_a_transp.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "scale": 2.1024,
+      "sourceEdgeFrames": [
+        "05(R)"
+      ],
+      "notes": [
+        "Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất.",
+        "Giữ alpha bán trong suốt; làm mềm biên 5 px nguồn, có thể giảm sương ở rìa."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "18_VFX_Thrust_01",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            443,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            93,
+            416,
+            709,
+            763
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "18_VFX_Thrust_02",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            443,
+            0,
+            887,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            52,
+            370,
+            976,
+            786
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "18_VFX_Thrust_03",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            887,
+            0,
+            1323,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            56,
+            332,
+            968,
+            822
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "18_VFX_Thrust_04",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1323,
+            0,
+            1774,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            40,
+            315,
+            982,
+            822
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "18_VFX_Thrust_05",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            443,
+            445,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            46,
+            272,
+            977,
+            783
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "18_VFX_Thrust_06",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            445,
+            443,
+            887,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            49,
+            268,
+            974,
+            777
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "18_VFX_Thrust_07",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            887,
+            443,
+            1330,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            48,
+            272,
+            975,
+            787
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "18_VFX_Thrust_08",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1330,
+            443,
+            1774,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            47,
+            281,
+            840,
+            750
+          ]
+        }
+      ],
+      "sourceFileId": "file_00000000674882118d0a0d0bc1443491",
+      "sha256": "b5dc15ec3cace9e7fe13400a68e71d2ce2174d2d31f99b18c182eb520c1a1651",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 8
+      }
+    },
+    {
+      "id": 19,
+      "name": "VFX_Defense",
+      "path": "02_VFX/19_VFX_Defense.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 2048,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "fpsSuggested": 12,
+      "loop": false,
+      "loopHoldFrames": [
+        4,
+        5,
+        6
+      ],
+      "sourceFile": "a_clean_graphic_design_texture_sheet_a_transparen.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "scale": 2.1357,
+      "sourceEdgeFrames": [],
+      "notes": [
+        "Giữ alpha bán trong suốt; làm mềm biên 5 px nguồn, có thể giảm sương ở rìa."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "19_VFX_Defense_01",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            443,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            278,
+            206,
+            895,
+            981
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "19_VFX_Defense_02",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            443,
+            0,
+            887,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            132,
+            118,
+            969,
+            983
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "19_VFX_Defense_03",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            887,
+            0,
+            1330,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            75,
+            109,
+            980,
+            983
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "19_VFX_Defense_04",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1330,
+            0,
+            1774,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            44,
+            71,
+            982,
+            983
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "19_VFX_Defense_05",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            443,
+            443,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            44,
+            42,
+            983,
+            984
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "19_VFX_Defense_06",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            443,
+            443,
+            887,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            40,
+            40,
+            984,
+            984
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "19_VFX_Defense_07",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            887,
+            443,
+            1330,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            41,
+            40,
+            981,
+            984
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "19_VFX_Defense_08",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1330,
+            443,
+            1774,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            42,
+            40,
+            981,
+            984
+          ]
+        }
+      ],
+      "sourceFileId": "file_00000000f6848211aa9ccbff5dc033af",
+      "sha256": "a223c9438770392731d286c4d741a67b031e36eb3603ae471cf3a5024f5748ff",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 8
+      }
+    },
+    {
+      "id": 20,
+      "name": "VFX_Impact",
+      "path": "02_VFX/20_VFX_Impact.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 2048,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "fpsSuggested": 16,
+      "loop": false,
+      "loopHoldFrames": [],
+      "sourceFile": "a_clean_transparent_background_sprite_sheet_game.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "scale": 2.1166,
+      "sourceEdgeFrames": [],
+      "notes": [
+        "Giữ alpha bán trong suốt; làm mềm biên 5 px nguồn, có thể giảm sương ở rìa."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "20_VFX_Impact_01",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            443,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            318,
+            407,
+            724,
+            974
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "20_VFX_Impact_02",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            443,
+            0,
+            887,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            129,
+            293,
+            772,
+            833
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "20_VFX_Impact_03",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            887,
+            0,
+            1326,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            54,
+            198,
+            975,
+            896
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "20_VFX_Impact_04",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1326,
+            0,
+            1774,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            40,
+            48,
+            984,
+            951
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "20_VFX_Impact_05",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            443,
+            443,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            45,
+            47,
+            978,
+            918
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "20_VFX_Impact_06",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            443,
+            443,
+            887,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            44,
+            106,
+            978,
+            860
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "20_VFX_Impact_07",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            887,
+            443,
+            1330,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            47,
+            110,
+            975,
+            849
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "20_VFX_Impact_08",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1330,
+            443,
+            1774,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            47,
+            161,
+            975,
+            794
+          ]
+        }
+      ],
+      "sourceFileId": "file_00000000108082118efe34ade270a46b",
+      "sha256": "a40f646332a010a2c158459cf52753f4dbbfafcd0571301fdffd2beb349bf442",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 8
+      }
+    },
+    {
+      "id": 21,
+      "name": "VFX_Warning",
+      "path": "02_VFX/21_VFX_Warning.png",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frameWidth": 1024,
+      "frameHeight": 1024,
+      "width": 4096,
+      "height": 2048,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "fpsSuggested": 8,
+      "loop": true,
+      "loopHoldFrames": [],
+      "sourceFile": "a_transparent_png_sprite_sheet_no_background_alp.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "scale": 2.2212,
+      "sourceEdgeFrames": [],
+      "notes": [
+        "Chọn biến thể đầu tiên màu trầm, không chọn bản sương trắng sáng.",
+        "Giữ alpha bán trong suốt; làm mềm biên 5 px nguồn, có thể giảm sương ở rìa."
+      ],
+      "sprites": [
+        {
+          "frame": 1,
+          "name": "21_VFX_Warning_01",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            0,
+            443,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            79,
+            634,
+            943,
+            998
+          ]
+        },
+        {
+          "frame": 2,
+          "name": "21_VFX_Warning_02",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            443,
+            0,
+            887,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            62,
+            559,
+            957,
+            999
+          ]
+        },
+        {
+          "frame": 3,
+          "name": "21_VFX_Warning_03",
+          "rect": {
+            "x": 2048,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            887,
+            0,
+            1330,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            61,
+            441,
+            969,
+            999
+          ]
+        },
+        {
+          "frame": 4,
+          "name": "21_VFX_Warning_04",
+          "rect": {
+            "x": 3072,
+            "y": 1024,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1330,
+            0,
+            1774,
+            443
+          ],
+          "contentBoundsTopLeft": [
+            44,
+            386,
+            975,
+            999
+          ]
+        },
+        {
+          "frame": 5,
+          "name": "21_VFX_Warning_05",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            0,
+            443,
+            443,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            39,
+            318,
+            983,
+            1000
+          ]
+        },
+        {
+          "frame": 6,
+          "name": "21_VFX_Warning_06",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            443,
+            443,
+            887,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            53,
+            314,
+            970,
+            1000
+          ]
+        },
+        {
+          "frame": 7,
+          "name": "21_VFX_Warning_07",
+          "rect": {
+            "x": 2048,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            887,
+            443,
+            1330,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            69,
+            339,
+            962,
+            996
+          ]
+        },
+        {
+          "frame": 8,
+          "name": "21_VFX_Warning_08",
+          "rect": {
+            "x": 3072,
+            "y": 0,
+            "width": 1024,
+            "height": 1024
+          },
+          "sourceCropTopLeft": [
+            1330,
+            443,
+            1774,
+            887
+          ],
+          "contentBoundsTopLeft": [
+            62,
+            525,
+            966,
+            1000
+          ]
+        }
+      ],
+      "sourceFileId": "file_0000000068cc82118cc7dc4e171bca6d",
+      "sha256": "0ce9a12b27f8cefb6f3319e900742dea49d1cdd15c381d53cddb320f5839cc49",
+      "validated": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "transparentMarginMinPx": 24,
+        "nonemptyCells": 8
+      }
+    }
+  ]
+}

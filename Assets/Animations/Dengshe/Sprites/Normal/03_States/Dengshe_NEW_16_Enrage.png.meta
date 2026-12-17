@@ -1,0 +1,469 @@
+fileFormatVersion: 2
+guid: 10382f7c30e845547a08be12d35158d5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6994161091054036856
+    second: Dengshe_NEW_16_Enrage_0
+  - first:
+      213: 5417526001878060264
+    second: Dengshe_NEW_16_Enrage_1
+  - first:
+      213: -7581522115904690455
+    second: Dengshe_NEW_16_Enrage_2
+  - first:
+      213: 687928445631677111
+    second: Dengshe_NEW_16_Enrage_3
+  - first:
+      213: -3340740425985059600
+    second: Dengshe_NEW_16_Enrage_4
+  - first:
+      213: 1163613471582523232
+    second: Dengshe_NEW_16_Enrage_5
+  - first:
+      213: 4649509639389177669
+    second: Dengshe_NEW_16_Enrage_6
+  - first:
+      213: 6542468524326379937
+    second: Dengshe_NEW_16_Enrage_7
+  - first:
+      213: 5030989832964286744
+    second: Dengshe_NEW_16_Enrage_8
+  - first:
+      213: -5037324088249257423
+    second: Dengshe_NEW_16_Enrage_9
+  - first:
+      213: 2418744209729866058
+    second: Dengshe_NEW_16_Enrage_10
+  - first:
+      213: 8966759227553790332
+    second: Dengshe_NEW_16_Enrage_11
+  - first:
+      213: 7103254272428747941
+    second: Dengshe_NEW_16_Enrage_12
+  - first:
+      213: -6713249843174190876
+    second: Dengshe_NEW_16_Enrage_01
+  - first:
+      213: -5851363943828815591
+    second: Dengshe_NEW_16_Enrage_02
+  - first:
+      213: -7404210567829521624
+    second: Dengshe_NEW_16_Enrage_03
+  - first:
+      213: 7826821438292122862
+    second: Dengshe_NEW_16_Enrage_04
+  - first:
+      213: 7141331528271956491
+    second: Dengshe_NEW_16_Enrage_05
+  - first:
+      213: 8657303635952462418
+    second: Dengshe_NEW_16_Enrage_06
+  - first:
+      213: -5792355480358061279
+    second: Dengshe_NEW_16_Enrage_07
+  - first:
+      213: 7574140645614553953
+    second: Dengshe_NEW_16_Enrage_08
+  - first:
+      213: -7848534473298141570
+    second: Dengshe_NEW_16_Enrage_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_16_Enrage_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2048
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0d72106deb5d2a0800000000000000
+      internalID: -6713249843174190876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_16_Enrage_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2048
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9110e84be77cbcea0800000000000000
+      internalID: -5851363943828815591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_16_Enrage_03
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2048
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82bf35eb7b5fe3990800000000000000
+      internalID: -7404210567829521624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_16_Enrage_04
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2048
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec50dd31a47e9c60800000000000000
+      internalID: 7826821438292122862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_16_Enrage_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a82f5403b1b1360800000000000000
+      internalID: 7141331528271956491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_16_Enrage_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ae4add9cbe42870800000000000000
+      internalID: 8657303635952462418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_16_Enrage_07
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b787c316b6d9fa0800000000000000
+      internalID: -5792355480358061279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_16_Enrage_08
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b04b4a9c0cc1960800000000000000
+      internalID: 7574140645614553953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_16_Enrage_09
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e18a7da77641390800000000000000
+      internalID: -7848534473298141570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_16_Enrage_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a494b7f2b0b119120800000000000000
+      internalID: 2418744209729866058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_16_Enrage_11
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79bcc07204507c70800000000000000
+      internalID: 8966759227553790332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_16_Enrage_12
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac24694024d39260800000000000000
+      internalID: 7103254272428747941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_16_Enrage_0: -6994161091054036856
+      Dengshe_NEW_16_Enrage_01: -6713249843174190876
+      Dengshe_NEW_16_Enrage_02: -5851363943828815591
+      Dengshe_NEW_16_Enrage_03: -7404210567829521624
+      Dengshe_NEW_16_Enrage_04: 7826821438292122862
+      Dengshe_NEW_16_Enrage_05: 7141331528271956491
+      Dengshe_NEW_16_Enrage_06: 8657303635952462418
+      Dengshe_NEW_16_Enrage_07: -5792355480358061279
+      Dengshe_NEW_16_Enrage_08: 7574140645614553953
+      Dengshe_NEW_16_Enrage_09: -7848534473298141570
+      Dengshe_NEW_16_Enrage_1: 5417526001878060264
+      Dengshe_NEW_16_Enrage_10: 2418744209729866058
+      Dengshe_NEW_16_Enrage_11: 8966759227553790332
+      Dengshe_NEW_16_Enrage_12: 7103254272428747941
+      Dengshe_NEW_16_Enrage_2: -7581522115904690455
+      Dengshe_NEW_16_Enrage_3: 687928445631677111
+      Dengshe_NEW_16_Enrage_4: -3340740425985059600
+      Dengshe_NEW_16_Enrage_5: 1163613471582523232
+      Dengshe_NEW_16_Enrage_6: 4649509639389177669
+      Dengshe_NEW_16_Enrage_7: 6542468524326379937
+      Dengshe_NEW_16_Enrage_8: 5030989832964286744
+      Dengshe_NEW_16_Enrage_9: -5037324088249257423
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

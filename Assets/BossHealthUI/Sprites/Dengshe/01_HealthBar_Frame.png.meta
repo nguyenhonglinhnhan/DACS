@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: 9fac81b2c640f0f439a3da3eb7b65e11
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6928735996257539509
+    second: 01_HealthBar_Frame_0
+  - first:
+      213: -4492182425277766005
+    second: 01_HealthBar_Frame_1
+  - first:
+      213: 5740149852490866779
+    second: 01_HealthBar_Frame_2
+  - first:
+      213: -3533848873042699715
+    second: 01_HealthBar_Frame_3
+  - first:
+      213: 2775601357950410746
+    second: 01_HealthBar_Frame_4
+  - first:
+      213: -5011424769721444059
+    second: 01_HealthBar_Frame_5
+  - first:
+      213: 4121592047488810136
+    second: 01_HealthBar_Frame_6
+  - first:
+      213: 2968476362435442475
+    second: 01_HealthBar_Frame_7
+  - first:
+      213: 5687435006499175448
+    second: 01_HealthBar_Frame_8
+  - first:
+      213: -9143137934739788447
+    second: 01_HealthBar_Frame_9
+  - first:
+      213: -298322516706754363
+    second: 01_HealthBar_Frame_10
+  - first:
+      213: -1836940910883291639
+    second: 01_HealthBar_Frame_11
+  - first:
+      213: -8265144870811662664
+    second: 01_HealthBar_Frame_12
+  - first:
+      213: 2858332937707267541
+    second: 01_HealthBar_Frame_13
+  - first:
+      213: -3042318847254519552
+    second: 01_HealthBar_Frame_14
+  - first:
+      213: 7970032609229608060
+    second: 01_HealthBar_Frame_15
+  - first:
+      213: 8068759867626748923
+    second: 01_HealthBar_Frame_16
+  - first:
+      213: 7947611179564166482
+    second: 01_HealthBar_Frame_17
+  - first:
+      213: 6061958437268310716
+    second: 01_HealthBar_Frame_18
+  - first:
+      213: -2182220779125564833
+    second: 01_HealthBar_Frame_19
+  - first:
+      213: -5463142664686669412
+    second: 01_HealthBar_Frame_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_0
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 703
+        width: 35
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a6b98425f28df90800000000000000
+      internalID: -6928735996257539509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_1
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 701
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86e01382ef88a1c0800000000000000
+      internalID: -4492182425277766005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_2
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 691
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50aa33d0eb19af40800000000000000
+      internalID: 5740149852490866779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_3
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 712
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a10605c2f35fec0800000000000000
+      internalID: -3533848873042699715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_4
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 691
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affd9b2babae48620800000000000000
+      internalID: 2775601357950410746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_5
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 0
+        width: 1706
+        height: 708
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529d82e39b7d37ab0800000000000000
+      internalID: -5011424769721444059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_6
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 660
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c35ab4126d23930800000000000000
+      internalID: 4121592047488810136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_7
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 685
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27bb132685223920800000000000000
+      internalID: 2968476362435442475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_8
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 643
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c318d4104ddee40800000000000000
+      internalID: 5687435006499175448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_9
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 635
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16daf63ad7c0d1180800000000000000
+      internalID: -9143137934739788447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_10
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 626
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0813b60452cdbf0800000000000000
+      internalID: -298322516706754363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_11
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 640
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e3b6d59ffd186e0800000000000000
+      internalID: -1836940910883291639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_12
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 642
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b60126d78e4c4d80800000000000000
+      internalID: -8265144870811662664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_13
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 604
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d527d9a9a6daa720800000000000000
+      internalID: 2858332937707267541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_14
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 610
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0012be7902387c5d0800000000000000
+      internalID: -3042318847254519552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_15
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 607
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7419695e6e3b9e60800000000000000
+      internalID: 7970032609229608060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_16
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 586
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbf1d7795ef9ff60800000000000000
+      internalID: 8068759867626748923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_17
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 586
+        width: 53
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d68d272469b4e60800000000000000
+      internalID: 7947611179564166482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_18
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 596
+        width: 51
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba4f80c417602450800000000000000
+      internalID: 6061958437268310716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_19
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 589
+        width: 58
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a9eb663c137b1e0800000000000000
+      internalID: -2182220779125564833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_HealthBar_Frame_20
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 596
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91f11201b40f24b0800000000000000
+      internalID: -5463142664686669412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      01_HealthBar_Frame_0: -6928735996257539509
+      01_HealthBar_Frame_1: -4492182425277766005
+      01_HealthBar_Frame_10: -298322516706754363
+      01_HealthBar_Frame_11: -1836940910883291639
+      01_HealthBar_Frame_12: -8265144870811662664
+      01_HealthBar_Frame_13: 2858332937707267541
+      01_HealthBar_Frame_14: -3042318847254519552
+      01_HealthBar_Frame_15: 7970032609229608060
+      01_HealthBar_Frame_16: 8068759867626748923
+      01_HealthBar_Frame_17: 7947611179564166482
+      01_HealthBar_Frame_18: 6061958437268310716
+      01_HealthBar_Frame_19: -2182220779125564833
+      01_HealthBar_Frame_2: 5740149852490866779
+      01_HealthBar_Frame_20: -5463142664686669412
+      01_HealthBar_Frame_3: -3533848873042699715
+      01_HealthBar_Frame_4: 2775601357950410746
+      01_HealthBar_Frame_5: -5011424769721444059
+      01_HealthBar_Frame_6: 4121592047488810136
+      01_HealthBar_Frame_7: 2968476362435442475
+      01_HealthBar_Frame_8: 5687435006499175448
+      01_HealthBar_Frame_9: -9143137934739788447
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

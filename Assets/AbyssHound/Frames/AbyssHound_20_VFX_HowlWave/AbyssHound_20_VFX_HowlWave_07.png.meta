@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 3aaabe79068caf54c9235c19fc00215a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3374791931306185227
+    second: AbyssHound_20_VFX_HowlWave_07_0
+  - first:
+      213: -2274300679291223789
+    second: AbyssHound_20_VFX_HowlWave_07_1
+  - first:
+      213: 1868252979101102116
+    second: AbyssHound_20_VFX_HowlWave_07_2
+  - first:
+      213: 4908546507200128893
+    second: AbyssHound_20_VFX_HowlWave_07_3
+  - first:
+      213: -3205007377355418388
+    second: AbyssHound_20_VFX_HowlWave_07_4
+  - first:
+      213: 4009273371040653434
+    second: AbyssHound_20_VFX_HowlWave_07_5
+  - first:
+      213: -4278588752288806351
+    second: AbyssHound_20_VFX_HowlWave_07_6
+  - first:
+      213: -8493003703537271111
+    second: AbyssHound_20_VFX_HowlWave_07_7
+  - first:
+      213: 2089456652282357761
+    second: AbyssHound_20_VFX_HowlWave_07_8
+  - first:
+      213: 2782014907173213749
+    second: AbyssHound_20_VFX_HowlWave_07_9
+  - first:
+      213: 4161345006826600643
+    second: AbyssHound_20_VFX_HowlWave_07_10
+  - first:
+      213: -3349683708841313497
+    second: AbyssHound_20_VFX_HowlWave_07_11
+  - first:
+      213: 6793840111446625733
+    second: AbyssHound_20_VFX_HowlWave_07_12
+  - first:
+      213: 4612732000075660061
+    second: AbyssHound_20_VFX_HowlWave_07_13
+  - first:
+      213: 2312065539216072725
+    second: AbyssHound_20_VFX_HowlWave_07_14
+  - first:
+      213: 326739003266151034
+    second: AbyssHound_20_VFX_HowlWave_07_15
+  - first:
+      213: -5741360474371333510
+    second: AbyssHound_20_VFX_HowlWave_07_16
+  - first:
+      213: -8718422477530945594
+    second: AbyssHound_20_VFX_HowlWave_07_17
+  - first:
+      213: -2469955416240408749
+    second: AbyssHound_20_VFX_HowlWave_07_18
+  - first:
+      213: 2048827355040031628
+    second: AbyssHound_20_VFX_HowlWave_07_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_0
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 727
+        width: 238
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b021c50916ba5de20800000000000000
+      internalID: 3374791931306185227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_1
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 711
+        width: 205
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 311ca6af49f0070e0800000000000000
+      internalID: -2274300679291223789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_2
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 771
+        width: 144
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420f2e1af2e5de910800000000000000
+      internalID: 1868252979101102116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_3
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 640
+        width: 106
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77e52daa09ae1440800000000000000
+      internalID: 4908546507200128893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_4
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 599
+        width: 98
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4593a65c68583d0800000000000000
+      internalID: -3205007377355418388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_5
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 616
+        width: 104
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a70af4093ecc3a730800000000000000
+      internalID: 4009273371040653434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_6
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 459
+        width: 124
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a08dfd2366f94c0800000000000000
+      internalID: -4278588752288806351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_7
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 347
+        width: 96
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be7596212ac22a80800000000000000
+      internalID: -8493003703537271111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_8
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 515
+        width: 44
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108eddc31cd3ffc10800000000000000
+      internalID: 2089456652282357761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_9
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 463
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53696ed71d3bb9620800000000000000
+      internalID: 2782014907173213749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_10
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 458
+        width: 102
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8beb76c3110c930800000000000000
+      internalID: 4161345006826600643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_11
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 397
+        width: 57
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bb9980a688381d0800000000000000
+      internalID: -3349683708841313497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_12
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 379
+        width: 72
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd83970691984e50800000000000000
+      internalID: 6793840111446625733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_13
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 389
+        width: 60
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b36949057b30040800000000000000
+      internalID: 4612732000075660061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_14
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 267
+        width: 41
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510656aab5b161020800000000000000
+      internalID: 2312065539216072725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_15
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 287
+        width: 119
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72b1ff646fc88400800000000000000
+      internalID: 326739003266151034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_16
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 255
+        width: 148
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72e0ad41179250b0800000000000000
+      internalID: -5741360474371333510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_17
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 129
+        width: 63
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7acf8e2f0f10780800000000000000
+      internalID: -8718422477530945594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_18
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 155
+        width: 201
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35730f3a2a4f8bdd0800000000000000
+      internalID: -2469955416240408749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_20_VFX_HowlWave_07_19
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 158
+        width: 174
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83a34fcf95ee6c10800000000000000
+      internalID: 2048827355040031628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AbyssHound_20_VFX_HowlWave_07_0: 3374791931306185227
+      AbyssHound_20_VFX_HowlWave_07_1: -2274300679291223789
+      AbyssHound_20_VFX_HowlWave_07_10: 4161345006826600643
+      AbyssHound_20_VFX_HowlWave_07_11: -3349683708841313497
+      AbyssHound_20_VFX_HowlWave_07_12: 6793840111446625733
+      AbyssHound_20_VFX_HowlWave_07_13: 4612732000075660061
+      AbyssHound_20_VFX_HowlWave_07_14: 2312065539216072725
+      AbyssHound_20_VFX_HowlWave_07_15: 326739003266151034
+      AbyssHound_20_VFX_HowlWave_07_16: -5741360474371333510
+      AbyssHound_20_VFX_HowlWave_07_17: -8718422477530945594
+      AbyssHound_20_VFX_HowlWave_07_18: -2469955416240408749
+      AbyssHound_20_VFX_HowlWave_07_19: 2048827355040031628
+      AbyssHound_20_VFX_HowlWave_07_2: 1868252979101102116
+      AbyssHound_20_VFX_HowlWave_07_3: 4908546507200128893
+      AbyssHound_20_VFX_HowlWave_07_4: -3205007377355418388
+      AbyssHound_20_VFX_HowlWave_07_5: 4009273371040653434
+      AbyssHound_20_VFX_HowlWave_07_6: -4278588752288806351
+      AbyssHound_20_VFX_HowlWave_07_7: -8493003703537271111
+      AbyssHound_20_VFX_HowlWave_07_8: 2089456652282357761
+      AbyssHound_20_VFX_HowlWave_07_9: 2782014907173213749
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

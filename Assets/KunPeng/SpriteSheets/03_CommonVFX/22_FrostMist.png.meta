@@ -1,0 +1,477 @@
+fileFormatVersion: 2
+guid: 7eacd65f7fef0914fa89af82f4356741
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2851539181196690732
+    second: 22_FrostMist_0
+  - first:
+      213: -888510565259902417
+    second: 22_FrostMist_1
+  - first:
+      213: 8809319807437372802
+    second: 22_FrostMist_2
+  - first:
+      213: -8069115589459374593
+    second: 22_FrostMist_3
+  - first:
+      213: -4100694947964853991
+    second: 22_FrostMist_4
+  - first:
+      213: -838520507265859725
+    second: 22_FrostMist_5
+  - first:
+      213: -8953301472544309452
+    second: 22_FrostMist_6
+  - first:
+      213: 5148334515923349270
+    second: 22_FrostMist_7
+  - first:
+      213: 533320591759346745
+    second: 22_FrostMist_8
+  - first:
+      213: -2709193857971355662
+    second: 22_FrostMist_9
+  - first:
+      213: 5497928860767093009
+    second: 22_FrostMist_10
+  - first:
+      213: -4182028659482295533
+    second: 22_FrostMist_11
+  - first:
+      213: 4263586701554278280
+    second: KunPeng_FrostMist_00
+  - first:
+      213: 4882527765837329939
+    second: KunPeng_FrostMist_01
+  - first:
+      213: 4979636376387305387
+    second: KunPeng_FrostMist_02
+  - first:
+      213: -5247836498332091809
+    second: KunPeng_FrostMist_03
+  - first:
+      213: 7503349557916503889
+    second: KunPeng_FrostMist_04
+  - first:
+      213: -5064001934197394452
+    second: KunPeng_FrostMist_05
+  - first:
+      213: 546317600687690713
+    second: KunPeng_FrostMist_06
+  - first:
+      213: -5168261033337743068
+    second: KunPeng_FrostMist_07
+  - first:
+      213: -900819481029813210
+    second: KunPeng_FrostMist_08
+  - first:
+      213: 6963897937165255953
+    second: KunPeng_FrostMist_09
+  - first:
+      213: 5532715298727968152
+    second: KunPeng_FrostMist_10
+  - first:
+      213: 4845809761767027755
+    second: KunPeng_FrostMist_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KunPeng_FrostMist_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fd83ff38d4b2b30800000000000000
+      internalID: 4263586701554278280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_FrostMist_01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31637b0622932c340800000000000000
+      internalID: 4882527765837329939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_FrostMist_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafbd2da6e83b1540800000000000000
+      internalID: 4979636376387305387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_FrostMist_03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5af59d4280fb27b0800000000000000
+      internalID: -5247836498332091809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_FrostMist_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 512
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f82312ba0412860800000000000000
+      internalID: 7503349557916503889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_FrostMist_05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 512
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3f542321d09b9b0800000000000000
+      internalID: -5064001934197394452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_FrostMist_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 512
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3988b96f8e49700800000000000000
+      internalID: 546317600687690713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_FrostMist_07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 256
+        width: 512
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429196909f5a648b0800000000000000
+      internalID: -5168261033337743068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_FrostMist_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c577a6475af73f0800000000000000
+      internalID: -900819481029813210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_FrostMist_09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1158fcc074cb4a060800000000000000
+      internalID: 6963897937165255953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_FrostMist_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89dbc08204728cc40800000000000000
+      internalID: 5532715298727968152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_FrostMist_11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b247e3bdd46cf3340800000000000000
+      internalID: 4845809761767027755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      22_FrostMist_0: -2851539181196690732
+      22_FrostMist_1: -888510565259902417
+      22_FrostMist_10: 5497928860767093009
+      22_FrostMist_11: -4182028659482295533
+      22_FrostMist_2: 8809319807437372802
+      22_FrostMist_3: -8069115589459374593
+      22_FrostMist_4: -4100694947964853991
+      22_FrostMist_5: -838520507265859725
+      22_FrostMist_6: -8953301472544309452
+      22_FrostMist_7: 5148334515923349270
+      22_FrostMist_8: 533320591759346745
+      22_FrostMist_9: -2709193857971355662
+      KunPeng_FrostMist_00: 4263586701554278280
+      KunPeng_FrostMist_01: 4882527765837329939
+      KunPeng_FrostMist_02: 4979636376387305387
+      KunPeng_FrostMist_03: -5247836498332091809
+      KunPeng_FrostMist_04: 7503349557916503889
+      KunPeng_FrostMist_05: -5064001934197394452
+      KunPeng_FrostMist_06: 546317600687690713
+      KunPeng_FrostMist_07: -5168261033337743068
+      KunPeng_FrostMist_08: -900819481029813210
+      KunPeng_FrostMist_09: 6963897937165255953
+      KunPeng_FrostMist_10: 5532715298727968152
+      KunPeng_FrostMist_11: 4845809761767027755
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

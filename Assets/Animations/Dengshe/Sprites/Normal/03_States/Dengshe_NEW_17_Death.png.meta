@@ -1,0 +1,581 @@
+fileFormatVersion: 2
+guid: c514b3e495ffcd347805d29900a6e3f6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4483921992322473046
+    second: Dengshe_NEW_17_Death_0
+  - first:
+      213: 232272435259822443
+    second: Dengshe_NEW_17_Death_1
+  - first:
+      213: 1084176574543818250
+    second: Dengshe_NEW_17_Death_2
+  - first:
+      213: 1204381914235432690
+    second: Dengshe_NEW_17_Death_3
+  - first:
+      213: -5919501009419432672
+    second: Dengshe_NEW_17_Death_4
+  - first:
+      213: 2195703558815392859
+    second: Dengshe_NEW_17_Death_5
+  - first:
+      213: 2102503710313667619
+    second: Dengshe_NEW_17_Death_6
+  - first:
+      213: 9092635413577378389
+    second: Dengshe_NEW_17_Death_7
+  - first:
+      213: 1985043339034873017
+    second: Dengshe_NEW_17_Death_8
+  - first:
+      213: -1553375370553983044
+    second: Dengshe_NEW_17_Death_9
+  - first:
+      213: 5537296034046094073
+    second: Dengshe_NEW_17_Death_10
+  - first:
+      213: -4711048533349223508
+    second: Dengshe_NEW_17_Death_11
+  - first:
+      213: 7641834318546446159
+    second: Dengshe_NEW_17_Death_12
+  - first:
+      213: 1789934167967675042
+    second: Dengshe_NEW_17_Death_13
+  - first:
+      213: -7056353807213848574
+    second: Dengshe_NEW_17_Death_14
+  - first:
+      213: -2015992850740183489
+    second: Dengshe_NEW_17_Death_15
+  - first:
+      213: 2500768860618895107
+    second: Dengshe_NEW_17_Death_16
+  - first:
+      213: 6492524784217375355
+    second: Dengshe_NEW_17_Death_17
+  - first:
+      213: -5324517846108731588
+    second: Dengshe_NEW_17_Death_18
+  - first:
+      213: 5958757479241174546
+    second: Dengshe_NEW_17_Death_01
+  - first:
+      213: 8031512507037362569
+    second: Dengshe_NEW_17_Death_02
+  - first:
+      213: -5923810199768286558
+    second: Dengshe_NEW_17_Death_03
+  - first:
+      213: 1839759404799609270
+    second: Dengshe_NEW_17_Death_04
+  - first:
+      213: 4373026623618408731
+    second: Dengshe_NEW_17_Death_05
+  - first:
+      213: -2223956577933923064
+    second: Dengshe_NEW_17_Death_06
+  - first:
+      213: 5949537135741953872
+    second: Dengshe_NEW_17_Death_07
+  - first:
+      213: 4261451497000528806
+    second: Dengshe_NEW_17_Death_08
+  - first:
+      213: 3799258939119914216
+    second: Dengshe_NEW_17_Death_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_17_Death_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3072
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e4fd44b52c1b250800000000000000
+      internalID: 5958757479241174546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_17_Death_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3072
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989a117821aa57f60800000000000000
+      internalID: 8031512507037362569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_17_Death_03
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3072
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aab9fd42066acda0800000000000000
+      internalID: -5923810199768286558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_17_Death_04
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3072
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9c3436e63288910800000000000000
+      internalID: 1839759404799609270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_17_Death_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2048
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b11e91e7b8c10bc30800000000000000
+      internalID: 4373026623618408731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_17_Death_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2048
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80dea50864be221e0800000000000000
+      internalID: -2223956577933923064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_17_Death_07
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2048
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057e4e1c080019250800000000000000
+      internalID: 5949537135741953872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_17_Death_08
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2048
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abe542fe87b32b30800000000000000
+      internalID: 4261451497000528806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_17_Death_09
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec48f330eda9b430800000000000000
+      internalID: 3799258939119914216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_17_Death_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa2f75b76d68dc40800000000000000
+      internalID: 5537296034046094073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_17_Death_11
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca33812b15efe9eb0800000000000000
+      internalID: -4711048533349223508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_17_Death_12
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47a95513df3d0a60800000000000000
+      internalID: 7641834318546446159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_17_Death_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a23c0d64af17d810800000000000000
+      internalID: 1789934167967675042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_17_Death_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2081b87399bc21e90800000000000000
+      internalID: -7056353807213848574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_17_Death_15
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e77e5fe21c504e0800000000000000
+      internalID: -2015992850740183489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_17_Death_16
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f2c82770484b220800000000000000
+      internalID: 2500768860618895107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_17_Death_0: -4483921992322473046
+      Dengshe_NEW_17_Death_01: 5958757479241174546
+      Dengshe_NEW_17_Death_02: 8031512507037362569
+      Dengshe_NEW_17_Death_03: -5923810199768286558
+      Dengshe_NEW_17_Death_04: 1839759404799609270
+      Dengshe_NEW_17_Death_05: 4373026623618408731
+      Dengshe_NEW_17_Death_06: -2223956577933923064
+      Dengshe_NEW_17_Death_07: 5949537135741953872
+      Dengshe_NEW_17_Death_08: 4261451497000528806
+      Dengshe_NEW_17_Death_09: 3799258939119914216
+      Dengshe_NEW_17_Death_1: 232272435259822443
+      Dengshe_NEW_17_Death_10: 5537296034046094073
+      Dengshe_NEW_17_Death_11: -4711048533349223508
+      Dengshe_NEW_17_Death_12: 7641834318546446159
+      Dengshe_NEW_17_Death_13: 1789934167967675042
+      Dengshe_NEW_17_Death_14: -7056353807213848574
+      Dengshe_NEW_17_Death_15: -2015992850740183489
+      Dengshe_NEW_17_Death_16: 2500768860618895107
+      Dengshe_NEW_17_Death_17: 6492524784217375355
+      Dengshe_NEW_17_Death_18: -5324517846108731588
+      Dengshe_NEW_17_Death_2: 1084176574543818250
+      Dengshe_NEW_17_Death_3: 1204381914235432690
+      Dengshe_NEW_17_Death_4: -5919501009419432672
+      Dengshe_NEW_17_Death_5: 2195703558815392859
+      Dengshe_NEW_17_Death_6: 2102503710313667619
+      Dengshe_NEW_17_Death_7: 9092635413577378389
+      Dengshe_NEW_17_Death_8: 1985043339034873017
+      Dengshe_NEW_17_Death_9: -1553375370553983044
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

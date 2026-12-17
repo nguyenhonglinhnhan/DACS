@@ -1,0 +1,48 @@
+HƯỚNG DẪN UNITY 6 — SERPENT GUARDIAN
+
+1. CHUẨN BỊ
+- Giải nén ZIP. Mở project 2D Unity 6; Window > Package Manager, cài 2D Sprite nếu thiếu Sprite Editor.
+- Sao chép thư mục SerpentGuardian vào Assets, đường dẫn phải là Assets/SerpentGuardian.
+- Có thể bỏ 00_Concept và 03_Documentation khỏi project để giảm dung lượng.
+
+2. NHẬP TỰ ĐỘNG (TÙY CHỌN)
+- Giữ thư mục Editor trong Assets/SerpentGuardian để Unity biên dịch script.
+- Chọn Tools > Serpent Guardian > Import and Slice All. Script đặt Sprite Multiple, PPU 256,
+  max texture size 4096, no compression, alpha, Full Rect, và tách 196 frame với tên hai chữ số.
+- Script giữ ID của sprite có cùng tên khi chạy lại. Chỉ chạy trên đúng thư mục nêu trên.
+- Chưa chạy thử script trong Unity Editor ở môi trường tạo ZIP; nếu có lỗi biên dịch, dùng cách thủ công dưới đây.
+
+3. NHẬP THỦ CÔNG
+- Chọn PNG trong 01_Animations và 02_VFX. Inspector > Texture Type: Sprite (2D and UI).
+- Sprite Mode: Multiple; Pixels Per Unit: 256 (đề xuất, giữ đồng nhất nếu đổi).
+- Mesh Type: Full Rect; Filter Mode: Bilinear; Wrap Mode: Clamp; Generate Mip Maps: off.
+- Max Size: 4096; Compression: None; Alpha Source: Input Texture Alpha; Alpha Is Transparency: on.
+- Nếu có Non Power of 2: None. Tắt override giảm kích thước ở platform đang sử dụng. Apply.
+- Sprite Editor > Slice > Grid By Cell Size; X=1024, Y=1024; Offset=0, Padding=0; Pivot:
+  Bottom Center đối với 01–16 và 21; Center đối với 17–20. Slice rồi Apply.
+- Frame order: trái sang phải, từ hàng trên xuống. Tên chuẩn 01_Idle_01 đến 01_Idle_08, v.v.
+- JSON mô tả tọa độ sprite theo Unity (gốc trái dưới), nguồn cắt theo ảnh (gốc trái trên).
+
+4. ANIMATOR
+- Tạo GameObject SerpentGuardian, thêm SpriteRenderer và Animator.
+- Tạo Animator Controller và Animation Clip riêng cho 01–16. Kéo sprite theo thứ tự vào Animation Window.
+- FPS đề xuất trong JSON. Idle, Move loop; các đòn đánh, Hurt, Knockback, Die, Spawn không loop.
+- Defense và VFX Defense: nếu cần duy trì phòng thủ, tách frame 04–06 thành clip Hold loop;
+  dùng frame 01–03 Enter, 07–08 Exit. VFX Warning loop độc lập.
+- Đặt VFX thành GameObject riêng có SpriteRenderer, Animator, vị trí theo WeaponPoint/HitPoint/GroundPoint.
+- Dịch chuyển Move/Dodge/Knockback bằng Rigidbody2D hoặc controller; sprite chỉ minh họa tư thế,
+  không chứa root motion. Dùng animation event theo frame thực tế cho hitbox/phát VFX.
+- Kiểm tra chuyển tiếp Idle/Move/Attack, hướng mặt, loop, hình cắt, căn chân, collider và VFX tại runtime.
+
+5. CHẤT LƯỢNG & HIỆU NĂNG
+- PNG gốc đã được nội suy Lanczos, không phải bản vẽ gốc 4K. Không kéo giãn phi tỷ lệ.
+- 21 atlas không nén có thể chiếm khoảng 784 MiB RGBA32 nếu tải đồng thời, chưa tính overhead.
+  Nên quản lý tải theo cảnh, tránh giữ toàn bộ atlas trong bộ nhớ không cần thiết;
+  cân nhắc bản 512 px/frame hoặc texture compression riêng cho build nếu phù hợp.
+- Báo cáo QA có danh sách frame sát biên nguồn. Những chi tiết đã bị cắt trong ảnh nguồn không thể khôi phục bằng padding.
+- Kiểm tra trực tiếp Unity trước khi dùng sản xuất.
+
+Tài liệu Unity:
+https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/sprite/sprite-editor-window-reference/reference
+https://docs.unity.cn/Documentation/Manual/texture-type-sprite.html
+https://docs.unity3d.com/6000.0/Documentation/Manual/sprite/sprite-editor/sprite-editor-data-provider-api.html

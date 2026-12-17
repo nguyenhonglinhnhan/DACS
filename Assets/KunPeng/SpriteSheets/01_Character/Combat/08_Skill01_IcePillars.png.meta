@@ -1,0 +1,477 @@
+fileFormatVersion: 2
+guid: 1e3fedda8e650d248960b4a4e46ff595
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2142795409974775263
+    second: 08_Skill01_IcePillars_0
+  - first:
+      213: 934753294809488425
+    second: 08_Skill01_IcePillars_1
+  - first:
+      213: 3191259481522814676
+    second: 08_Skill01_IcePillars_2
+  - first:
+      213: -2517408477925543440
+    second: 08_Skill01_IcePillars_3
+  - first:
+      213: -6609818996465760194
+    second: 08_Skill01_IcePillars_4
+  - first:
+      213: 5636592790161275575
+    second: 08_Skill01_IcePillars_5
+  - first:
+      213: -405432654338725622
+    second: 08_Skill01_IcePillars_6
+  - first:
+      213: -2785127446484105006
+    second: 08_Skill01_IcePillars_7
+  - first:
+      213: 80857443357328591
+    second: 08_Skill01_IcePillars_8
+  - first:
+      213: 232133527966648777
+    second: 08_Skill01_IcePillars_9
+  - first:
+      213: 6169160815754521281
+    second: 08_Skill01_IcePillars_10
+  - first:
+      213: -8877993588754821475
+    second: 08_Skill01_IcePillars_11
+  - first:
+      213: -2014594538632487416
+    second: KunPeng_Skill01_IcePillars_00
+  - first:
+      213: -3556685924410048773
+    second: KunPeng_Skill01_IcePillars_01
+  - first:
+      213: 8126625112999137297
+    second: KunPeng_Skill01_IcePillars_02
+  - first:
+      213: -8158757653645551321
+    second: KunPeng_Skill01_IcePillars_03
+  - first:
+      213: -2402677409790235907
+    second: KunPeng_Skill01_IcePillars_04
+  - first:
+      213: 921990317289163639
+    second: KunPeng_Skill01_IcePillars_05
+  - first:
+      213: 193858396023642379
+    second: KunPeng_Skill01_IcePillars_06
+  - first:
+      213: -358301600071179816
+    second: KunPeng_Skill01_IcePillars_07
+  - first:
+      213: -2744550587544023568
+    second: KunPeng_Skill01_IcePillars_08
+  - first:
+      213: -6814664843784172948
+    second: KunPeng_Skill01_IcePillars_09
+  - first:
+      213: -596936307094687900
+    second: KunPeng_Skill01_IcePillars_10
+  - first:
+      213: -3740974975620940955
+    second: KunPeng_Skill01_IcePillars_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KunPeng_Skill01_IcePillars_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3809, y: 0.5938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e5e5ed0f8ba04e0800000000000000
+      internalID: -2014594538632487416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill01_IcePillars_01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3809, y: 0.5938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe38e1fefc14aec0800000000000000
+      internalID: -3556685924410048773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill01_IcePillars_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3809, y: 0.5938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110151bcb7297c070800000000000000
+      internalID: 8126625112999137297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill01_IcePillars_03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3809, y: 0.5938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72915f5142546ce80800000000000000
+      internalID: -8158757653645551321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill01_IcePillars_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3809, y: 0.5938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfae89f20a9f7aed0800000000000000
+      internalID: -2402677409790235907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill01_IcePillars_05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3809, y: 0.5938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77bce540f419bcc00800000000000000
+      internalID: 921990317289163639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill01_IcePillars_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3809, y: 0.5938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0957bf1f29b0b200800000000000000
+      internalID: 193858396023642379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill01_IcePillars_07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3809, y: 0.5938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1ad45d79e070bf0800000000000000
+      internalID: -358301600071179816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill01_IcePillars_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3809, y: 0.5938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd495928c569e9d0800000000000000
+      internalID: -2744550587544023568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill01_IcePillars_09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3809, y: 0.5938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ac6e22e627d61a0800000000000000
+      internalID: -6814664843784172948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill01_IcePillars_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3809, y: 0.5938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f6616679147b7f0800000000000000
+      internalID: -596936307094687900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill01_IcePillars_11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3809, y: 0.5938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bfc788413651cc0800000000000000
+      internalID: -3740974975620940955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      08_Skill01_IcePillars_0: 2142795409974775263
+      08_Skill01_IcePillars_1: 934753294809488425
+      08_Skill01_IcePillars_10: 6169160815754521281
+      08_Skill01_IcePillars_11: -8877993588754821475
+      08_Skill01_IcePillars_2: 3191259481522814676
+      08_Skill01_IcePillars_3: -2517408477925543440
+      08_Skill01_IcePillars_4: -6609818996465760194
+      08_Skill01_IcePillars_5: 5636592790161275575
+      08_Skill01_IcePillars_6: -405432654338725622
+      08_Skill01_IcePillars_7: -2785127446484105006
+      08_Skill01_IcePillars_8: 80857443357328591
+      08_Skill01_IcePillars_9: 232133527966648777
+      KunPeng_Skill01_IcePillars_00: -2014594538632487416
+      KunPeng_Skill01_IcePillars_01: -3556685924410048773
+      KunPeng_Skill01_IcePillars_02: 8126625112999137297
+      KunPeng_Skill01_IcePillars_03: -8158757653645551321
+      KunPeng_Skill01_IcePillars_04: -2402677409790235907
+      KunPeng_Skill01_IcePillars_05: 921990317289163639
+      KunPeng_Skill01_IcePillars_06: 193858396023642379
+      KunPeng_Skill01_IcePillars_07: -358301600071179816
+      KunPeng_Skill01_IcePillars_08: -2744550587544023568
+      KunPeng_Skill01_IcePillars_09: -6814664843784172948
+      KunPeng_Skill01_IcePillars_10: -596936307094687900
+      KunPeng_Skill01_IcePillars_11: -3740974975620940955
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

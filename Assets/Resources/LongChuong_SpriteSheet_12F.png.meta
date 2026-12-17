@@ -1,0 +1,649 @@
+fileFormatVersion: 2
+guid: e4282dcb91afb934abc68e06e76bb019
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5544687808104707711
+    second: LongChuong_SpriteSheet_12F_0
+  - first:
+      213: 6846354224004165261
+    second: LongChuong_SpriteSheet_12F_1
+  - first:
+      213: 6806198636280587411
+    second: LongChuong_SpriteSheet_12F_2
+  - first:
+      213: 7404047917745354545
+    second: LongChuong_SpriteSheet_12F_3
+  - first:
+      213: 1365426100034000884
+    second: LongChuong_SpriteSheet_12F_4
+  - first:
+      213: -3232369612212235898
+    second: LongChuong_SpriteSheet_12F_5
+  - first:
+      213: 5550860967044838036
+    second: LongChuong_SpriteSheet_12F_6
+  - first:
+      213: 3449304912937273479
+    second: LongChuong_SpriteSheet_12F_7
+  - first:
+      213: 6280346453476957170
+    second: LongChuong_SpriteSheet_12F_8
+  - first:
+      213: -4888733300931888659
+    second: LongChuong_SpriteSheet_12F_9
+  - first:
+      213: 9039927335424512121
+    second: LongChuong_SpriteSheet_12F_10
+  - first:
+      213: 6372484349345852079
+    second: LongChuong_SpriteSheet_12F_11
+  - first:
+      213: -1059085871627209584
+    second: LongChuong_SpriteSheet_12F_12
+  - first:
+      213: -4053174316212684336
+    second: LongChuong_SpriteSheet_12F_13
+  - first:
+      213: 1041972154630611257
+    second: LongChuong_SpriteSheet_12F_14
+  - first:
+      213: -4057708771827707572
+    second: LongChuong_SpriteSheet_12F_15
+  - first:
+      213: 5671997484601290955
+    second: LongChuong_SpriteSheet_12F_16
+  - first:
+      213: 7981103700506386740
+    second: LongChuong_SpriteSheet_12F_17
+  - first:
+      213: -3833036054510427772
+    second: LongChuong_SpriteSheet_12F_18
+  - first:
+      213: 588755348721374792
+    second: LongChuong_SpriteSheet_12F_19
+  - first:
+      213: -5393331259728244906
+    second: LongChuong_SpriteSheet_12F_20
+  - first:
+      213: 7673231445796827364
+    second: LongChuong_SpriteSheet_12F_21
+  - first:
+      213: -8998311969214476971
+    second: LongChuong_SpriteSheet_12F_22
+  - first:
+      213: 3674380616805286265
+    second: LongChuong_SpriteSheet_12F_23
+  - first:
+      213: -4671808853562389134
+    second: LongChuong_SpriteSheet_12F_24
+  - first:
+      213: -8454189776862220195
+    second: LongChuong_SpriteSheet_12F_25
+  - first:
+      213: 9015864060440763095
+    second: LongChuong_SpriteSheet_12F_26
+  - first:
+      213: 2716234517276997549
+    second: LongChuong_SpriteSheet_12F_27
+  - first:
+      213: 9002394101717451446
+    second: LongChuong_SpriteSheet_12F_28
+  - first:
+      213: 4886122430180542335
+    second: LongChuong_SpriteSheet_12F_29
+  - first:
+      213: -629144486518801340
+    second: LongChuong_SpriteSheet_12F_30
+  - first:
+      213: 8980899005504190646
+    second: LongChuong_SpriteSheet_12F_31
+  - first:
+      213: 5907152901711249324
+    second: LongChuong_SpriteSheet_12F_32
+  - first:
+      213: -4190395535219100307
+    second: LongChuong_SpriteSheet_12F_33
+  - first:
+      213: 6970023997998879855
+    second: LongChuong_SpriteSheet_12F_34
+  - first:
+      213: -4149261404216692593
+    second: LongChuong_SpriteSheet_12F_35
+  - first:
+      213: -3297934168182292484
+    second: LongChuong_SpriteSheet_12F_36
+  - first:
+      213: 2297891568172924163
+    second: LongChuong_SpriteSheet_12F_37
+  - first:
+      213: -7360248794968007849
+    second: LongChuong_SpriteSheet_12F_38
+  - first:
+      213: -3812744948594583175
+    second: LongChuong_SpriteSheet_12F_39
+  - first:
+      213: -4491861881801773159
+    second: LongChuong_SpriteSheet_12F_40
+  - first:
+      213: 722809760898862161
+    second: LongChuong_SpriteSheet_12F_41
+  - first:
+      213: -8777762672090378696
+    second: LongChuong_SpriteSheet_12F_42
+  - first:
+      213: -27494255697274823
+    second: LongChuong_SpriteSheet_12F_43
+  - first:
+      213: -6301186329828897011
+    second: LongChuong_SpriteSheet_12F_44
+  - first:
+      213: 302481664141198293
+    second: LongChuong_SpriteSheet_12F_45
+  - first:
+      213: 4517401863124768099
+    second: LongChuong_SpriteSheet_12F_46
+  - first:
+      213: 1569882904637155611
+    second: LongChuong_SpriteSheet_12F_47
+  - first:
+      213: 541638481222980234
+    second: LongChuong_SpriteSheet_12F_48
+  - first:
+      213: 4494744520612526791
+    second: LongChuong_SpriteSheet_12F_49
+  - first:
+      213: 3625968759841067835
+    second: LongChuong_SpriteSheet_12F_50
+  - first:
+      213: 576221363637981889
+    second: LongChuong_SpriteSheet_12F_51
+  - first:
+      213: -8011165347595831821
+    second: LongChuong_SpriteSheet_12F_52
+  - first:
+      213: -4968367531236298309
+    second: LongChuong_SpriteSheet_12F_53
+  - first:
+      213: 1829743202934762225
+    second: LongChuong_SpriteSheet_12F_54
+  - first:
+      213: -4987020787394842215
+    second: LongChuong_SpriteSheet_12F_55
+  - first:
+      213: 1058857254233803395
+    second: LongChuong_SpriteSheet_12F_56
+  - first:
+      213: -3341567829624551314
+    second: LongChuong_SpriteSheet_12F_57
+  - first:
+      213: -6151016108090595023
+    second: LongChuong_SpriteSheet_12F_58
+  - first:
+      213: -881180972078218549
+    second: LongChuong_SpriteSheet_12F_59
+  - first:
+      213: -3486734336449067904
+    second: LongChuong_SpriteSheet_12F_60
+  - first:
+      213: 1158707928933301204
+    second: LongChuong_SpriteSheet_12F_61
+  - first:
+      213: -4167288786973072399
+    second: LongChuong_SpriteSheet_12F_62
+  - first:
+      213: 5708842827199005625
+    second: LongChuong_SpriteSheet_12F_63
+  - first:
+      213: -35869371477626137
+    second: LongChuong_SpriteSheet_12F_64
+  - first:
+      213: -1758874592029245796
+    second: LongChuong_SpriteSheet_12F_65
+  - first:
+      213: -1340208013038423897
+    second: LongChuong_SpriteSheet_12F_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LongChuong_SpriteSheet_12F_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189ca77c0df4d03b0800000000000000
+      internalID: -5544687808104707711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongChuong_SpriteSheet_12F_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e6348a4e2230f50800000000000000
+      internalID: 6846354224004165261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongChuong_SpriteSheet_12F_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394a0425999747e50800000000000000
+      internalID: 6806198636280587411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongChuong_SpriteSheet_12F_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137be255a5670c660800000000000000
+      internalID: 7404047917745354545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongChuong_SpriteSheet_12F_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7d29bbdc7f2f210800000000000000
+      internalID: 1365426100034000884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongChuong_SpriteSheet_12F_5
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6819259a6f05423d0800000000000000
+      internalID: -3232369612212235898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongChuong_SpriteSheet_12F_6
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492f94ac3ae980d40800000000000000
+      internalID: 5550860967044838036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongChuong_SpriteSheet_12F_7
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788c2a90b846edf20800000000000000
+      internalID: 3449304912937273479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongChuong_SpriteSheet_12F_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fbd0e123d5482750800000000000000
+      internalID: 6280346453476957170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongChuong_SpriteSheet_12F_9
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9f454e6fab72cb0800000000000000
+      internalID: -4888733300931888659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongChuong_SpriteSheet_12F_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97052571406447d70800000000000000
+      internalID: 9039927335424512121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongChuong_SpriteSheet_12F_11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faaee7bb0cc9f6850800000000000000
+      internalID: 6372484349345852079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LongChuong_SpriteSheet_12F_0: -5544687808104707711
+      LongChuong_SpriteSheet_12F_1: 6846354224004165261
+      LongChuong_SpriteSheet_12F_10: 9039927335424512121
+      LongChuong_SpriteSheet_12F_11: 6372484349345852079
+      LongChuong_SpriteSheet_12F_12: -1059085871627209584
+      LongChuong_SpriteSheet_12F_13: -4053174316212684336
+      LongChuong_SpriteSheet_12F_14: 1041972154630611257
+      LongChuong_SpriteSheet_12F_15: -4057708771827707572
+      LongChuong_SpriteSheet_12F_16: 5671997484601290955
+      LongChuong_SpriteSheet_12F_17: 7981103700506386740
+      LongChuong_SpriteSheet_12F_18: -3833036054510427772
+      LongChuong_SpriteSheet_12F_19: 588755348721374792
+      LongChuong_SpriteSheet_12F_2: 6806198636280587411
+      LongChuong_SpriteSheet_12F_20: -5393331259728244906
+      LongChuong_SpriteSheet_12F_21: 7673231445796827364
+      LongChuong_SpriteSheet_12F_22: -8998311969214476971
+      LongChuong_SpriteSheet_12F_23: 3674380616805286265
+      LongChuong_SpriteSheet_12F_24: -4671808853562389134
+      LongChuong_SpriteSheet_12F_25: -8454189776862220195
+      LongChuong_SpriteSheet_12F_26: 9015864060440763095
+      LongChuong_SpriteSheet_12F_27: 2716234517276997549
+      LongChuong_SpriteSheet_12F_28: 9002394101717451446
+      LongChuong_SpriteSheet_12F_29: 4886122430180542335
+      LongChuong_SpriteSheet_12F_3: 7404047917745354545
+      LongChuong_SpriteSheet_12F_30: -629144486518801340
+      LongChuong_SpriteSheet_12F_31: 8980899005504190646
+      LongChuong_SpriteSheet_12F_32: 5907152901711249324
+      LongChuong_SpriteSheet_12F_33: -4190395535219100307
+      LongChuong_SpriteSheet_12F_34: 6970023997998879855
+      LongChuong_SpriteSheet_12F_35: -4149261404216692593
+      LongChuong_SpriteSheet_12F_36: -3297934168182292484
+      LongChuong_SpriteSheet_12F_37: 2297891568172924163
+      LongChuong_SpriteSheet_12F_38: -7360248794968007849
+      LongChuong_SpriteSheet_12F_39: -3812744948594583175
+      LongChuong_SpriteSheet_12F_4: 1365426100034000884
+      LongChuong_SpriteSheet_12F_40: -4491861881801773159
+      LongChuong_SpriteSheet_12F_41: 722809760898862161
+      LongChuong_SpriteSheet_12F_42: -8777762672090378696
+      LongChuong_SpriteSheet_12F_43: -27494255697274823
+      LongChuong_SpriteSheet_12F_44: -6301186329828897011
+      LongChuong_SpriteSheet_12F_45: 302481664141198293
+      LongChuong_SpriteSheet_12F_46: 4517401863124768099
+      LongChuong_SpriteSheet_12F_47: 1569882904637155611
+      LongChuong_SpriteSheet_12F_48: 541638481222980234
+      LongChuong_SpriteSheet_12F_49: 4494744520612526791
+      LongChuong_SpriteSheet_12F_5: -3232369612212235898
+      LongChuong_SpriteSheet_12F_50: 3625968759841067835
+      LongChuong_SpriteSheet_12F_51: 576221363637981889
+      LongChuong_SpriteSheet_12F_52: -8011165347595831821
+      LongChuong_SpriteSheet_12F_53: -4968367531236298309
+      LongChuong_SpriteSheet_12F_54: 1829743202934762225
+      LongChuong_SpriteSheet_12F_55: -4987020787394842215
+      LongChuong_SpriteSheet_12F_56: 1058857254233803395
+      LongChuong_SpriteSheet_12F_57: -3341567829624551314
+      LongChuong_SpriteSheet_12F_58: -6151016108090595023
+      LongChuong_SpriteSheet_12F_59: -881180972078218549
+      LongChuong_SpriteSheet_12F_6: 5550860967044838036
+      LongChuong_SpriteSheet_12F_60: -3486734336449067904
+      LongChuong_SpriteSheet_12F_61: 1158707928933301204
+      LongChuong_SpriteSheet_12F_62: -4167288786973072399
+      LongChuong_SpriteSheet_12F_63: 5708842827199005625
+      LongChuong_SpriteSheet_12F_64: -35869371477626137
+      LongChuong_SpriteSheet_12F_65: -1758874592029245796
+      LongChuong_SpriteSheet_12F_66: -1340208013038423897
+      LongChuong_SpriteSheet_12F_7: 3449304912937273479
+      LongChuong_SpriteSheet_12F_8: 6280346453476957170
+      LongChuong_SpriteSheet_12F_9: -4888733300931888659
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

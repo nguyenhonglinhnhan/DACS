@@ -1,0 +1,22 @@
+﻿Sheet,Frames,SourceSize,OutputSize,Mode,Scale,Source edge risk frames,Notes
+Idle,8,1774x887,4096x2048,RGBA,1.7249,"01(R), 02(L/R), 03(L/R), 04(L/R), 05(R), 06(L/R), 07(L/R), 08(L/R)","Dùng phiên bản màu trầm thứ hai, khôi phục đúng ID ảnh. Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất."
+Move,8,1774x887,4096x2048,RGBA,1.7961,"03(R), 04(L)",Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất.
+Attack,8,1774x887,4096x2048,RGBA,1.9892,"05(R), 06(L)",Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất.
+SweepAttack,8,1774x887,4096x2048,RGBA,1.8182,"05(R), 06(L/R), 07(L)",Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất.
+HeavyAttack,12,1448x1086,4096x3072,RGBA,2.2356,,
+ComboAttack,16,1254x1254,4096x4096,RGBA,2.543,"04(R), 05(R), 06(L)",Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất.
+Defense,8,1774x887,4096x2048,RGBA,1.8878,,"Chọn biến thể nền trong suốt đầu tiên, không chọn bản nền trắng."
+Parry,8,1774x887,4096x2048,RGBA,1.8005,"04(R), 05(R), 06(L/R)",Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất.
+CounterAttack,12,1448x1086,4096x3072,RGBA,2.209,"06(R), 07(L/R), 08(L)",Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất.
+Dodge,8,1774x887,4096x2048,RGBA,1.8049,,
+Hurt,4,2172x724,4096x1024,RGBA,1.3578,"01(R), 02(L/R), 03(L)",Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất.
+Knockback,8,1774x887,4096x2048,RGBA,1.8182,"02(R), 03(L/R), 04(L), 05(R)",Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất.
+Die,12,1448x1086,4096x3072,RGBA,2.1958,04(R),Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất.
+Spawn,8,1774x887,4096x2048,RGBA,1.8734,,
+Skill,12,1448x1086,4096x3072,RGBA,2.0702,03(T),Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất.
+SpecialAttack,16,1254x1254,4096x4096,RGBA,2.7407,08(R),Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất.
+VFX_Sweep,8,1774x887,4096x2048,RGBA,2.1357,,"Giữ alpha bán trong suốt; làm mềm biên 5 px nguồn, có thể giảm sương ở rìa."
+VFX_Thrust,8,1774x887,4096x2048,RGBA,2.1024,05(R),"Nguồn có vùng alpha >100 chạm biên ô; có thể mất chi tiết hoặc dính khung kế bên. Không tái vẽ phần bị mất. Giữ alpha bán trong suốt; làm mềm biên 5 px nguồn, có thể giảm sương ở rìa."
+VFX_Defense,8,1774x887,4096x2048,RGBA,2.1357,,"Giữ alpha bán trong suốt; làm mềm biên 5 px nguồn, có thể giảm sương ở rìa."
+VFX_Impact,8,1774x887,4096x2048,RGBA,2.1166,,"Giữ alpha bán trong suốt; làm mềm biên 5 px nguồn, có thể giảm sương ở rìa."
+VFX_Warning,8,1774x887,4096x2048,RGBA,2.2212,,"Chọn biến thể đầu tiên màu trầm, không chọn bản sương trắng sáng. Giữ alpha bán trong suốt; làm mềm biên 5 px nguồn, có thể giảm sương ở rìa."

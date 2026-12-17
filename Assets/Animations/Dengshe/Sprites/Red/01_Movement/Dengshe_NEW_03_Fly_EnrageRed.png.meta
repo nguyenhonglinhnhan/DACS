@@ -1,0 +1,357 @@
+fileFormatVersion: 2
+guid: 68b2d81f6836f2840b4dc60ca20f9f0a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -844875956189522186
+    second: Dengshe_NEW_03_Fly_EnrageRed_0
+  - first:
+      213: -4589575830742693961
+    second: Dengshe_NEW_03_Fly_EnrageRed_1
+  - first:
+      213: 2521077662673485268
+    second: Dengshe_NEW_03_Fly_EnrageRed_2
+  - first:
+      213: 6917162476769872747
+    second: Dengshe_NEW_03_Fly_EnrageRed_3
+  - first:
+      213: 4880285222344897521
+    second: Dengshe_NEW_03_Fly_EnrageRed_4
+  - first:
+      213: -421409682179627622
+    second: Dengshe_NEW_03_Fly_EnrageRed_5
+  - first:
+      213: -1456995941338065601
+    second: Dengshe_NEW_03_Fly_EnrageRed_6
+  - first:
+      213: -2365749079847862231
+    second: Dengshe_NEW_03_Fly_EnrageRed_7
+  - first:
+      213: 2693648472583951868
+    second: Dengshe_NEW_03_Fly_EnrageRed_01
+  - first:
+      213: -8632922174510723338
+    second: Dengshe_NEW_03_Fly_EnrageRed_02
+  - first:
+      213: -8287133484037790521
+    second: Dengshe_NEW_03_Fly_EnrageRed_03
+  - first:
+      213: 7432181676177331763
+    second: Dengshe_NEW_03_Fly_EnrageRed_04
+  - first:
+      213: -8366210187929113103
+    second: Dengshe_NEW_03_Fly_EnrageRed_05
+  - first:
+      213: -7417246402601138386
+    second: Dengshe_NEW_03_Fly_EnrageRed_06
+  - first:
+      213: -8379079525552146552
+    second: Dengshe_NEW_03_Fly_EnrageRed_07
+  - first:
+      213: -6502416849221292762
+    second: Dengshe_NEW_03_Fly_EnrageRed_08
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_03_Fly_EnrageRed_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5d326a303c16520800000000000000
+      internalID: 2693648472583951868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_03_Fly_EnrageRed_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe02be7503b13880800000000000000
+      internalID: -8632922174510723338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_03_Fly_EnrageRed_03
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4aeadd0003efc80800000000000000
+      internalID: -8287133484037790521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_03_Fly_EnrageRed_04
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33697ba6bd9642760800000000000000
+      internalID: 7432181676177331763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_03_Fly_EnrageRed_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd2b30092045eb80800000000000000
+      internalID: -8366210187929113103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_03_Fly_EnrageRed_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e274a61f1b5a01990800000000000000
+      internalID: -7417246402601138386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_03_Fly_EnrageRed_07
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88737b6d09787bb80800000000000000
+      internalID: -8379079525552146552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_03_Fly_EnrageRed_08
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d66a0b356c2c5a0800000000000000
+      internalID: -6502416849221292762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_03_Fly_EnrageRed_0: -844875956189522186
+      Dengshe_NEW_03_Fly_EnrageRed_01: 2693648472583951868
+      Dengshe_NEW_03_Fly_EnrageRed_02: -8632922174510723338
+      Dengshe_NEW_03_Fly_EnrageRed_03: -8287133484037790521
+      Dengshe_NEW_03_Fly_EnrageRed_04: 7432181676177331763
+      Dengshe_NEW_03_Fly_EnrageRed_05: -8366210187929113103
+      Dengshe_NEW_03_Fly_EnrageRed_06: -7417246402601138386
+      Dengshe_NEW_03_Fly_EnrageRed_07: -8379079525552146552
+      Dengshe_NEW_03_Fly_EnrageRed_08: -6502416849221292762
+      Dengshe_NEW_03_Fly_EnrageRed_1: -4589575830742693961
+      Dengshe_NEW_03_Fly_EnrageRed_2: 2521077662673485268
+      Dengshe_NEW_03_Fly_EnrageRed_3: 6917162476769872747
+      Dengshe_NEW_03_Fly_EnrageRed_4: 4880285222344897521
+      Dengshe_NEW_03_Fly_EnrageRed_5: -421409682179627622
+      Dengshe_NEW_03_Fly_EnrageRed_6: -1456995941338065601
+      Dengshe_NEW_03_Fly_EnrageRed_7: -2365749079847862231
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -75,9 +75,12 @@ public class EnemyHealth : MonoBehaviour
     // =========================================================
     // DAMAGE
     // =========================================================
+    public bool isDead { get; private set; }
     public void TakeDamage(int dmg)
     {
-        hp -= dmg;
+        if (isDead) return;
+
+        hp = Mathf.Max(0, hp - dmg);
 
         // bắn event HIT
         EnemyEvents.Hit(this, dmg);
@@ -89,8 +92,8 @@ public class EnemyHealth : MonoBehaviour
 
         if (hp <= 0)
         {
+            isDead = true;
             EnemyEvents.Death(this);
-            Destroy(gameObject);
         }
     }
 

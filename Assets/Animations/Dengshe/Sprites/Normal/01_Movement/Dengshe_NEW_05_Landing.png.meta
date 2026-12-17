@@ -1,0 +1,357 @@
+fileFormatVersion: 2
+guid: d9282716f6ad92a44bc106849a36733d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4379126148807098380
+    second: Dengshe_NEW_05_Landing_0
+  - first:
+      213: 1702958452522754650
+    second: Dengshe_NEW_05_Landing_1
+  - first:
+      213: 915972412074539440
+    second: Dengshe_NEW_05_Landing_2
+  - first:
+      213: -2346617050435413167
+    second: Dengshe_NEW_05_Landing_3
+  - first:
+      213: 1723906593959001166
+    second: Dengshe_NEW_05_Landing_4
+  - first:
+      213: -4330218879983402907
+    second: Dengshe_NEW_05_Landing_5
+  - first:
+      213: -5827667962345391255
+    second: Dengshe_NEW_05_Landing_6
+  - first:
+      213: 5082890796578647073
+    second: Dengshe_NEW_05_Landing_7
+  - first:
+      213: -3461194299129793127
+    second: Dengshe_NEW_05_Landing_01
+  - first:
+      213: -8516902230632154956
+    second: Dengshe_NEW_05_Landing_02
+  - first:
+      213: -4554693852255942981
+    second: Dengshe_NEW_05_Landing_03
+  - first:
+      213: 1399298405903521883
+    second: Dengshe_NEW_05_Landing_04
+  - first:
+      213: -7887783940550204378
+    second: Dengshe_NEW_05_Landing_05
+  - first:
+      213: -7267993419062948509
+    second: Dengshe_NEW_05_Landing_06
+  - first:
+      213: -4482615507432636449
+    second: Dengshe_NEW_05_Landing_07
+  - first:
+      213: -9070879481979053221
+    second: Dengshe_NEW_05_Landing_08
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_05_Landing_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995f2c58f1e57ffc0800000000000000
+      internalID: -3461194299129793127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_05_Landing_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b83074bb82edc980800000000000000
+      internalID: -8516902230632154956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_05_Landing_03
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb601abb21a7ac0c0800000000000000
+      internalID: -4554693852255942981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_05_Landing_04
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5856a28c7e4b6310800000000000000
+      internalID: 1399298405903521883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_05_Landing_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624697e1c46f88290800000000000000
+      internalID: -7887783940550204378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_05_Landing_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36d40ea2e76e22b90800000000000000
+      internalID: -7267993419062948509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_05_Landing_07
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdff1d622fc8ac1c0800000000000000
+      internalID: -4482615507432636449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_05_Landing_08
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b5244bb23cd1280800000000000000
+      internalID: -9070879481979053221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_05_Landing_0: 4379126148807098380
+      Dengshe_NEW_05_Landing_01: -3461194299129793127
+      Dengshe_NEW_05_Landing_02: -8516902230632154956
+      Dengshe_NEW_05_Landing_03: -4554693852255942981
+      Dengshe_NEW_05_Landing_04: 1399298405903521883
+      Dengshe_NEW_05_Landing_05: -7887783940550204378
+      Dengshe_NEW_05_Landing_06: -7267993419062948509
+      Dengshe_NEW_05_Landing_07: -4482615507432636449
+      Dengshe_NEW_05_Landing_08: -9070879481979053221
+      Dengshe_NEW_05_Landing_1: 1702958452522754650
+      Dengshe_NEW_05_Landing_2: 915972412074539440
+      Dengshe_NEW_05_Landing_3: -2346617050435413167
+      Dengshe_NEW_05_Landing_4: 1723906593959001166
+      Dengshe_NEW_05_Landing_5: -4330218879983402907
+      Dengshe_NEW_05_Landing_6: -5827667962345391255
+      Dengshe_NEW_05_Landing_7: 5082890796578647073
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
