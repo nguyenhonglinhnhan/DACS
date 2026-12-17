@@ -9,8 +9,17 @@ EditorBuildSettings:
     path: Assets/Scenes/MainMenu.unity
     guid: d4fc9ecc3261e8447bbe73c429a3fbd7
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
+    path: Assets/Scenes/Map2.unity
+    guid: 907d14df851d3c7478424c514d0656b6
+  - enabled: 1
+    path: Assets/Scenes/MapBang.unity
+    guid: d835f3abdc58cba4b81e47aa6c8d516e
+  - enabled: 1
+    path: Assets/Scenes/MapLua.unity
+    guid: 7f96266dba618ee4db6bcd7feb5cc695
+  - enabled: 1
+    path: Assets/Scenes/GameWin.unity
+    guid: 7b522599d08ba3d428769bc01b38edeb
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
