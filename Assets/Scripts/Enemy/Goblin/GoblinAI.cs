@@ -1,6 +1,10 @@
 ﻿using UnityEngine;
 using Assets.Scripts.Enemy;
 
+/// <summary>
+/// "CƠ THỂ" của Goblin: di chuyển, đánh, animation, hurt, CC, chết.
+/// Phần suy nghĩ/học theo người chơi nằm ở AdaptiveBrain (dùng chung cho mọi boss).
+/// </summary>
 [RequireComponent(typeof(Rigidbody2D))]
 [RequireComponent(typeof(Animator))]
 public class GoblinAI : MonoBehaviour
@@ -12,6 +16,8 @@ public class GoblinAI : MonoBehaviour
         Attack,
         Hurt,
         CrowdControlled, // Dùng cho Stun, Freeze, Shock
+        Dodge,           // Né đòn (lùi nhanh, rồi phản đòn)
+        Retreat,         // Lùi lại chờ thời cơ
         Dead
     }
 
@@ -45,6 +51,15 @@ public class GoblinAI : MonoBehaviour
     public float groundRayExtraDistance = 0.25f;
     public float groundSitOffset = 0.18f;
 
+    [Header("Cách thực hiện né / lùi (riêng của Goblin)")]
+    public float dodgeSpeed = 6f;
+    public float dodgeDuration = 0.25f;
+    public bool counterAfterDodge = true;     // Né xong, nếu người chơi vừa chém hụt thì phản đòn ngay
+    public bool dodgeSuperArmor = true;       // Đang né thì không bị khựng (vẫn mất máu)
+    public float retreatSpeed = 3.5f;
+    public float retreatDuration = 0.6f;
+    public string dodgeAnimTrigger = "";      // Để trống nếu chưa có animation né (dùng anim chạy)
+
     private State currentState;
 
     private Rigidbody2D rb;
@@ -63,16 +78,27 @@ public class GoblinAI : MonoBehaviour
     private bool isWaitingGroundToDie;
     private bool hasTriggeredDeathAnim;
 
+    // Bộ não dùng chung (có thể để trống: goblin sẽ chạy AI mặc định)
+    private AdaptiveBrain brain;
+    private float startHp;
+    private float evadeTimer, evadeSpeed, evadeDuration;
+    private bool counterAfterEvade;
+
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
         col = GetComponent<CapsuleCollider2D>();
         enemyHealth = GetComponent<EnemyHealth>();
+        brain = GetComponent<AdaptiveBrain>();
 
         if (enemyHealth == null)
         {
             Debug.LogError($"LỖI: {name} đang thiếu component EnemyHealth!", this);
+        }
+        if (brain == null)
+        {
+            Debug.LogWarning($"[Goblin] {name} chưa có AdaptiveBrain, sẽ dùng AI mặc định (không học).", this);
         }
 
         rb.constraints = RigidbodyConstraints2D.FreezeRotation;
@@ -82,6 +108,7 @@ public class GoblinAI : MonoBehaviour
     {
         startPoint = transform.position;
         currentState = State.Patrol;
+        if (enemyHealth != null) startHp = enemyHealth.hp; // nhớ máu ban đầu để tính % máu
     }
 
     void OnEnable()
@@ -112,15 +139,18 @@ public class GoblinAI : MonoBehaviour
         StateMachine();
         UpdateAnimator();
     }
+
     void FixedUpdate()
     {
         if (currentState == State.Dead || hasDied) return;
 
-        if (currentState == State.Patrol || currentState == State.Chase || currentState == State.Attack)
+        if (currentState == State.Patrol || currentState == State.Chase || currentState == State.Attack
+            || currentState == State.Dodge || currentState == State.Retreat)
         {
             rb.linearVelocity = new Vector2(desiredMoveX, rb.linearVelocity.y);
         }
     }
+
     // =========================================================
     // 1. QUÉT TÌM NGƯỜI CHƠI
     // =========================================================
@@ -128,6 +158,9 @@ public class GoblinAI : MonoBehaviour
     {
         Collider2D hit = Physics2D.OverlapCircle(transform.position, detectRange, playerLayer);
         player = hit ? hit.transform : null;
+
+        // Báo cho bộ não biết mục tiêu (nó tự tìm PlayerActionTracker)
+        if (player != null && brain != null) brain.SetTarget(player);
     }
 
     // =========================================================
@@ -160,6 +193,11 @@ public class GoblinAI : MonoBehaviour
                 HandleAttack();
                 break;
 
+            case State.Dodge:
+            case State.Retreat:
+                HandleEvade();
+                break;
+
             case State.Hurt:
             case State.CrowdControlled:
                 StopMovement();
@@ -179,7 +217,6 @@ public class GoblinAI : MonoBehaviour
         if (transform.position.x >= rightBound) patrolDir = -1;
         else if (transform.position.x <= leftBound) patrolDir = 1;
 
-        //rb.linearVelocity = new Vector2(patrolDir * moveSpeed, rb.linearVelocity.y);
         desiredMoveX = patrolDir * moveSpeed;
         FlipTowards(patrolDir);
     }
@@ -190,6 +227,21 @@ public class GoblinAI : MonoBehaviour
         float dirToPlayer = Mathf.Sign(player.position.x - transform.position.x);
 
         FlipTowards(dirToPlayer);
+
+        // Hỏi bộ não: có nên làm gì đặc biệt không?
+        if (brain != null)
+        {
+            LearnedAction learned = brain.Think(distToPlayer, HpRatio(), attackRange);
+            if (learned != LearnedAction.Default && ExecuteLearned(learned)) return;
+
+            // Bộ não đang cân nhắc -> đứng nhìn người chơi, chưa lao vào đánh
+            if (brain.IsPending)
+            {
+                isChasing = false;
+                StopMovement();
+                return;
+            }
+        }
 
         if (distToPlayer <= attackRange)
         {
@@ -203,7 +255,6 @@ public class GoblinAI : MonoBehaviour
         else
         {
             isChasing = true;
-            //rb.linearVelocity = new Vector2(dirToPlayer * moveSpeed * chaseSpeedMultiplier, rb.linearVelocity.y);
             desiredMoveX = dirToPlayer * moveSpeed * chaseSpeedMultiplier;
         }
     }
@@ -214,6 +265,88 @@ public class GoblinAI : MonoBehaviour
         rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
     }
 
+    float HpRatio()
+    {
+        if (enemyHealth == null || startHp <= 0f) return 1f;
+        return Mathf.Clamp01((float)enemyHealth.hp / startHp);
+    }
+
+    // =========================================================
+    // 3b. THỰC HIỆN QUYẾT ĐỊNH CỦA BỘ NÃO (cách làm riêng của Goblin)
+    // =========================================================
+
+    /// <summary>Trả về true nếu đã đổi state (né/lùi).</summary>
+    bool ExecuteLearned(LearnedAction action)
+    {
+        Debug.Log($"[Goblin] Não quyết định: {action}");
+        switch (action)
+        {
+            case LearnedAction.Dodge:
+                // Sau lưng là vách hoặc vực thì không né (tránh tự rơi xuống vực)
+                if (!HasRoomBehind(dodgeSpeed * dodgeDuration)) return false;
+                StartEvade(State.Dodge, dodgeSpeed, dodgeDuration, counterAfterDodge);
+                if (!string.IsNullOrEmpty(dodgeAnimTrigger)) anim.SetTrigger(dodgeAnimTrigger);
+                return true;
+
+            case LearnedAction.Retreat:
+                if (!HasRoomBehind(retreatSpeed * retreatDuration)) return false;
+                StartEvade(State.Retreat, retreatSpeed, retreatDuration, false);
+                return true;
+
+            case LearnedAction.Counter:
+                cooldownTimer = 0f; // cho phép đánh ngay, HandleChase sẽ tự StartAttack khi đủ gần
+                return false;
+        }
+        return false;
+    }
+
+    /// <summary>Phía sau lưng goblin (ngược hướng người chơi) có đủ chỗ để lùi không?</summary>
+    bool HasRoomBehind(float distance)
+    {
+        int mask = LayerMask.GetMask(groundLayerName);
+        if (mask == 0 || col == null || player == null) return true; // thiếu thông tin thì cứ né
+
+        float back = -Mathf.Sign(player.position.x - transform.position.x);
+        float reach = distance + 0.3f;
+        Bounds b = col.bounds;
+
+        // Có vách chắn phía sau không?
+        if (Physics2D.Raycast(b.center, new Vector2(back, 0f), reach, mask).collider != null)
+            return false;
+
+        // Điểm đáp có nền đỡ không? (tránh né rơi xuống vực)
+        Vector2 landing = new Vector2(b.center.x + back * reach, b.min.y + 0.1f);
+        return Physics2D.Raycast(landing, Vector2.down, 0.6f, mask).collider != null;
+    }
+
+    void StartEvade(State state, float speed, float duration, bool counter)
+    {
+        currentState = state;
+        evadeSpeed = speed;
+        evadeDuration = duration;
+        counterAfterEvade = counter;
+        evadeTimer = 0f;
+    }
+
+    /// <summary>Lùi ra xa người chơi (vẫn quay mặt về phía họ), hết giờ thì quay lại Chase.</summary>
+    void HandleEvade()
+    {
+        isChasing = false;
+        float dir = player != null ? Mathf.Sign(player.position.x - transform.position.x) : 0f;
+        if (dir != 0f) FlipTowards(dir);
+
+        desiredMoveX = -dir * evadeSpeed;
+
+        evadeTimer += Time.deltaTime;
+        if (evadeTimer >= evadeDuration)
+        {
+            // Chỉ phản đòn ngay nếu người chơi thật sự vừa chém hụt. Né vào hư không thì không lao vào nữa.
+            if (counterAfterEvade && brain != null && brain.PlayerJustAttacked(evadeDuration + 0.3f))
+                cooldownTimer = 0f;
+            currentState = (player != null) ? State.Chase : State.Patrol;
+        }
+    }
+
     // =========================================================
     // 4. HÀNH VI TẤN CÔNG
     // =========================================================
@@ -222,6 +355,7 @@ public class GoblinAI : MonoBehaviour
         currentState = State.Attack;
         attackTimer = 0f;
         hasDealtDamage = false;
+        if (brain != null) brain.CancelPending();
         anim.SetTrigger("Attack");
     }
 
@@ -265,6 +399,10 @@ public class GoblinAI : MonoBehaviour
 
         if (currentState == State.CrowdControlled) return;
 
+        // Đang né thì không bị khựng (vẫn mất máu vì EnemyHealth đã trừ rồi)
+        if (currentState == State.Dodge && dodgeSuperArmor) return;
+
+        if (brain != null) brain.CancelPending();
         currentState = State.Hurt;
         StopMovement();
         anim.SetTrigger("Hurt");
@@ -278,16 +416,17 @@ public class GoblinAI : MonoBehaviour
         if (e != enemyHealth || hasDied || currentState == State.Dead) return;
 
         int effectType = 0;
+        float ccDuration = defaultCCDuration;
         switch (type)
         {
-            case StatusType.Shock: effectType = 1; break;
+            case StatusType.Shock: effectType = 1; ccDuration = 0.35f; break;
             case StatusType.Silence: effectType = 2; break;
-            case StatusType.Freeze: effectType = 3; break;
+            case StatusType.Freeze: effectType = 3;ccDuration = 1.2f; break;
         }
 
         if (effectType > 0)
         {
-            ApplyCrowdControl(effectType, defaultCCDuration);
+            ApplyCrowdControl(effectType, ccDuration);
         }
     }
 
@@ -302,6 +441,7 @@ public class GoblinAI : MonoBehaviour
     {
         if (hasDied || currentState == State.Dead) return;
 
+        if (brain != null) brain.CancelPending();
         currentState = State.CrowdControlled;
         StopMovement();
 
@@ -317,6 +457,8 @@ public class GoblinAI : MonoBehaviour
         if (hasDied || currentState == State.Dead) return;
 
         currentState = (player != null) ? State.Chase : State.Patrol;
+
+        anim.SetInteger("EffectType", 0);
     }
 
     void Die()
@@ -324,6 +466,7 @@ public class GoblinAI : MonoBehaviour
         currentState = State.Dead;
         isWaitingGroundToDie = true;
         hasTriggeredDeathAnim = false;
+        if (brain != null) brain.CancelPending();
 
         StopAllCoroutines();
         CancelInvoke();

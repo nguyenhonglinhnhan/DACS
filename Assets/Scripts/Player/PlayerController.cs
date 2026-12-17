@@ -78,7 +78,6 @@ public class PlayerController : MonoBehaviour
     bool isAirAttack;
 
     Coroutine attackRoutine;
-
     // =========================================================
     // HEALTH
     // =========================================================
@@ -103,14 +102,18 @@ public class PlayerController : MonoBehaviour
     // =========================================================
     // UNITY
     // =========================================================
+    PlayerActionTracker tracker;
 
-    
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
         sr = GetComponent<SpriteRenderer>();
-
+        tracker = GetComponent<PlayerActionTracker>();
+        if (tracker == null) tracker = GetComponentInChildren<PlayerActionTracker>();
+        if (tracker == null) tracker = Object.FindFirstObjectByType<PlayerActionTracker>();
+        if (tracker == null)
+            Debug.LogError("[Player] Không tìm thấy PlayerActionTracker! Hãy gắn vào Player.");
         // Khởi tạo Input System
         inputActions = new PlayerInputActions();
 
@@ -132,7 +135,7 @@ public class PlayerController : MonoBehaviour
         inputActions.Enable();
     }
 
-    
+
 
     /// <summary>
     /// Tắt Input System khi object disable
@@ -167,7 +170,7 @@ public class PlayerController : MonoBehaviour
     // =========================================================
 
     void ReadInput()
-    {           
+    {
         // =====================================================
         // MOVE
         // =====================================================
@@ -239,7 +242,11 @@ public class PlayerController : MonoBehaviour
 
         hitBox.transform.localPosition = pos;
     }
-
+    void Track(PlayerAction action, float recovery = 0f, int dodgeDir = 0)
+    {
+        if (tracker == null) return;
+        tracker.Record(action, recovery, dodgeDir);
+    }
     // =========================================================
     // JUMP
     // =========================================================
@@ -252,7 +259,9 @@ public class PlayerController : MonoBehaviour
                 rb.linearVelocity.x,
                 jumpForce
             );
+            //Track(PlayerAction.Jump);
         }
+
     }
 
     // =========================================================
@@ -312,6 +321,8 @@ public class PlayerController : MonoBehaviour
             ? Mathf.Sign(move)
             : facing;
 
+        Track(PlayerAction.Dodge, 0f, (int)dir);
+
         rb.linearVelocity = new Vector2(
             dir * dashSpeed,
             0
@@ -350,6 +361,12 @@ public class PlayerController : MonoBehaviour
 
             comboResetTimer = comboResetTime;
         }
+
+        //Thời gian người chơi bị "khóa" trong đòn đánh = sơ hở để boss phản đòn
+        float recovery = isAirAttack
+        ? 0.46f
+        : 0.07f + GetAttackDuration(comboStep) + 0.15f;
+        Track(PlayerAction.Melee, recovery);
 
         attackRoutine = StartCoroutine(
             AttackRoutine()
@@ -565,19 +582,4 @@ public class PlayerController : MonoBehaviour
             hitBox.bounds.size
         );
     }
-    public class KeyPickup : MonoBehaviour
-{
-    void OnTriggerEnter2D(Collider2D other)
-    {
-        if (!other.CompareTag("Player")) return;
-        if (other.GetComponent<PlayerController>() == null) return;
-
-        GameManager gm = Object.FindFirstObjectByType<GameManager>();
-        if (gm != null)
-            gm.GameWin();
-
-        Destroy(gameObject);
-    }
-}
-
 }
