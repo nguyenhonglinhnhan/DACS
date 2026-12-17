@@ -1688,7 +1688,7 @@ AnimatorStateMachine:
   m_ChildStates:
   - serializedVersion: 1
     m_State: {fileID: 2566366210184797471}
-    m_Position: {x: 260, y: 60, z: 0}
+    m_Position: {x: 430, y: -140, z: 0}
   - serializedVersion: 1
     m_State: {fileID: -9049754697079028811}
     m_Position: {x: 260, y: 130, z: 0}
@@ -1724,7 +1724,7 @@ AnimatorStateMachine:
     m_Position: {x: 500, y: 410, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 6902946800539055167}
-    m_Position: {x: 740, y: 60, z: 0}
+    m_Position: {x: 450, y: -340, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 676673536536595306}
     m_Position: {x: 740, y: 130, z: 0}

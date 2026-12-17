@@ -831,12 +831,20 @@ PrefabInstance:
       value: KunPeng
       objectReference: {fileID: 0}
     - target: {fileID: 8510358517848215539, guid: 9f4ac50f7cba8944aba2c4cd0fbaa1d4, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.4995
+      objectReference: {fileID: 0}
+    - target: {fileID: 8510358517848215539, guid: 9f4ac50f7cba8944aba2c4cd0fbaa1d4, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.6434
+      objectReference: {fileID: 0}
+    - target: {fileID: 8510358517848215539, guid: 9f4ac50f7cba8944aba2c4cd0fbaa1d4, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.73
+      value: -2.78
       objectReference: {fileID: 0}
     - target: {fileID: 8510358517848215539, guid: 9f4ac50f7cba8944aba2c4cd0fbaa1d4, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.59
+      value: 0.79
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
