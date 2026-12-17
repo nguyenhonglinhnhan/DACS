@@ -1,0 +1,469 @@
+fileFormatVersion: 2
+guid: 1c9700ed9e701c9458c9032c206b3016
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5961295421166216212
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_0
+  - first:
+      213: 2833286304780079750
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_1
+  - first:
+      213: -246602561762298487
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_2
+  - first:
+      213: 5140892646082422223
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_3
+  - first:
+      213: 4273959619003100338
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_4
+  - first:
+      213: -6360108391594182127
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_5
+  - first:
+      213: 2408371519375679063
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_6
+  - first:
+      213: -5050217281181122993
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_7
+  - first:
+      213: 3446045629698324528
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_8
+  - first:
+      213: 6447182683763455115
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_9
+  - first:
+      213: 3254502941482192367
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_10
+  - first:
+      213: -2105057933323034425
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_11
+  - first:
+      213: -4553947225465490851
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_01
+  - first:
+      213: 5679581012118613863
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_02
+  - first:
+      213: 8196069648472739200
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_03
+  - first:
+      213: -1835449416930068146
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_04
+  - first:
+      213: 793349350673614939
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_05
+  - first:
+      213: 5535678158589521225
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_06
+  - first:
+      213: -1295871822776068292
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_07
+  - first:
+      213: 1383584378722534405
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_08
+  - first:
+      213: 4269858471602688891
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_09
+  - first:
+      213: -1638146249046930700
+    second: Dengshe_NEW_10_Skill03_EnergyBreath_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_10_Skill03_EnergyBreath_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2048
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52f04450212dc0c0800000000000000
+      internalID: -4553947225465490851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_10_Skill03_EnergyBreath_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2048
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f226cb6dce1de40800000000000000
+      internalID: 5679581012118613863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_10_Skill03_EnergyBreath_03
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2048
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d049fabe94eb170800000000000000
+      internalID: 8196069648472739200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_10_Skill03_EnergyBreath_04
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2048
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e497facda7c2786e0800000000000000
+      internalID: -1835449416930068146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_10_Skill03_EnergyBreath_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5800b5f70b820b00800000000000000
+      internalID: 793349350673614939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_10_Skill03_EnergyBreath_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ded99b4fda2dc40800000000000000
+      internalID: 5535678158589521225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_10_Skill03_EnergyBreath_07
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c379ef86173240ee0800000000000000
+      internalID: -1295871822776068292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_10_Skill03_EnergyBreath_08
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504498279aa733310800000000000000
+      internalID: 1383584378722534405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_10_Skill03_EnergyBreath_09
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73121148a5914b30800000000000000
+      internalID: 4269858471602688891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_10_Skill03_EnergyBreath_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed8283ae215a2d20800000000000000
+      internalID: 3254502941482192367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_10_Skill03_EnergyBreath_11
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0a9a476f459c2e0800000000000000
+      internalID: -2105057933323034425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_10_Skill03_EnergyBreath_12
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa4b6f6aa22449e0800000000000000
+      internalID: -1638146249046930700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_10_Skill03_EnergyBreath_0: -5961295421166216212
+      Dengshe_NEW_10_Skill03_EnergyBreath_01: -4553947225465490851
+      Dengshe_NEW_10_Skill03_EnergyBreath_02: 5679581012118613863
+      Dengshe_NEW_10_Skill03_EnergyBreath_03: 8196069648472739200
+      Dengshe_NEW_10_Skill03_EnergyBreath_04: -1835449416930068146
+      Dengshe_NEW_10_Skill03_EnergyBreath_05: 793349350673614939
+      Dengshe_NEW_10_Skill03_EnergyBreath_06: 5535678158589521225
+      Dengshe_NEW_10_Skill03_EnergyBreath_07: -1295871822776068292
+      Dengshe_NEW_10_Skill03_EnergyBreath_08: 1383584378722534405
+      Dengshe_NEW_10_Skill03_EnergyBreath_09: 4269858471602688891
+      Dengshe_NEW_10_Skill03_EnergyBreath_1: 2833286304780079750
+      Dengshe_NEW_10_Skill03_EnergyBreath_10: 3254502941482192367
+      Dengshe_NEW_10_Skill03_EnergyBreath_11: -2105057933323034425
+      Dengshe_NEW_10_Skill03_EnergyBreath_12: -1638146249046930700
+      Dengshe_NEW_10_Skill03_EnergyBreath_2: -246602561762298487
+      Dengshe_NEW_10_Skill03_EnergyBreath_3: 5140892646082422223
+      Dengshe_NEW_10_Skill03_EnergyBreath_4: 4273959619003100338
+      Dengshe_NEW_10_Skill03_EnergyBreath_5: -6360108391594182127
+      Dengshe_NEW_10_Skill03_EnergyBreath_6: 2408371519375679063
+      Dengshe_NEW_10_Skill03_EnergyBreath_7: -5050217281181122993
+      Dengshe_NEW_10_Skill03_EnergyBreath_8: 3446045629698324528
+      Dengshe_NEW_10_Skill03_EnergyBreath_9: 6447182683763455115
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

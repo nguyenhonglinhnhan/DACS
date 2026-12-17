@@ -1,0 +1,681 @@
+fileFormatVersion: 2
+guid: 435c78f2c8f4cdb40ac4ce10e81fcf1a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2176525923091186584
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_0
+  - first:
+      213: 2828892945677298670
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_1
+  - first:
+      213: 8273353693609711251
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_2
+  - first:
+      213: 2533256945209410661
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_3
+  - first:
+      213: 1622606194975842276
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_4
+  - first:
+      213: 2055573979304452314
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_5
+  - first:
+      213: 2330816736400186265
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_6
+  - first:
+      213: -3818142932809165642
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_7
+  - first:
+      213: 6859740768693811140
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_8
+  - first:
+      213: -3635627071898797150
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_9
+  - first:
+      213: 6511046444212541919
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_10
+  - first:
+      213: 6491823041376479920
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_11
+  - first:
+      213: -7512372104080963040
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_12
+  - first:
+      213: 346866294318356505
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_13
+  - first:
+      213: 8886790905088900048
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_14
+  - first:
+      213: 6291541257239337708
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_15
+  - first:
+      213: -5037794358558365698
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_16
+  - first:
+      213: 8987225465627217546
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_17
+  - first:
+      213: 8250973642797009367
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_18
+  - first:
+      213: -9133660406733973685
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_19
+  - first:
+      213: -4596496328100362633
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_20
+  - first:
+      213: 6233351951722162060
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_21
+  - first:
+      213: 6339881961163644689
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_22
+  - first:
+      213: -6685667721736683656
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_23
+  - first:
+      213: 6655699435305428607
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_24
+  - first:
+      213: -4299592848620008656
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_25
+  - first:
+      213: 5205460186013833851
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_26
+  - first:
+      213: -2108967080809755168
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_27
+  - first:
+      213: 9175729916709196454
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_28
+  - first:
+      213: 8423440508143510470
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_29
+  - first:
+      213: 4365955507871135285
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_30
+  - first:
+      213: 8950493994390768281
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_31
+  - first:
+      213: -3895300312820373332
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_32
+  - first:
+      213: 4758311320500330057
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_33
+  - first:
+      213: -384668644937856146
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_34
+  - first:
+      213: 683408816847991378
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_35
+  - first:
+      213: -3676572592674230059
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_36
+  - first:
+      213: 5876546421015889258
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_37
+  - first:
+      213: -42861744684221043
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_38
+  - first:
+      213: -4827401438685747723
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_39
+  - first:
+      213: -7946602298115035128
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_40
+  - first:
+      213: 2939536457857855751
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_41
+  - first:
+      213: 1960602953241218014
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_42
+  - first:
+      213: -7185591969621948670
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_43
+  - first:
+      213: 3583676116743695930
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_01
+  - first:
+      213: -6770566546118366355
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_02
+  - first:
+      213: 8458941936375857497
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_03
+  - first:
+      213: 906307840648541098
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_04
+  - first:
+      213: 5556784307743170163
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_05
+  - first:
+      213: -1872729575651809321
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_06
+  - first:
+      213: -2149470212037642063
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_07
+  - first:
+      213: -8575768969809384421
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_08
+  - first:
+      213: 5554283114736965811
+    second: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 1024
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e2f88e076cbb130800000000000000
+      internalID: 3583676116743695930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 1024
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ba87a299d1a02a0800000000000000
+      internalID: -6770566546118366355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_03
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1536
+        width: 1024
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951865dafd2346570800000000000000
+      internalID: 8458941936375857497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_04
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1536
+        width: 1024
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3f103ed2ad39c00800000000000000
+      internalID: 906307840648541098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 1024
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e1f7403e9ad1d40800000000000000
+      internalID: 5556784307743170163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 1024
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7e7e28f5ab206e0800000000000000
+      internalID: -1872729575651809321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_07
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 1024
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b876340b3c8b22e0800000000000000
+      internalID: -2149470212037642063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_08
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 1024
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ca1beee8fbcf880800000000000000
+      internalID: -8575768969809384421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_09
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 1024
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b8d8d3a017c41d40800000000000000
+      internalID: 5554283114736965811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 1024
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9db577e32eb5a50800000000000000
+      internalID: 6511046444212541919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_11
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 512
+        width: 1024
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bae0f539a6971a50800000000000000
+      internalID: 6491823041376479920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_12
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 512
+        width: 1024
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a43b3af51beb790800000000000000
+      internalID: -7512372104080963040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918d6619e0150d400800000000000000
+      internalID: 346866294318356505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dbfef27e39345b70800000000000000
+      internalID: 8886790905088900048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_15
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea177f707b005750800000000000000
+      internalID: 6291541257239337708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_16
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 1024
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef769a6e8b8261ab0800000000000000
+      internalID: -5037794358558365698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_0: -2176525923091186584
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_01: 3583676116743695930
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_02: -6770566546118366355
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_03: 8458941936375857497
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_04: 906307840648541098
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_05: 5556784307743170163
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_06: -1872729575651809321
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_07: -2149470212037642063
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_08: -8575768969809384421
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_09: 5554283114736965811
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_1: 2828892945677298670
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_10: 6511046444212541919
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_11: 6491823041376479920
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_12: -7512372104080963040
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_13: 346866294318356505
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_14: 8886790905088900048
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_15: 6291541257239337708
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_16: -5037794358558365698
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_17: 8987225465627217546
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_18: 8250973642797009367
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_19: -9133660406733973685
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_2: 8273353693609711251
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_20: -4596496328100362633
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_21: 6233351951722162060
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_22: 6339881961163644689
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_23: -6685667721736683656
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_24: 6655699435305428607
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_25: -4299592848620008656
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_26: 5205460186013833851
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_27: -2108967080809755168
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_28: 9175729916709196454
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_29: 8423440508143510470
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_3: 2533256945209410661
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_30: 4365955507871135285
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_31: 8950493994390768281
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_32: -3895300312820373332
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_33: 4758311320500330057
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_34: -384668644937856146
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_35: 683408816847991378
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_36: -3676572592674230059
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_37: 5876546421015889258
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_38: -42861744684221043
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_39: -4827401438685747723
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_4: 1622606194975842276
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_40: -7946602298115035128
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_41: 2939536457857855751
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_42: 1960602953241218014
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_43: -7185591969621948670
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_5: 2055573979304452314
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_6: 2330816736400186265
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_7: -3818142932809165642
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_8: 6859740768693811140
+      Dengshe_NEW_21_VFX_EnergyBreath_EnrageRed_9: -3635627071898797150
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

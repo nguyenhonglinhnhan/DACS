@@ -1,0 +1,357 @@
+fileFormatVersion: 2
+guid: 5e23846c40a7f63448d498818e45f4e5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3548162377592940776
+    second: Dengshe_NEW_07_Attack_LongNha_0
+  - first:
+      213: 2487938616696787834
+    second: Dengshe_NEW_07_Attack_LongNha_1
+  - first:
+      213: 2057455817664326287
+    second: Dengshe_NEW_07_Attack_LongNha_2
+  - first:
+      213: -1726928117165671281
+    second: Dengshe_NEW_07_Attack_LongNha_3
+  - first:
+      213: 4504026064356384738
+    second: Dengshe_NEW_07_Attack_LongNha_4
+  - first:
+      213: 3142958137521193289
+    second: Dengshe_NEW_07_Attack_LongNha_5
+  - first:
+      213: 1646900378479553448
+    second: Dengshe_NEW_07_Attack_LongNha_6
+  - first:
+      213: 9075398532800382572
+    second: Dengshe_NEW_07_Attack_LongNha_7
+  - first:
+      213: -4106795419541881783
+    second: Dengshe_NEW_07_Attack_LongNha_01
+  - first:
+      213: 4889617001646052807
+    second: Dengshe_NEW_07_Attack_LongNha_02
+  - first:
+      213: -4777616960954748450
+    second: Dengshe_NEW_07_Attack_LongNha_03
+  - first:
+      213: 5736758841055939091
+    second: Dengshe_NEW_07_Attack_LongNha_04
+  - first:
+      213: 3390008723425716252
+    second: Dengshe_NEW_07_Attack_LongNha_05
+  - first:
+      213: -975659345276756499
+    second: Dengshe_NEW_07_Attack_LongNha_06
+  - first:
+      213: 768815380487316005
+    second: Dengshe_NEW_07_Attack_LongNha_07
+  - first:
+      213: 7680061047007584422
+    second: Dengshe_NEW_07_Attack_LongNha_08
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_07_Attack_LongNha_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c310d135bb107c0800000000000000
+      internalID: -4106795419541881783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_07_Attack_LongNha_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5d2d6b1c86bd340800000000000000
+      internalID: 4889617001646052807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_07_Attack_LongNha_03
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed13969dfae72bdb0800000000000000
+      internalID: -4777616960954748450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_07_Attack_LongNha_04
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a883375cf0d9f40800000000000000
+      internalID: 5736758841055939091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_07_Attack_LongNha_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18e34119fabb0f20800000000000000
+      internalID: 3390008723425716252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_07_Attack_LongNha_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded1df6aef2c572f0800000000000000
+      internalID: -975659345276756499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_07_Attack_LongNha_07
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522adc3e3816baa00800000000000000
+      internalID: 768815380487316005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_07_Attack_LongNha_08
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a0a330e4de059a60800000000000000
+      internalID: 7680061047007584422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_07_Attack_LongNha_0: -3548162377592940776
+      Dengshe_NEW_07_Attack_LongNha_01: -4106795419541881783
+      Dengshe_NEW_07_Attack_LongNha_02: 4889617001646052807
+      Dengshe_NEW_07_Attack_LongNha_03: -4777616960954748450
+      Dengshe_NEW_07_Attack_LongNha_04: 5736758841055939091
+      Dengshe_NEW_07_Attack_LongNha_05: 3390008723425716252
+      Dengshe_NEW_07_Attack_LongNha_06: -975659345276756499
+      Dengshe_NEW_07_Attack_LongNha_07: 768815380487316005
+      Dengshe_NEW_07_Attack_LongNha_08: 7680061047007584422
+      Dengshe_NEW_07_Attack_LongNha_1: 2487938616696787834
+      Dengshe_NEW_07_Attack_LongNha_2: 2057455817664326287
+      Dengshe_NEW_07_Attack_LongNha_3: -1726928117165671281
+      Dengshe_NEW_07_Attack_LongNha_4: 4504026064356384738
+      Dengshe_NEW_07_Attack_LongNha_5: 3142958137521193289
+      Dengshe_NEW_07_Attack_LongNha_6: 1646900378479553448
+      Dengshe_NEW_07_Attack_LongNha_7: 9075398532800382572
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

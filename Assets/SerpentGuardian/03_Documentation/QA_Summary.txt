@@ -1,0 +1,26 @@
+KIỂM TRA TỆP PNG
+21/21 sheet, 196/196 frame đúng định dạng, kích thước và mép alpha.
+35 cảnh báo mép nguồn thuộc 13 sheet; L/R/T/B = trái/phải/trên/dưới.
+01 Idle: 8 frame; 4096 x 2048; biên nguồn cần xem: 01(R), 02(L/R), 03(L/R), 04(L/R), 05(R), 06(L/R), 07(L/R), 08(L/R)
+02 Move: 8 frame; 4096 x 2048; biên nguồn cần xem: 03(R), 04(L)
+03 Attack: 8 frame; 4096 x 2048; biên nguồn cần xem: 05(R), 06(L)
+04 SweepAttack: 8 frame; 4096 x 2048; biên nguồn cần xem: 05(R), 06(L/R), 07(L)
+05 HeavyAttack: 12 frame; 4096 x 3072; biên nguồn cần xem: không phát hiện
+06 ComboAttack: 16 frame; 4096 x 4096; biên nguồn cần xem: 04(R), 05(R), 06(L)
+07 Defense: 8 frame; 4096 x 2048; biên nguồn cần xem: không phát hiện
+08 Parry: 8 frame; 4096 x 2048; biên nguồn cần xem: 04(R), 05(R), 06(L/R)
+09 CounterAttack: 12 frame; 4096 x 3072; biên nguồn cần xem: 06(R), 07(L/R), 08(L)
+10 Dodge: 8 frame; 4096 x 2048; biên nguồn cần xem: không phát hiện
+11 Hurt: 4 frame; 4096 x 1024; biên nguồn cần xem: 01(R), 02(L/R), 03(L)
+12 Knockback: 8 frame; 4096 x 2048; biên nguồn cần xem: 02(R), 03(L/R), 04(L), 05(R)
+13 Die: 12 frame; 4096 x 3072; biên nguồn cần xem: 04(R)
+14 Spawn: 8 frame; 4096 x 2048; biên nguồn cần xem: không phát hiện
+15 Skill: 12 frame; 4096 x 3072; biên nguồn cần xem: 03(T)
+16 SpecialAttack: 16 frame; 4096 x 4096; biên nguồn cần xem: 08(R)
+17 VFX_Sweep: 8 frame; 4096 x 2048; biên nguồn cần xem: không phát hiện
+18 VFX_Thrust: 8 frame; 4096 x 2048; biên nguồn cần xem: 05(R)
+19 VFX_Defense: 8 frame; 4096 x 2048; biên nguồn cần xem: không phát hiện
+20 VFX_Impact: 8 frame; 4096 x 2048; biên nguồn cần xem: không phát hiện
+21 VFX_Warning: 8 frame; 4096 x 2048; biên nguồn cần xem: không phát hiện
+
+Cần xem trực quan các frame cảnh báo. Chưa xác nhận trong Unity.

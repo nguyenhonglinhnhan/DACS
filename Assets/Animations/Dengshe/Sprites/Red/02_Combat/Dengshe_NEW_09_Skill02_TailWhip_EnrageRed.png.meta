@@ -1,0 +1,357 @@
+fileFormatVersion: 2
+guid: 07edd89d529e0264ab840f1c03860042
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7430262386403399218
+    second: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_0
+  - first:
+      213: 2980257044508706232
+    second: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_1
+  - first:
+      213: -8078614792860661499
+    second: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_2
+  - first:
+      213: 193522956685726280
+    second: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_3
+  - first:
+      213: -6556991030391076702
+    second: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_4
+  - first:
+      213: 5239188948332308783
+    second: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_5
+  - first:
+      213: -5900370809640969471
+    second: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_6
+  - first:
+      213: -3434763236535538746
+    second: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_7
+  - first:
+      213: -2821800938211837217
+    second: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_01
+  - first:
+      213: 572533102187345867
+    second: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_02
+  - first:
+      213: -5860855953881529280
+    second: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_03
+  - first:
+      213: -8654744366412918354
+    second: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_04
+  - first:
+      213: -3999366279461806267
+    second: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_05
+  - first:
+      213: -6598421601130807210
+    second: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_06
+  - first:
+      213: 7376663884476214259
+    second: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_07
+  - first:
+      213: 5992158950090202536
+    second: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_08
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdaf40b4ff2f6d8d0800000000000000
+      internalID: -2821800938211837217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc77702b2db02f700800000000000000
+      internalID: 572533102187345867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_03
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0448825ef8e0aaea0800000000000000
+      internalID: -5860855953881529280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_04
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea115228adb24e780800000000000000
+      internalID: -8654744366412918354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fd002fe856f78c0800000000000000
+      internalID: -3999366279461806267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65085528382bd64a0800000000000000
+      internalID: -6598421601130807210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_07
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb68ad38bc2f5660800000000000000
+      internalID: 7376663884476214259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_08
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8adddc931dc682350800000000000000
+      internalID: 5992158950090202536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_0: -7430262386403399218
+      Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_01: -2821800938211837217
+      Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_02: 572533102187345867
+      Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_03: -5860855953881529280
+      Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_04: -8654744366412918354
+      Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_05: -3999366279461806267
+      Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_06: -6598421601130807210
+      Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_07: 7376663884476214259
+      Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_08: 5992158950090202536
+      Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_1: 2980257044508706232
+      Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_2: -8078614792860661499
+      Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_3: 193522956685726280
+      Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_4: -6556991030391076702
+      Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_5: 5239188948332308783
+      Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_6: -5900370809640969471
+      Dengshe_NEW_09_Skill02_TailWhip_EnrageRed_7: -3434763236535538746
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

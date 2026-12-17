@@ -1,5 +1,9 @@
-﻿using System.Linq;
+﻿using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
+using TaotieBoss;
+using JadeSerpentGame;
+using SG;
 
 // Long Chưởng: phát 12 frame đúng 1 lần trong suốt quãng bay (hình thành -> lao đi -> tan).
 // Có thể tự bám theo mục tiêu (quái gần nhất).
@@ -11,12 +15,17 @@ public class RangedMagicProjectile : MonoBehaviour
     static Material unlit;
 
     SpriteRenderer sr;
+    BoxCollider2D box;
     float facingSign, speed, life, t;
     int damage;
 
     Vector2 moveDir;      // hướng bay hiện tại
     Transform target;     // mục tiêu bám theo (có thể null)
     Collider2D targetCol; // để nhắm vào giữa người quái thay vì chân
+
+    // Mỗi quái/boss chỉ bị trừ máu một lần cho mỗi viên chưởng,
+    // dù viên chưởng chạm nhiều collider (cổ, thân...) của cùng một con.
+    readonly HashSet<Object> alreadyHit = new HashSet<Object>();
 
     public static void Spawn(Vector3 pos, float dir, float speed, float range, int damage,
                              SpriteRenderer sortRef = null, Transform target = null)
@@ -61,12 +70,13 @@ public class RangedMagicProjectile : MonoBehaviour
 
         var p = go.AddComponent<RangedMagicProjectile>();
         p.sr = renderer;
+        p.box = box;
         p.facingSign = Mathf.Sign(dir);
         p.speed = speed;
         p.life = range / speed;
         p.damage = damage;
         p.target = target;
-        if (target != null) p.targetCol = target.GetComponent<Collider2D>();
+        if (target != null) p.targetCol = FindBodyCollider(target);
 
         // Hướng ban đầu: nhắm thẳng vào mục tiêu nếu có, không thì bay ngang
         p.moveDir = new Vector2(p.facingSign, 0f);
@@ -78,6 +88,18 @@ public class RangedMagicProjectile : MonoBehaviour
                 p.moveDir = aim.normalized;
         }
         p.ApplyRotation();
+    }
+
+    // Boss thường có collider ở object con, nên tìm cả trong con (ưu tiên collider không phải trigger).
+    static Collider2D FindBodyCollider(Transform t)
+    {
+        Collider2D fallback = null;
+        foreach (Collider2D c in t.GetComponentsInChildren<Collider2D>())
+        {
+            if (!c.isTrigger) return c;
+            if (fallback == null) fallback = c;
+        }
+        return fallback;
     }
 
     Vector2 GetAimPoint()
@@ -116,7 +138,70 @@ public class RangedMagicProjectile : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
+        // Xử lý đủ các loại quái/boss, giống cách đòn chém thường (DealDamage) đang làm.
+        Vector2 from = transform.position;
+
+        var wolf = other.GetComponentInParent<FrostGame.Enemies.FrostWolfController>();
+        if (wolf)
+        {
+            if (alreadyHit.Add(wolf))
+                wolf.ReceiveDamage(new FrostGame.Enemies.DamagePacket(damage, 0,
+                    FrostGame.Enemies.ElementType.None, from, gameObject, knockback: 0f));
+            return;
+        }
+
+        var hound = other.GetComponentInParent<AbyssHoundHealth>();
+        if (hound)
+        {
+            if (alreadyHit.Add(hound))
+                hound.TakeHit(new HoundHit(damage, from, 0f));
+            return;
+        }
+
+        var guardian = other.GetComponentInParent<SerpentGuardianAI>();
+        if (guardian)
+        {
+            if (alreadyHit.Add(guardian))
+                guardian.ReceiveHit(new CombatHit(damage, from, 0f));
+            return;
+        }
+
+        var serpent = other.GetComponentInParent<JadeSerpentHealth>();
+        if (serpent)
+        {
+            if (alreadyHit.Add(serpent))
+                serpent.TakeDamage(damage, from, false);
+            return;
+        }
+
         EnemyHealth enemy = other.GetComponentInParent<EnemyHealth>();
-        if (enemy != null) enemy.TakeDamage(damage);
+        if (enemy != null)
+        {
+            if (alreadyHit.Add(enemy))
+                enemy.TakeDamage(damage);
+            return;
+        }
+
+        if (other.TryGetComponent<TaotieHealth>(out var taotie))
+        {
+            if (alreadyHit.Add(taotie))
+                taotie.ReceivePlayerHit(damage, 0, false, from, box);
+            return;
+        }
+
+        DengsheAnimatorBridge dengshe = other.GetComponentInParent<DengsheAnimatorBridge>();
+        if (dengshe != null)
+        {
+            if (alreadyHit.Add(dengshe))
+                dengshe.ReceivePlayerAttack(damage, 0, false);
+            return;
+        }
+
+        KunPengHealth kunPeng = other.GetComponent<KunPengHealth>();
+        if (kunPeng != null)
+        {
+            if (alreadyHit.Add(kunPeng))
+                kunPeng.TakeDamage(damage, 0, false);
+        }
     }
 }

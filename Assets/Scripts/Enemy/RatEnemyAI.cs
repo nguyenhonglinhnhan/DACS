@@ -7,6 +7,7 @@ public class RatEnemyAI : MonoBehaviour
         Patrol,
         Chase,
         Attack,
+        Defense,
         Hurt,
         Dead
     }
@@ -34,6 +35,11 @@ public class RatEnemyAI : MonoBehaviour
     [Header("Health")]
     public int maxHP = 30;
 
+    [Header("Phòng thủ khi bị đánh dồn")]
+    [Min(1)] public int hitsToDefend = 4;
+    [Min(0.1f)] public float defenseDuration = 6f;
+    [Range(0f, 1f)] public float defenseDamageMultiplier = 0.3f;
+
     private int currentHP;
     private State currentState;
 
@@ -47,6 +53,9 @@ public class RatEnemyAI : MonoBehaviour
     private float attackTimer;
     private float attackLoopTimer;
     private bool hasDealtDamage;
+    private int recentReceivedHits;
+    private float firstRecentHitTime;
+    private float defenseUntil;
 
     void Start()
     {
@@ -62,6 +71,15 @@ public class RatEnemyAI : MonoBehaviour
     void Update()
     {
         if (currentState == State.Dead) return;
+
+        if (currentState == State.Defense)
+        {
+            Stop();
+            if (Time.time >= defenseUntil)
+                currentState = player != null ? State.Chase : State.Patrol;
+            UpdateAnimator();
+            return;
+        }
 
         DetectPlayer();
         StateMachine();
@@ -101,6 +119,10 @@ public class RatEnemyAI : MonoBehaviour
             case State.Attack:
                 Stop();
                 HandleAttack();
+                break;
+
+            case State.Defense:
+                Stop();
                 break;
 
             case State.Hurt:
@@ -145,9 +167,21 @@ public class RatEnemyAI : MonoBehaviour
             return;
         }
 
+        var response=AdaptiveBrain.For(this).EvaluateDecision(player,dist,
+            currentHP/(float)Mathf.Max(1,maxHP),attackRange,false,true,true);
+        if(response==LearnedAction.Retreat)
+        {
+            defenseUntil=Time.time+Mathf.Min(defenseDuration,.6f);
+            currentState=State.Defense;
+            Stop();
+            return;
+        }
+        if(response==LearnedAction.Counter){StartAttack();attackLoopTimer=0;return;}
         attackLoopTimer += Time.deltaTime;
 
-        if (attackLoopTimer >= attackDelay)
+        // Nếu hồ sơ chung cho thấy Player đánh dồn dập, Rat ưu tiên phản công nhanh hơn.
+        float adaptiveAttackDelay = attackDelay * (MonsterLearningDirector.IsAggressive ? 0.85f : 1f);
+        if (attackLoopTimer >= adaptiveAttackDelay)
         {
             StartAttack();
             attackLoopTimer = 0;
@@ -252,15 +286,45 @@ public class RatEnemyAI : MonoBehaviour
     {
         if (currentState == State.Dead) return;
 
+        bool defending = currentState == State.Defense && Time.time < defenseUntil;
+        if (defending)
+            dmg = Mathf.Max(1, Mathf.CeilToInt(dmg * defenseDamageMultiplier));
+
         currentHP -= dmg;
 
-        anim.SetTrigger("Hurt");
-        currentState = State.Hurt;
-
-        Invoke(nameof(RecoverFromHurt), 0.25f);
+        if (!defending)
+        {
+            anim.SetTrigger("Hurt");
+            currentState = State.Hurt;
+        }
 
         if (currentHP <= 0)
+        {
             Die();
+            return;
+        }
+
+        // Đòn trúng trong lúc thủ đã được giảm sát thương; không kết thúc tư thế thủ.
+        if (defending) return;
+
+        CancelInvoke(nameof(RecoverFromHurt));
+
+        if (recentReceivedHits == 0 || Time.time - firstRecentHitTime > 10f)
+        {
+            recentReceivedHits = 0;
+            firstRecentHitTime = Time.time;
+        }
+        recentReceivedHits++;
+
+        if (recentReceivedHits >= hitsToDefend)
+        {
+            recentReceivedHits = 0;
+            defenseUntil = Time.time + defenseDuration;
+            CancelInvoke(nameof(RecoverFromHurt));
+            currentState = State.Defense;
+        }
+        else Invoke(nameof(RecoverFromHurt), 0.25f);
+
     }
 
     void RecoverFromHurt()

@@ -1,0 +1,297 @@
+fileFormatVersion: 2
+guid: d13497bf5fc200f4ba04914f35a57f1d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1879661956649501329
+    second: Dengshe_NEW_06_Turn_EnrageRed_0
+  - first:
+      213: -2944109754304445645
+    second: Dengshe_NEW_06_Turn_EnrageRed_1
+  - first:
+      213: 5483183008548276767
+    second: Dengshe_NEW_06_Turn_EnrageRed_2
+  - first:
+      213: 8096815418671351376
+    second: Dengshe_NEW_06_Turn_EnrageRed_3
+  - first:
+      213: 365581848220669150
+    second: Dengshe_NEW_06_Turn_EnrageRed_4
+  - first:
+      213: -6704620140386966339
+    second: Dengshe_NEW_06_Turn_EnrageRed_5
+  - first:
+      213: -6665626957750636262
+    second: Dengshe_NEW_06_Turn_EnrageRed_01
+  - first:
+      213: -8579469898344301557
+    second: Dengshe_NEW_06_Turn_EnrageRed_02
+  - first:
+      213: 5971789911444773480
+    second: Dengshe_NEW_06_Turn_EnrageRed_03
+  - first:
+      213: -7270509173003262503
+    second: Dengshe_NEW_06_Turn_EnrageRed_04
+  - first:
+      213: -7520553003901361031
+    second: Dengshe_NEW_06_Turn_EnrageRed_05
+  - first:
+      213: -3641578481526628595
+    second: Dengshe_NEW_06_Turn_EnrageRed_06
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_06_Turn_EnrageRed_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a117102199fee73a0800000000000000
+      internalID: -6665626957750636262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_06_Turn_EnrageRed_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0cf70c55999fe880800000000000000
+      internalID: -8579469898344301557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_06_Turn_EnrageRed_03
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a5de8d84f00e250800000000000000
+      internalID: 5971789911444773480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_06_Turn_EnrageRed_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5ebee8d66f91b90800000000000000
+      internalID: -7270509173003262503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_06_Turn_EnrageRed_05
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97466f773e0a1a790800000000000000
+      internalID: -7520553003901361031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_06_Turn_EnrageRed_06
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f16ea3aa3867dc0800000000000000
+      internalID: -3641578481526628595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_06_Turn_EnrageRed_0: -1879661956649501329
+      Dengshe_NEW_06_Turn_EnrageRed_01: -6665626957750636262
+      Dengshe_NEW_06_Turn_EnrageRed_02: -8579469898344301557
+      Dengshe_NEW_06_Turn_EnrageRed_03: 5971789911444773480
+      Dengshe_NEW_06_Turn_EnrageRed_04: -7270509173003262503
+      Dengshe_NEW_06_Turn_EnrageRed_05: -7520553003901361031
+      Dengshe_NEW_06_Turn_EnrageRed_06: -3641578481526628595
+      Dengshe_NEW_06_Turn_EnrageRed_1: -2944109754304445645
+      Dengshe_NEW_06_Turn_EnrageRed_2: 5483183008548276767
+      Dengshe_NEW_06_Turn_EnrageRed_3: 8096815418671351376
+      Dengshe_NEW_06_Turn_EnrageRed_4: 365581848220669150
+      Dengshe_NEW_06_Turn_EnrageRed_5: -6704620140386966339
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

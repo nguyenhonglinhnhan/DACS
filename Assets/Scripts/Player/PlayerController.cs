@@ -1,9 +1,12 @@
 using UnityEngine;
 using System.Collections;
 using UnityEngine.InputSystem;
+using TaotieBoss;
+using JadeSerpentGame;
+using SG;
 using UnityEngine.UI;
 using TMPro;
-public class PlayerController : MonoBehaviour
+public class PlayerController : MonoBehaviour, ITaotieTarget
 {
     // =========================================================
     // COMPONENTS
@@ -93,7 +96,6 @@ public class PlayerController : MonoBehaviour
     public bool IsBlocking => isBlocking;
 
     Coroutine attackRoutine;
-
     // =========================================================
     // HEALTH
     // =========================================================
@@ -104,6 +106,43 @@ public class PlayerController : MonoBehaviour
     int currentHealth;
 
     bool isDead;
+    public bool IsDead => isDead;
+    public int CurrentHealth => currentHealth;
+
+    // Taotie dùng thanh máu và collider thân sẵn có của Player, không dùng HitBox đánh.
+    PlayerHealth taotieHealthSource;
+    Collider2D taotieHurtbox;
+    public event System.Action<TaotiePlayerAction> CombatAction;
+    // Gửi mục tiêu và HP trước đòn đánh để HUD hiển thị đúng phần máu vừa mất.
+    public event System.Action<Transform, float> BossHitConfirmed;
+    bool ITaotieTarget.IsAlive => this && isActiveAndEnabled && !isDead &&
+        (!taotieHealthSource || !taotieHealthSource.IsDead);
+    Transform ITaotieTarget.TargetTransform => transform;
+    Collider2D ITaotieTarget.Hurtbox => taotieHurtbox;
+
+    bool ITaotieTarget.ReceiveTaotieHit(int damage, Vector2 knockback)
+    {
+        if (!((ITaotieTarget)this).IsAlive || isDashing || damage <= 0) return false;
+        if (taotieHealthSource) taotieHealthSource.TakeDamage(damage);
+        else TakeDamageFromKunPeng(damage);
+        if (((ITaotieTarget)this).IsAlive) ApplyKunPengImpact(knockback, 1f, 0f, 0f);
+        return true;
+    }
+
+    void ITaotieTarget.ApplyTaotiePull(Vector2 velocity, float fixedDeltaTime)
+    {
+        if (!((ITaotieTarget)this).IsAlive || isDashing || !rb || Time.time < kunPengKnockbackUntil) return;
+        // Tính lại vận tốc ngang mỗi bước vật lý để lực hút không cộng dồn.
+        // Người chơi vẫn chạy ra ngoài, nhảy hoặc lướt thoát được.
+        float inputX = isAttacking && !isAirAttack ? 0f : move * moveSpeed * kunPengSlowMultiplier;
+        rb.linearVelocity = new Vector2(inputX + velocity.x, rb.linearVelocity.y);
+    }
+
+    // Trạng thái do kỹ năng của KunPeng áp dụng; không thay đổi HP hay HUD hiện có.
+    float kunPengSlowMultiplier = 1f;
+    float kunPengSlowUntil;
+    float kunPengFreezeUntil;
+    float kunPengKnockbackUntil;
 
     // =========================================================
     // MANA / BLOCK  (TẤT CẢ LÀ SỐ MANA CỐ ĐỊNH, KHÔNG PHẢI %)
@@ -164,23 +203,35 @@ public class PlayerController : MonoBehaviour
     // =========================================================
     // UNITY
     // =========================================================
-
+    PlayerActionTracker tracker;
 
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
         sr = GetComponent<SpriteRenderer>();
-
+        tracker = GetComponent<PlayerActionTracker>();
+        if (tracker == null) tracker = GetComponentInChildren<PlayerActionTracker>();
+        if (tracker == null)
+        {
+            tracker = gameObject.AddComponent<PlayerActionTracker>();
+            tracker.showDebug = false;
+        }
         // Khởi tạo Input System
         inputActions = new PlayerInputActions();
 
         rb.gravityScale = gravityScale;
 
         currentHealth = maxHealth;
+
         currentMana = maxMana;
         hasIsBlockingParam = HasAnimatorBoolParameter("IsBlocking");
         hasSpecialAttackParam = HasAnimatorTriggerParameter("SpecialAttack");
+
+        taotieHealthSource = GetComponent<PlayerHealth>();
+        foreach (var body in GetComponents<Collider2D>())
+            if (!body.isTrigger) { taotieHurtbox = body; break; }
+
 
         if (hitBox != null)
             hitBoxLocalPos = hitBox.transform.localPosition;
@@ -196,6 +247,9 @@ public class PlayerController : MonoBehaviour
     /// </summary>
     void OnEnable()
     {
+        // Unity có thể gọi OnEnable lại sau domain reload; tạo lại wrapper nếu nó đã mất.
+        if (inputActions == null)
+            inputActions = new PlayerInputActions();
         inputActions.Enable();
     }
 
@@ -206,7 +260,18 @@ public class PlayerController : MonoBehaviour
     /// </summary>
     void OnDisable()
     {
+        // Tránh NullReference khi component bị disable trước khi Awake khởi tạo Input System.
+        if (inputActions != null)
+            inputActions.Disable();
+    }
+
+    void OnDestroy()
+    {
+        // Giải phóng các InputAction khi Player bị hủy hoặc scene được unload.
+        if (inputActions == null) return;
         inputActions.Disable();
+        inputActions.Dispose();
+        inputActions = null;
     }
 
     void Update()
@@ -216,6 +281,14 @@ public class PlayerController : MonoBehaviour
 
         // Nếu chỉnh maxMana lúc đang chạy thì currentMana không vượt quá maxMana
         currentMana = Mathf.Min(currentMana, maxMana);
+
+        if (Time.time < kunPengFreezeUntil)
+        {
+            move = 0f;
+            jump = false;
+            dash = false;
+        }
+        if (Time.time >= kunPengSlowUntil) kunPengSlowMultiplier = 1f;
 
         GroundCheck();
         HandleBlock();
@@ -239,6 +312,13 @@ public class PlayerController : MonoBehaviour
 
     void ReadInput()
     {
+        // Phòng trường hợp script được khôi phục trong lúc đang chạy.
+        if (inputActions == null)
+        {
+            inputActions = new PlayerInputActions();
+            inputActions.Enable();
+        }
+
         // =====================================================
         // MOVE
         // =====================================================
@@ -368,6 +448,35 @@ public class PlayerController : MonoBehaviour
         if (Keyboard.current != null && Keyboard.current.uKey.wasPressedThisFrame)
             UseStrongRangedAttack();
     }
+    // Lấy transform gốc của quái/boss từ collider, nhận đủ các loại như DealDamage().
+    Transform GetEnemyRoot(Collider2D h)
+    {
+        var wolf = h.GetComponentInParent<FrostGame.Enemies.FrostWolfController>();
+        if (wolf) return wolf.transform;
+
+        var hound = h.GetComponentInParent<AbyssHoundHealth>();
+        if (hound) return hound.transform;
+
+        var guardian = h.GetComponentInParent<SerpentGuardianAI>();
+        if (guardian) return guardian.transform;
+
+        var serpent = h.GetComponentInParent<JadeSerpentHealth>();
+        if (serpent) return serpent.transform;
+
+        var enemy = h.GetComponentInParent<EnemyHealth>();
+        if (enemy) return enemy.transform;
+
+        var taotie = h.GetComponentInParent<TaotieHealth>();
+        if (taotie) return taotie.transform;
+
+        var dengshe = h.GetComponentInParent<DengsheAnimatorBridge>();
+        if (dengshe) return dengshe.transform;
+
+        var kunPeng = h.GetComponentInParent<KunPengHealth>();
+        if (kunPeng) return kunPeng.transform;
+
+        return null;
+    }
 
     // Tìm quái gần nhất trong tầm targetRange.
     Transform FindNearestEnemy()
@@ -380,21 +489,20 @@ public class PlayerController : MonoBehaviour
 
         foreach (Collider2D h in hits)
         {
-            // Dùng InParent để hoạt động cả khi collider nằm ở object con
-            EnemyHealth enemy = h.GetComponentInParent<EnemyHealth>();
-            if (enemy == null) continue;
+            Transform root = GetEnemyRoot(h);
+            if (root == null) continue;
 
             float d = ((Vector2)h.transform.position - (Vector2)transform.position).sqrMagnitude;
             if (d < best)
             {
                 best = d;
-                nearest = enemy.transform;
+                nearest = root;
             }
         }
 
         return nearest;
     }
-
+    
     // Quay mặt nhân vật + lật hitbox theo hướng dir (-1 hoặc 1).
     void FaceDirection(float dir)
     {
@@ -577,7 +685,7 @@ public class PlayerController : MonoBehaviour
 
     void HandleMove()
     {
-        if (isDashing)
+        if (isDashing || Time.time < kunPengKnockbackUntil)
             return;
 
         // Đang lơ lửng để chưởng -> đứng im hoàn toàn
@@ -590,7 +698,7 @@ public class PlayerController : MonoBehaviour
             return;
 
         rb.linearVelocity = new Vector2(
-            move * moveSpeed,
+            move * moveSpeed * kunPengSlowMultiplier,
             rb.linearVelocity.y
         );
 
@@ -600,21 +708,30 @@ public class PlayerController : MonoBehaviour
         // Lật sprite + hitbox theo hướng nhân vật
         FaceDirection(facing);
     }
-
+    void Track(PlayerAction action, float recovery = 0f, int dodgeDir = 0, float activeTime = .1f)
+    {
+        if (tracker == null) return;
+        tracker.Record(action, recovery, dodgeDir, activeTime);
+    }
     // =========================================================
     // JUMP
     // =========================================================
 
     void HandleJump()
     {
-        // Không cho nhảy khi đang đánh (tránh coroutine combo mặt đất chạy lúc đang bay)
-        if (jump && isGrounded && !isDashing && !isAttacking)
+        // Không cho nhảy khi đang đánh (tránh coroutine combo mặt đất chạy lúc đang bay),
+        // khi bị KunPeng đóng băng hoặc đang bị đẩy lùi.
+        if (jump && isGrounded && !isDashing && !isAttacking &&
+            Time.time >= kunPengFreezeUntil && Time.time >= kunPengKnockbackUntil)
         {
             rb.linearVelocity = new Vector2(
                 rb.linearVelocity.x,
                 jumpForce
             );
+            Track(PlayerAction.Jump);
+            CombatAction?.Invoke(TaotiePlayerAction.Jump);
         }
+
     }
 
     // =========================================================
@@ -638,6 +755,11 @@ public class PlayerController : MonoBehaviour
 
     void HandleDash()
     {
+        if (Time.time < kunPengFreezeUntil || Time.time < kunPengKnockbackUntil)
+        {
+            dash = false;
+            return;
+        }
         if (dashCooldownTimer > 0)
             dashCooldownTimer -= Time.deltaTime;
 
@@ -660,9 +782,51 @@ public class PlayerController : MonoBehaviour
             EndDash();
     }
 
+    /// <summary>Áp dụng lực đẩy, làm chậm hoặc khóa chạy/nhảy từ đòn của KunPeng.</summary>
+    public void ApplyKunPengImpact(Vector2 impulse, float slowMultiplier, float slowSeconds, float freezeSeconds)
+    {
+        if (isDead) return;
+        if (impulse.sqrMagnitude > 0f && rb)
+        {
+            rb.AddForce(impulse, ForceMode2D.Impulse);
+            kunPengKnockbackUntil = Mathf.Max(kunPengKnockbackUntil, Time.time + 0.22f);
+        }
+        if (slowSeconds > 0f)
+        {
+            kunPengSlowMultiplier = Mathf.Min(kunPengSlowMultiplier, Mathf.Clamp(slowMultiplier, 0.1f, 1f));
+            kunPengSlowUntil = Mathf.Max(kunPengSlowUntil, Time.time + slowSeconds);
+        }
+        if (freezeSeconds > 0f)
+            kunPengFreezeUntil = Mathf.Max(kunPengFreezeUntil, Time.time + freezeSeconds);
+    }
+
+    /// <summary>Dùng khi scene chưa gắn PlayerHealth; tái sử dụng HP đang có trên controller.</summary>
+    public void TakeDamageFromKunPeng(float damage)
+    {
+        if (isDead || damage <= 0f) return;
+        currentHealth = Mathf.Max(0, currentHealth - Mathf.CeilToInt(damage));
+        if (currentHealth > 0) return;
+        isDead = true;
+        if (anim && HasAnimatorTrigger(anim, "Die")) anim.SetTrigger("Die");
+        if (rb)
+        {
+            rb.linearVelocity = Vector2.zero;
+            rb.bodyType = RigidbodyType2D.Kinematic;
+        }
+        if (GameManager.Instance) GameManager.Instance.GameOver();
+    }
+
+    private static bool HasAnimatorTrigger(Animator animator, string triggerName)
+    {
+        foreach (AnimatorControllerParameter parameter in animator.parameters)
+            if (parameter.name == triggerName && parameter.type == AnimatorControllerParameterType.Trigger) return true;
+        return false;
+    }
+
     void StartDash()
     {
         isDashing = true;
+        CombatAction?.Invoke(TaotiePlayerAction.Dodge);
 
         dashTimer = dashDuration;
         dashCooldownTimer = dashCooldown;
@@ -673,6 +837,8 @@ public class PlayerController : MonoBehaviour
             move != 0
             ? Mathf.Sign(move)
             : facing;
+
+        Track(PlayerAction.Dodge, 0f, (int)dir);
 
         rb.linearVelocity = new Vector2(
             dir * dashSpeed,
@@ -720,6 +886,17 @@ public class PlayerController : MonoBehaviour
             comboStep = nextStep;
             comboResetTimer = comboResetTime;
         }
+
+        //Thời gian người chơi bị "khóa" trong đòn đánh = sơ hở để boss phản đòn
+        float recovery = isAirAttack
+        ? 0.46f
+        : 0.07f + GetAttackDuration(comboStep) + 0.15f;
+        Track(PlayerAction.Melee, recovery, 0,
+            isAirAttack ? .28f : .07f + GetAttackDuration(comboStep));
+        // Lưu hồ sơ vào bộ nhớ AI chung trước khi báo cho quái trong Scene hiện tại.
+        // Các quái ở Scene sau cũng sẽ dùng được thống kê này.
+        MonsterLearningDirector.RecordPlayerAttack(transform, comboStep, isAirAttack);
+        CombatAction?.Invoke(TaotiePlayerAction.Melee);
 
         attackRoutine = StartCoroutine(
             AttackRoutine()
@@ -856,47 +1033,132 @@ public class PlayerController : MonoBehaviour
             enemyLayer
         );
 
+        // Đánh dấu nhát chém có trúng bất kỳ quái/boss nào (dùng để hồi mana).
         bool hitEnemy = false;
 
+        // Khi một nhát trúng nhiều boss, chỉ báo một lần cho boss còn sống gần nhất.
+        // Không thay đổi danh sách đối tượng chịu sát thương hay thứ tự xử lý đòn.
+        Transform closest = null;
+        float previousHP = 0f;
+        float bestDistance = float.PositiveInfinity;
+        void RecordHit(Transform victim, float before, float after)
+        {
+            if (after <= 0 || after >= before) return;
+            float distance = ((Vector2)(victim.position - transform.position)).sqrMagnitude;
+            if (distance >= bestDistance) return;
+            closest = victim;
+            previousHP = before;
+            bestDistance = distance;
+        }
+
+        // Mỗi nhát chỉ trừ máu một lần trên mỗi Thanh Xà, dù chạm cả cổ và thân.
+        System.Collections.Generic.HashSet<JadeSerpentHealth> serpents = null;
+        System.Collections.Generic.HashSet<SerpentGuardianAI> guardians = null;
+        var newMonsters = new System.Collections.Generic.HashSet<MonoBehaviour>();
         foreach (Collider2D hit in hits)
         {
+            var wolf = hit.GetComponentInParent<FrostGame.Enemies.FrostWolfController>();
+            if (wolf)
+            {
+                hitEnemy = true;
+                if (newMonsters.Add(wolf))
+                {
+                    float before = wolf.CurrentHealth;
+                    wolf.ReceiveDamage(new FrostGame.Enemies.DamagePacket(GetDamage(), 0,
+                        FrostGame.Enemies.ElementType.None, transform.position, gameObject,
+                        knockback: isAirAttack || comboStep == 3 ? 4f : 0f));
+                    RecordHit(wolf.transform, before, wolf.CurrentHealth);
+                }
+                continue;
+            }
+            var hound = hit.GetComponentInParent<AbyssHoundHealth>();
+            if (hound)
+            {
+                hitEnemy = true;
+                if (newMonsters.Add(hound))
+                {
+                    float before = hound.Current;
+                    hound.TakeHit(new HoundHit(GetDamage(), transform.position,
+                        isAirAttack || comboStep == 3 ? 4f : 0f));
+                    RecordHit(hound.transform, before, hound.Current);
+                }
+                continue;
+            }
+            var guardian = hit.GetComponentInParent<SerpentGuardianAI>();
+            if (guardian)
+            {
+                hitEnemy = true;
+                guardians ??= new System.Collections.Generic.HashSet<SerpentGuardianAI>();
+                if (guardians.Add(guardian))
+                    guardian.ReceiveHit(new CombatHit(GetDamage(), transform.position,
+                        isAirAttack || comboStep == 3 ? 4f : 0f));
+                continue;
+            }
+            var serpent = hit.GetComponentInParent<JadeSerpentHealth>();
+            if (serpent)
+            {
+                hitEnemy = true;
+                serpents ??= new System.Collections.Generic.HashSet<JadeSerpentHealth>();
+                if (serpents.Add(serpent))
+                    serpent.TakeDamage(GetDamage(), transform.position, isAirAttack || comboStep == 3);
+                continue;
+            }
+
+            // Dùng InParent để hoạt động cả khi collider nằm ở object con.
+            // Không "continue" khi enemy == null vì các boss bên dưới (Taotie, Dengshe, KunPeng)
+            // được xử lý ở nhánh else.
             EnemyHealth enemy = hit.GetComponentInParent<EnemyHealth>();
-            if (enemy == null) continue;
-
-            hitEnemy = true;
-
             int damage = GetDamage();
+            if (enemy != null)
+            {
+                hitEnemy = true;
+                enemy.TakeDamage(damage);
+                if (!isAirAttack && comboStep == 2) enemy.ApplyFreeze(1.2f);
+                if (!isAirAttack && comboStep == 3) enemy.ApplyShock(0.35f);
+            }
+            else
+            {
+                // Mỗi Taotie chỉ có collider thân nằm trên layer Enemy.
+                if (hit.TryGetComponent<TaotieHealth>(out var taotie))
+                {
+                    hitEnemy = true;
+                    int before = taotie.HP;
+                    taotie.ReceivePlayerHit(damage, comboStep, isAirAttack, transform.position, hitBox);
+                    RecordHit(taotie.transform, before, taotie.HP);
+                    continue;
+                }
+                // Dengshe dùng Bridge mới để đồng bộ HP, phản ứng và AI với Animator.
+                DengsheAnimatorBridge dengshe = hit.GetComponentInParent<DengsheAnimatorBridge>();
+                if (dengshe != null)
+                {
+                    hitEnemy = true;
+                    float before = dengshe.Hp;
+                    dengshe.ReceivePlayerAttack(damage, comboStep, isAirAttack);
+                    RecordHit(dengshe.transform, before, dengshe.Hp);
+                    Debug.Log("Hit Dengshe: " + damage);
+                    continue;
+                }
 
-            enemy.TakeDamage(damage);
+                KunPengHealth kunPeng = hit.GetComponent<KunPengHealth>();
+                if (kunPeng == null) continue;
+                hitEnemy = true;
+                int kunPengBefore = kunPeng.CurrentHealth;
+                kunPeng.TakeDamage(damage, comboStep, isAirAttack);
+                RecordHit(kunPeng.transform, kunPengBefore, kunPeng.CurrentHealth);
+                if (!isAirAttack && comboStep == 2) kunPeng.ApplyFreeze(1.2f);
+                if (!isAirAttack && comboStep == 3) kunPeng.ApplyShock(0.35f);
+            }
 
             Debug.Log("Hit Enemy: " + damage);
-
-            // =================================================
-            // HIT POSITION (nếu sau này cần VFX chính xác)
-            // =================================================
-            Vector2 hitPos = hit.ClosestPoint(hitBox.bounds.center);
-
-            // =================================================
-            // COMBO 2 = FREEZE (STUN CONTROL)
-            // =================================================
-            if (!isAirAttack && comboStep == 2)
-            {
-                enemy.ApplyFreeze(1.2f);
-            }
-
-            // =================================================
-            // COMBO 3 = SHOCK (HEAVY CONTROL)
-            // =================================================
-            if (!isAirAttack && comboStep == 3)
-            {
-                enemy.ApplyShock(0.35f);
-            }
         }
 
         if (isBasicSlash && requireHitToRestoreMana && hitEnemy)
         {
             RestoreMana(basicAttackManaGain);
         }
+
+        if (closest) BossHitConfirmed?.Invoke(closest, previousHP);
+
     }
     int GetDamage()
     {
@@ -1002,19 +1264,4 @@ public class PlayerController : MonoBehaviour
             hitBox.bounds.size
         );
     }
-    public class KeyPickup : MonoBehaviour
-    {
-        void OnTriggerEnter2D(Collider2D other)
-        {
-            if (!other.CompareTag("Player")) return;
-            if (other.GetComponent<PlayerController>() == null) return;
-
-            GameManager gm = Object.FindFirstObjectByType<GameManager>();
-            if (gm != null)
-                gm.GameWin();
-
-            Destroy(gameObject);
-        }
-    }
-
 }

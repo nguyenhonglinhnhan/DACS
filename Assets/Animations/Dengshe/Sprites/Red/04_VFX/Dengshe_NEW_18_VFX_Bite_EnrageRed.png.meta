@@ -1,0 +1,401 @@
+fileFormatVersion: 2
+guid: 93f0988569450b24dbb4a93edd3dd66e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5487594673305418843
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_0
+  - first:
+      213: -1676399412575805665
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_1
+  - first:
+      213: -6736248978958750283
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_2
+  - first:
+      213: 2910588142400797472
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_3
+  - first:
+      213: -4748241232239171986
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_4
+  - first:
+      213: 2172568835452674383
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_5
+  - first:
+      213: -3265416374991843846
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_6
+  - first:
+      213: -353400759446285539
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_7
+  - first:
+      213: 316624702494230499
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_8
+  - first:
+      213: 5904339826110249717
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_9
+  - first:
+      213: 1568065974559380716
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_10
+  - first:
+      213: -1140496743500698945
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_11
+  - first:
+      213: 4989337166935028479
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_12
+  - first:
+      213: -5843860689721752992
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_13
+  - first:
+      213: -2053045465143070058
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_14
+  - first:
+      213: 5709604067195734980
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_15
+  - first:
+      213: -7321214706105708063
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_16
+  - first:
+      213: 9061987807581828728
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_17
+  - first:
+      213: -8733108070048425521
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_18
+  - first:
+      213: 1792135588091928926
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_01
+  - first:
+      213: -2972496602359168778
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_02
+  - first:
+      213: 5979213075522190941
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_03
+  - first:
+      213: -1815415730188023349
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_04
+  - first:
+      213: -7689311704907986864
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_05
+  - first:
+      213: -4678858879742909207
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_06
+  - first:
+      213: 672020481427003415
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_07
+  - first:
+      213: 1857200457376333649
+    second: Dengshe_NEW_18_VFX_Bite_EnrageRed_08
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_18_VFX_Bite_EnrageRed_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e512e8d72d1fed810800000000000000
+      internalID: 1792135588091928926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_18_VFX_Bite_EnrageRed_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f08350d6129fb6d0800000000000000
+      internalID: -2972496602359168778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_18_VFX_Bite_EnrageRed_03
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5efedaec9e6af250800000000000000
+      internalID: 5979213075522190941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_18_VFX_Bite_EnrageRed_04
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc98c7a03095ec6e0800000000000000
+      internalID: -1815415730188023349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_18_VFX_Bite_EnrageRed_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058c4bd7eb31a4590800000000000000
+      internalID: -7689311704907986864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_18_VFX_Bite_EnrageRed_06
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4edb673aa511fb0800000000000000
+      internalID: -4678858879742909207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_18_VFX_Bite_EnrageRed_07
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7185e3d311f735900800000000000000
+      internalID: 672020481427003415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_18_VFX_Bite_EnrageRed_08
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ffb92e9f916c910800000000000000
+      internalID: 1857200457376333649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_0: 5487594673305418843
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_01: 1792135588091928926
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_02: -2972496602359168778
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_03: 5979213075522190941
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_04: -1815415730188023349
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_05: -7689311704907986864
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_06: -4678858879742909207
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_07: 672020481427003415
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_08: 1857200457376333649
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_1: -1676399412575805665
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_10: 1568065974559380716
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_11: -1140496743500698945
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_12: 4989337166935028479
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_13: -5843860689721752992
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_14: -2053045465143070058
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_15: 5709604067195734980
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_16: -7321214706105708063
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_17: 9061987807581828728
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_18: -8733108070048425521
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_2: -6736248978958750283
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_3: 2910588142400797472
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_4: -4748241232239171986
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_5: 2172568835452674383
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_6: -3265416374991843846
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_7: -353400759446285539
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_8: 316624702494230499
+      Dengshe_NEW_18_VFX_Bite_EnrageRed_9: 5904339826110249717
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

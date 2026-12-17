@@ -52,6 +52,7 @@ public class GameManager : MonoBehaviour
         if (isGameOver) return; // tránh conflict
 
         isGameWin = true;
+        if (PlayerBehaviorProfile.Instance) PlayerBehaviorProfile.Instance.CommitLevel();
         gameWinUI.SetActive(true);
         Time.timeScale = 0f;
     }
@@ -73,6 +74,7 @@ public class GameManager : MonoBehaviour
     }
 
     isGameOver = true;
+    if (PlayerBehaviorProfile.Instance) PlayerBehaviorProfile.Instance.DiscardLevel();
     gameOverUI.SetActive(true);
     Time.timeScale = 0f;
     

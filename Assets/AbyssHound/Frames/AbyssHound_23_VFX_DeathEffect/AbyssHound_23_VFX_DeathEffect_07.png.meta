@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: bfde20fd6e707a243bb874c312ade482
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7046550954636852368
+    second: AbyssHound_23_VFX_DeathEffect_07_0
+  - first:
+      213: -1951348528850472494
+    second: AbyssHound_23_VFX_DeathEffect_07_1
+  - first:
+      213: -3975173094266332438
+    second: AbyssHound_23_VFX_DeathEffect_07_2
+  - first:
+      213: -8281313467616562169
+    second: AbyssHound_23_VFX_DeathEffect_07_3
+  - first:
+      213: 540496720097761460
+    second: AbyssHound_23_VFX_DeathEffect_07_4
+  - first:
+      213: 1577558854055055469
+    second: AbyssHound_23_VFX_DeathEffect_07_5
+  - first:
+      213: -3509060591668641573
+    second: AbyssHound_23_VFX_DeathEffect_07_6
+  - first:
+      213: 7360383530514654791
+    second: AbyssHound_23_VFX_DeathEffect_07_7
+  - first:
+      213: 3236308316701565974
+    second: AbyssHound_23_VFX_DeathEffect_07_8
+  - first:
+      213: 9132047607697289271
+    second: AbyssHound_23_VFX_DeathEffect_07_9
+  - first:
+      213: 2512853442641097190
+    second: AbyssHound_23_VFX_DeathEffect_07_10
+  - first:
+      213: -5235346706499655444
+    second: AbyssHound_23_VFX_DeathEffect_07_11
+  - first:
+      213: -1218290551512575745
+    second: AbyssHound_23_VFX_DeathEffect_07_12
+  - first:
+      213: -8317059936822584702
+    second: AbyssHound_23_VFX_DeathEffect_07_13
+  - first:
+      213: -8903045079964242647
+    second: AbyssHound_23_VFX_DeathEffect_07_14
+  - first:
+      213: 5828751185270244842
+    second: AbyssHound_23_VFX_DeathEffect_07_15
+  - first:
+      213: -687391514173351878
+    second: AbyssHound_23_VFX_DeathEffect_07_16
+  - first:
+      213: 4105062616952895712
+    second: AbyssHound_23_VFX_DeathEffect_07_17
+  - first:
+      213: 5417675937424098678
+    second: AbyssHound_23_VFX_DeathEffect_07_18
+  - first:
+      213: -5880530500699304103
+    second: AbyssHound_23_VFX_DeathEffect_07_19
+  - first:
+      213: 4889934999755121101
+    second: AbyssHound_23_VFX_DeathEffect_07_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_0
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 554
+        width: 145
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0734e21bd3f953e90800000000000000
+      internalID: -7046550954636852368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_1
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 654
+        width: 47
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1f2e80ada6be4e0800000000000000
+      internalID: -1951348528850472494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_2
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 579
+        width: 62
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea9093d12955d8c0800000000000000
+      internalID: -3975173094266332438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_3
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 593
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7047e09074dd21d80800000000000000
+      internalID: -8281313467616562169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_4
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 412
+        width: 55
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8d0bb37ea308700800000000000000
+      internalID: 540496720097761460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_5
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 394
+        width: 38
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6059346b6d94e510800000000000000
+      internalID: 1577558854055055469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_6
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 343
+        width: 186
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0c442dbff4d4fc0800000000000000
+      internalID: -3509060591668641573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_7
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 277
+        width: 38
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74626f2f2d5552660800000000000000
+      internalID: 7360383530514654791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_8
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 341
+        width: 49
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614a3a0744da9ec20800000000000000
+      internalID: 3236308316701565974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_9
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 324
+        width: 101
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730b0c06aec8bbe70800000000000000
+      internalID: 9132047607697289271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_10
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 301
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e17d3574e27fd220800000000000000
+      internalID: 2512853442641097190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_11
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 193
+        width: 205
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8a31398ef4857b0800000000000000
+      internalID: -5235346706499655444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_12
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 161
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0d0ebb233c71fe0800000000000000
+      internalID: -1218290551512575745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_13
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 210
+        width: 68
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a9e0a9d0ed39c80800000000000000
+      internalID: -8317059936822584702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_14
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 212
+        width: 51
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d217d8ba7027480800000000000000
+      internalID: -8903045079964242647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_15
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 68
+        width: 416
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae58b2a2252e3e050800000000000000
+      internalID: 5828751185270244842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_16
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 135
+        width: 79
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3854105f05e576f0800000000000000
+      internalID: -687391514173351878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_17
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 149
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8763853bc18f830800000000000000
+      internalID: 4105062616952895712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_18
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 154
+        width: 45
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675485e9f837f2b40800000000000000
+      internalID: 5417675937424098678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_19
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 100
+        width: 37
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95fc7fe7aa8246ea0800000000000000
+      internalID: -5880530500699304103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_23_VFX_DeathEffect_07_20
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 68
+        width: 65
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1672b69f98cd340800000000000000
+      internalID: 4889934999755121101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AbyssHound_23_VFX_DeathEffect_07_0: -7046550954636852368
+      AbyssHound_23_VFX_DeathEffect_07_1: -1951348528850472494
+      AbyssHound_23_VFX_DeathEffect_07_10: 2512853442641097190
+      AbyssHound_23_VFX_DeathEffect_07_11: -5235346706499655444
+      AbyssHound_23_VFX_DeathEffect_07_12: -1218290551512575745
+      AbyssHound_23_VFX_DeathEffect_07_13: -8317059936822584702
+      AbyssHound_23_VFX_DeathEffect_07_14: -8903045079964242647
+      AbyssHound_23_VFX_DeathEffect_07_15: 5828751185270244842
+      AbyssHound_23_VFX_DeathEffect_07_16: -687391514173351878
+      AbyssHound_23_VFX_DeathEffect_07_17: 4105062616952895712
+      AbyssHound_23_VFX_DeathEffect_07_18: 5417675937424098678
+      AbyssHound_23_VFX_DeathEffect_07_19: -5880530500699304103
+      AbyssHound_23_VFX_DeathEffect_07_2: -3975173094266332438
+      AbyssHound_23_VFX_DeathEffect_07_20: 4889934999755121101
+      AbyssHound_23_VFX_DeathEffect_07_3: -8281313467616562169
+      AbyssHound_23_VFX_DeathEffect_07_4: 540496720097761460
+      AbyssHound_23_VFX_DeathEffect_07_5: 1577558854055055469
+      AbyssHound_23_VFX_DeathEffect_07_6: -3509060591668641573
+      AbyssHound_23_VFX_DeathEffect_07_7: 7360383530514654791
+      AbyssHound_23_VFX_DeathEffect_07_8: 3236308316701565974
+      AbyssHound_23_VFX_DeathEffect_07_9: 9132047607697289271
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

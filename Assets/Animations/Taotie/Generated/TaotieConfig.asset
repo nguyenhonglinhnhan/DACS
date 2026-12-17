@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfd10c9bf5755b64effd1cdfe01fc31b, type: 3}
+  m_Name: TaotieConfig
+  m_EditorClassIdentifier: Assembly-CSharp::TaotieBoss.TaotieConfig
+  maxHP: 600
+  baseDamage: 10
+  enrageThreshold: 0.4
+  armorBase: 0.1
+  armorRed: 0.15
+  enrageDamage: 1.25
+  weakBonus: 1.3
+  defenseReduction: 0.65
+  healBase: 0.05
+  healRed: 0.08
+  healGateBase: 0.65
+  healGateRed: 0.25
+  healInterruptDamage: 30
+  walkSpeed: 2.5
+  runSpeed: 5
+  redMoveMultiplier: 1.2
+  jumpSpeed: 8
+  redJumpSpeed: 9
+  detection: 15
+  leash: 22
+  dashSpeed: 12
+  dashDuration: 0.5
+  dodgeDistance: 2.5
+  decisionInterval: 0.15
+  restBase: 0.8
+  restRed: 0.55
+  poiseBase: 300
+  poiseRed: 450
+  poiseDecay: 40
+  poiseDelay: 3
+  poiseImmunity: 3
+  stunBase: 2
+  stunRed: 1.4
+  wallStunBase: 1.8
+  wallStunRed: 1.2
+  pullBase: 4
+  pullRed: 5.2
+  pullTimeBase: 1.2
+  pullTimeRed: 1.4
+  shockRangeBase: 8
+  shockRangeRed: 9
+  shockSpeedBase: 8
+  shockSpeedRed: 10
+  shockHeightBase: 0.9
+  shockHeightRed: 1.1
+  healTimeBase: 2.5
+  healTimeRed: 2
+  comboCooldown: 30
+  comboChance: 0.45
+  actions:
+  - action: 7
+    maxHeight: 2.5
+    minRange: 0
+    maxRange: 2.2
+    damageMultiplier: 1
+    cooldown: 1.4
+    warningBase: 0.35
+    warningRed: 0.35
+    recoveryBase: 0.45
+    recoveryRed: 0.45
+  - action: 8
+    maxHeight: 2.5
+    minRange: 0
+    maxRange: 3.2
+    damageMultiplier: 1.3
+    cooldown: 2.2
+    warningBase: 0.45
+    warningRed: 0.45
+    recoveryBase: 0.6
+    recoveryRed: 0.6
+  - action: 9
+    maxHeight: 2.5
+    minRange: 1.5
+    maxRange: 6
+    damageMultiplier: 0
+    cooldown: 10
+    warningBase: 0.9
+    warningRed: 0.8
+    recoveryBase: 0.8
+    recoveryRed: 0.55
+  - action: 10
+    maxHeight: 2.5
+    minRange: 0
+    maxRange: 5
+    damageMultiplier: 1.8
+    cooldown: 12
+    warningBase: 1
+    warningRed: 0.85
+    recoveryBase: 1.1
+    recoveryRed: 0.85
+  - action: 11
+    maxHeight: 2.5
+    minRange: 4
+    maxRange: 9
+    damageMultiplier: 2
+    cooldown: 14
+    warningBase: 0.85
+    warningRed: 0.7
+    recoveryBase: 1.2
+    recoveryRed: 1
+  - action: 12
+    maxHeight: 2.5
+    minRange: 4
+    maxRange: 15
+    damageMultiplier: 0
+    cooldown: 24
+    warningBase: 0
+    warningRed: 0
+    recoveryBase: 0.8
+    recoveryRed: 0.55
+  - action: 14
+    maxHeight: 2.5
+    minRange: 0
+    maxRange: 3
+    damageMultiplier: 0
+    cooldown: 8
+    warningBase: 0
+    warningRed: 0
+    recoveryBase: 0.8
+    recoveryRed: 0.55
+  - action: 15
+    maxHeight: 2.5
+    minRange: 0
+    maxRange: 3
+    damageMultiplier: 0
+    cooldown: 6
+    warningBase: 0
+    warningRed: 0
+    recoveryBase: 0.8
+    recoveryRed: 0.55

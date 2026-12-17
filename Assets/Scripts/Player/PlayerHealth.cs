@@ -1,4 +1,4 @@
-﻿using System.Collections;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -18,6 +18,9 @@ public class PlayerHealth : MonoBehaviour
     private bool isDead;
     private Coroutine fillCoroutine;
     private float animationSpeed = 0.2f; // Tốc độ rút máu mượt
+
+    public bool IsDead => isDead;
+    public float CurrentHP => currentHP;
 
     void Start()
     {
