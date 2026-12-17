@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe80adaed68cafa41a212ec21e1340c1, type: 3}
+  m_Name: FrostWolfData
+  m_EditorClassIdentifier: Assembly-CSharp::FrostGame.Enemies.FrostWolfData
+  maxHealth: 180
+  armor: 8
+  iceResistance: 0.5
+  fireResistance: -0.25
+  knockbackResistance: 0.15
+  stunResistance: 0.1
+  experience: 35
+  goldMin: 15
+  goldMax: 25
+  criticalRate: 0.1
+  criticalMultiplier: 1.5
+  walkSpeed: 2
+  runSpeed: 6.5
+  detectionRange: 10
+  chaseRange: 15
+  patrolRange: 6
+  verticalDetection: 3
+  alertSeconds: 0.6
+  spawnSeconds: 0.75
+  patrolPause: 0.6
+  decisionInterval: 0.15
+  lostSightSeconds: 2
+  attackPhysical: 15
+  attackIce: 5
+  attackRange: 1.8
+  attackCooldown: 1.5
+  attackSlow: 0.1
+  attackSlowSeconds: 2
+  attackWindup: 0.33333334
+  attackDuration: 0.6666667
+  attackHeight: 1.4
+  skillPhysical: 22
+  skillIce: 8
+  skillMin: 3
+  skillMax: 6
+  skillCooldown: 6
+  skillSlow: 0.2
+  skillSlowSeconds: 3
+  skillKnockback: 4
+  skillWindup: 0.65
+  skillFlight: 0.55
+  skillRecovery: 0.33333334
+  skillRadius: 1.25
+  skillHitHeight: 1.6
+  landingTolerance: 0.8
+  landingTimeout: 1.3
+  defenseReduction: 0.4
+  defenseDuration: 0.5
+  defenseCooldown: 5
+  dodgeDuration: 0.5
+  dodgeCooldown: 4
+  dodgeDistance: 2
+  dodgeInvulnerability: 0.15
+  hurtDuration: 0.33333334
+  knockbackDuration: 0.5
+  knockbackDistance: 1.5
+  defaultStun: 1.5
+  dieDuration: 1
+  corpseSeconds: 4
+  packRadius: 5
+  packSpeedBonus: 0.1
+  packGap: 0.25
+  adaptationStrength: 0.25
+  adaptiveAI: 1

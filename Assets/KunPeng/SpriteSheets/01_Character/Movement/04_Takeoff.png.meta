@@ -1,0 +1,417 @@
+fileFormatVersion: 2
+guid: a9c21f55236b75040bf5aa89cb73cf99
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9004960873632155207
+    second: 04_Takeoff_0
+  - first:
+      213: 6868628560314611615
+    second: 04_Takeoff_1
+  - first:
+      213: 5344735469821609197
+    second: 04_Takeoff_2
+  - first:
+      213: 4402187351093597931
+    second: 04_Takeoff_3
+  - first:
+      213: 8600491894593596645
+    second: 04_Takeoff_4
+  - first:
+      213: 8802878431834346102
+    second: 04_Takeoff_5
+  - first:
+      213: -4051131946034004692
+    second: 04_Takeoff_6
+  - first:
+      213: -2611599924141558549
+    second: 04_Takeoff_7
+  - first:
+      213: 6500901530682620665
+    second: 04_Takeoff_8
+  - first:
+      213: -1369185812737845933
+    second: 04_Takeoff_9
+  - first:
+      213: 2998094064184710915
+    second: KunPeng_Takeoff_00
+  - first:
+      213: -6273657258228170172
+    second: KunPeng_Takeoff_01
+  - first:
+      213: -6579082567464181201
+    second: KunPeng_Takeoff_02
+  - first:
+      213: 413279986696835930
+    second: KunPeng_Takeoff_03
+  - first:
+      213: 2352766829991018968
+    second: KunPeng_Takeoff_04
+  - first:
+      213: 7411500871944830121
+    second: KunPeng_Takeoff_05
+  - first:
+      213: -8348881264959030856
+    second: KunPeng_Takeoff_06
+  - first:
+      213: -4426339414878661148
+    second: KunPeng_Takeoff_07
+  - first:
+      213: 7802232916835458624
+    second: KunPeng_Takeoff_08
+  - first:
+      213: -7735056109732938962
+    second: KunPeng_Takeoff_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KunPeng_Takeoff_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3711, y: 0.4551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307dfe2baae5b9920800000000000000
+      internalID: 2998094064184710915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Takeoff_01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3711, y: 0.4551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44242c086fd7fe8a0800000000000000
+      internalID: -6273657258228170172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Takeoff_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3711, y: 0.4551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22255a234762b4a0800000000000000
+      internalID: -6579082567464181201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Takeoff_03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3711, y: 0.4551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53d7df45f34cb500800000000000000
+      internalID: 413279986696835930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Takeoff_04
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3711, y: 0.4551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1cfe467f4b6a020800000000000000
+      internalID: 2352766829991018968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Takeoff_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3711, y: 0.4551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acf4c476c0fad660800000000000000
+      internalID: 7411500871944830121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Takeoff_06
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3711, y: 0.4551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9f33a49b0d22c80800000000000000
+      internalID: -8348881264959030856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Takeoff_07
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3711, y: 0.4551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5d8d001cb7292c0800000000000000
+      internalID: -4426339414878661148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Takeoff_08
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3711, y: 0.4551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e56d6ff79174c60800000000000000
+      internalID: 7802232916835458624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Takeoff_09
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3711, y: 0.4551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b37a5437f87a490800000000000000
+      internalID: -7735056109732938962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      04_Takeoff_0: -9004960873632155207
+      04_Takeoff_1: 6868628560314611615
+      04_Takeoff_2: 5344735469821609197
+      04_Takeoff_3: 4402187351093597931
+      04_Takeoff_4: 8600491894593596645
+      04_Takeoff_5: 8802878431834346102
+      04_Takeoff_6: -4051131946034004692
+      04_Takeoff_7: -2611599924141558549
+      04_Takeoff_8: 6500901530682620665
+      04_Takeoff_9: -1369185812737845933
+      KunPeng_Takeoff_00: 2998094064184710915
+      KunPeng_Takeoff_01: -6273657258228170172
+      KunPeng_Takeoff_02: -6579082567464181201
+      KunPeng_Takeoff_03: 413279986696835930
+      KunPeng_Takeoff_04: 2352766829991018968
+      KunPeng_Takeoff_05: 7411500871944830121
+      KunPeng_Takeoff_06: -8348881264959030856
+      KunPeng_Takeoff_07: -4426339414878661148
+      KunPeng_Takeoff_08: 7802232916835458624
+      KunPeng_Takeoff_09: -7735056109732938962
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2f44a1f0aea66d4ead291d0e2720ec9, type: 3}
+  m_Name: VfxLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::AbyssHoundVfxLibrary
+  entries:
+  - kind: 0
+    frames:
+    - {fileID: 21300000, guid: 92707719daf5d4d4b89efd196b148fb9, type: 3}
+    - {fileID: 21300000, guid: 786f23c65adfdd44db4eef2843ec1bc6, type: 3}
+    - {fileID: 21300000, guid: 360cf757662c4114d94803db9f3ba8a4, type: 3}
+    - {fileID: 21300000, guid: 40b3ad900001ece489598d516761affb, type: 3}
+    - {fileID: 21300000, guid: 2191192393a3cd546b01169a734e9f7e, type: 3}
+    - {fileID: 21300000, guid: fc42ec00c6c1ac1408597145c647f969, type: 3}
+    - {fileID: 21300000, guid: 0a4085c48059be54cb6535030686675d, type: 3}
+    - {fileID: 21300000, guid: fa2c5f27f96267442b03b0583edcd6d4, type: 3}
+    fps: 20
+    loop: 0
+  - kind: 1
+    frames:
+    - {fileID: 21300000, guid: 63b818d62b2df334f9db5ae024e80021, type: 3}
+    - {fileID: 21300000, guid: 7aecda75eaf3b244badd383aadc6069a, type: 3}
+    - {fileID: 21300000, guid: f610840bab2f79e4bb3cb2b1ff8fc83e, type: 3}
+    - {fileID: 21300000, guid: 0883f56f337244745a88397f22fd07e7, type: 3}
+    - {fileID: 21300000, guid: 0fc1da6255bc42f4a97ce527995cb204, type: 3}
+    - {fileID: 21300000, guid: 04426773720332d46b5f21e5d3e78bdb, type: 3}
+    - {fileID: 21300000, guid: 910e41054c8da384f89f7a89fd042631, type: 3}
+    - {fileID: 21300000, guid: e9ceeff865a86fc4885ca7d3f7ff34d2, type: 3}
+    fps: 20
+    loop: 0
+  - kind: 2
+    frames:
+    - {fileID: 21300000, guid: 71c01c36270e5ef468ed506191b91bd3, type: 3}
+    - {fileID: 21300000, guid: 67b262edb58843d42a783699a4e4aa05, type: 3}
+    - {fileID: 21300000, guid: dd11c610ddff21b47b02943875409710, type: 3}
+    - {fileID: 21300000, guid: 242b819f37145b64c8de00cffa25b5e4, type: 3}
+    - {fileID: 21300000, guid: 1c7601cc47bf06c4f9101295a9f83b26, type: 3}
+    - {fileID: 21300000, guid: 7cd50213c2d4d504ab9bfb5dfcd467dd, type: 3}
+    - {fileID: 21300000, guid: 9085aa3d789c39b4783dee1525c01d21, type: 3}
+    - {fileID: 21300000, guid: 50bef84fec1d4994d859d8f26a0d9cbf, type: 3}
+    fps: 20
+    loop: 0
+  - kind: 3
+    frames:
+    - {fileID: 21300000, guid: 383d0d34aded48046a02e5c1d37b4b49, type: 3}
+    - {fileID: 21300000, guid: edd9131db64948f408f3a836e0fedb81, type: 3}
+    - {fileID: 21300000, guid: 7d0c4330340c04c4ea55187fb17c2bd6, type: 3}
+    - {fileID: 21300000, guid: 90270e0d19ad2d946b43865db1e868ca, type: 3}
+    - {fileID: 21300000, guid: 5ccdb59467e52ac429dbb67602cb8842, type: 3}
+    - {fileID: 21300000, guid: 64ecdc5785b8c02469f3a41e80e2e394, type: 3}
+    - {fileID: 21300000, guid: 3aaabe79068caf54c9235c19fc00215a, type: 3}
+    - {fileID: 21300000, guid: 415102c5a78b3334890a97505ee9e4c8, type: 3}
+    fps: 16
+    loop: 0
+  - kind: 4
+    frames:
+    - {fileID: 21300000, guid: d6bbb7fa9cf275344b989f20c0bcb97f, type: 3}
+    - {fileID: 21300000, guid: 1ce72d82fd80d3041a7f5a5c203608da, type: 3}
+    - {fileID: 21300000, guid: 2a0041bc3860f32478a0b8fb5e78b91a, type: 3}
+    - {fileID: 21300000, guid: 19aabeb27ade5c14182340681f4b7e88, type: 3}
+    - {fileID: 21300000, guid: 132f7638f296e9c409a48fbe25b8fc5b, type: 3}
+    - {fileID: 21300000, guid: 187e1240744a7fa4aa486ffdd81f04b4, type: 3}
+    - {fileID: 21300000, guid: 354b95afd5f49854087f35ccf9e866d1, type: 3}
+    - {fileID: 21300000, guid: e5b00d628f5535143a926958404a7617, type: 3}
+    - {fileID: 21300000, guid: 3b32f5a66ff034342b43f80ca121e8a0, type: 3}
+    - {fileID: 21300000, guid: 1c9cadbf141cd144898d747c2a61d562, type: 3}
+    - {fileID: 21300000, guid: 0783d723b2b98c44abf5ce874f2e13b3, type: 3}
+    - {fileID: 21300000, guid: 832cf2382b85e8846b8a38788434925a, type: 3}
+    fps: 12
+    loop: 1
+  - kind: 5
+    frames:
+    - {fileID: 21300000, guid: 8d66171b69fd42241aacdeb099491d50, type: 3}
+    - {fileID: 21300000, guid: 680eb9a156821904cb77ceca47d4eb1c, type: 3}
+    - {fileID: 21300000, guid: 66f5147b76a24124da1e1ac53f0a257f, type: 3}
+    - {fileID: 21300000, guid: a5393b5410086c74996a24213307a6c6, type: 3}
+    - {fileID: 21300000, guid: 3b8954a38ec1e804bac062f3e4c3cede, type: 3}
+    - {fileID: 21300000, guid: c44fc8df3b0e1af45a62f839113bad6b, type: 3}
+    - {fileID: 21300000, guid: bbcd9a5aff0187a4690cc7a10e4b564c, type: 3}
+    - {fileID: 21300000, guid: 66eee97598ba5834bab9be6349a93a53, type: 3}
+    - {fileID: 21300000, guid: f98d1c6cd3c38c94ea6011007dc5bba0, type: 3}
+    - {fileID: 21300000, guid: 7b248fe05a16a134e8e567d8f26f562d, type: 3}
+    - {fileID: 21300000, guid: e3269b685042a4a4ab50a667283328c0, type: 3}
+    - {fileID: 21300000, guid: 695ffa2a46a91f844bde5cef184dc11c, type: 3}
+    fps: 15
+    loop: 0
+  - kind: 6
+    frames:
+    - {fileID: 21300000, guid: 0e346fd9a0bd77544ac459ef6d893770, type: 3}
+    - {fileID: 21300000, guid: 288de6d45f9cdad4a90d083356888812, type: 3}
+    - {fileID: 21300000, guid: 5bd092dd88013644686a19878354c53e, type: 3}
+    - {fileID: 21300000, guid: 5835398d388bb6649b8e5202e3a0e2b4, type: 3}
+    - {fileID: 21300000, guid: ea6f78238f21ac349a90c4be92df3ba5, type: 3}
+    - {fileID: 21300000, guid: 0ef5c30c66a085c4182fc726b79c2307, type: 3}
+    - {fileID: 21300000, guid: bfde20fd6e707a243bb874c312ade482, type: 3}
+    - {fileID: 21300000, guid: 436f888d125de5d4287581c40c0d459c, type: 3}
+    fps: 10
+    loop: 0

@@ -1,0 +1,513 @@
+fileFormatVersion: 2
+guid: 80a19c8d1b0caca409ee29b5568806d5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8133483810147499820
+    second: 15_IceFeather_0
+  - first:
+      213: -6518120567660553446
+    second: 15_IceFeather_1
+  - first:
+      213: -3236948061353573837
+    second: 15_IceFeather_2
+  - first:
+      213: -8261003529095456578
+    second: 15_IceFeather_3
+  - first:
+      213: 6677831345866911364
+    second: 15_IceFeather_4
+  - first:
+      213: -5278309515380272768
+    second: 15_IceFeather_5
+  - first:
+      213: 6720738980001636473
+    second: 15_IceFeather_6
+  - first:
+      213: -801411120819595938
+    second: 15_IceFeather_7
+  - first:
+      213: 8821174900141579665
+    second: 15_IceFeather_8
+  - first:
+      213: 1792354956543559244
+    second: 15_IceFeather_9
+  - first:
+      213: 6604843160687497760
+    second: 15_IceFeather_10
+  - first:
+      213: 4481427556967810774
+    second: 15_IceFeather_11
+  - first:
+      213: 3220752264653069472
+    second: 15_IceFeather_12
+  - first:
+      213: -1507413591327751738
+    second: 15_IceFeather_13
+  - first:
+      213: 5740243951934278595
+    second: 15_IceFeather_14
+  - first:
+      213: -362588188493473626
+    second: 15_IceFeather_15
+  - first:
+      213: 4159555058621491095
+    second: 15_IceFeather_16
+  - first:
+      213: 1345456493414043094
+    second: 15_IceFeather_17
+  - first:
+      213: -6041746243040771087
+    second: 15_IceFeather_18
+  - first:
+      213: 9121836097229126645
+    second: 15_IceFeather_19
+  - first:
+      213: -3662987755951323069
+    second: 15_IceFeather_20
+  - first:
+      213: -3173393974053440759
+    second: KunPeng_IceFeather_00
+  - first:
+      213: 3916405350644056182
+    second: KunPeng_IceFeather_01
+  - first:
+      213: -2489784039723977914
+    second: KunPeng_IceFeather_02
+  - first:
+      213: 6921361723095210869
+    second: KunPeng_IceFeather_03
+  - first:
+      213: 7687970727488277371
+    second: KunPeng_IceFeather_04
+  - first:
+      213: -5127608329934007640
+    second: KunPeng_IceFeather_05
+  - first:
+      213: -5778916446045435376
+    second: KunPeng_IceFeather_06
+  - first:
+      213: 6635609408376544761
+    second: KunPeng_IceFeather_07
+  - first:
+      213: 8558715551206056979
+    second: KunPeng_IceFeather_08
+  - first:
+      213: -3531183355778289558
+    second: KunPeng_IceFeather_09
+  - first:
+      213: -2717878098690813332
+    second: KunPeng_IceFeather_10
+  - first:
+      213: -5814007414727700106
+    second: KunPeng_IceFeather_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KunPeng_IceFeather_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903fd247ef6d5f3d0800000000000000
+      internalID: -3173393974053440759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_IceFeather_01
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67004999aedd95630800000000000000
+      internalID: 3916405350644056182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_IceFeather_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643b0d87b92827dd0800000000000000
+      internalID: -2489784039723977914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_IceFeather_03
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b5313f0dd9d0060800000000000000
+      internalID: 6921361723095210869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_IceFeather_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b4a8fd4a821ba60800000000000000
+      internalID: 7687970727488277371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_IceFeather_05
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a213f2246317d8b0800000000000000
+      internalID: -5127608329934007640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_IceFeather_06
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a8cce3c1a2dcfa0800000000000000
+      internalID: -5778916446045435376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_IceFeather_07
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd1686999b661c50800000000000000
+      internalID: 6635609408376544761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_IceFeather_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314af33a27aa6c670800000000000000
+      internalID: 8558715551206056979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_IceFeather_09
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60301a6277befec0800000000000000
+      internalID: -3531183355778289558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_IceFeather_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6258b8e448284ad0800000000000000
+      internalID: -2717878098690813332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_IceFeather_11
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6711bab6f0f705fa0800000000000000
+      internalID: -5814007414727700106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      15_IceFeather_0: 8133483810147499820
+      15_IceFeather_1: -6518120567660553446
+      15_IceFeather_10: 6604843160687497760
+      15_IceFeather_11: 4481427556967810774
+      15_IceFeather_12: 3220752264653069472
+      15_IceFeather_13: -1507413591327751738
+      15_IceFeather_14: 5740243951934278595
+      15_IceFeather_15: -362588188493473626
+      15_IceFeather_16: 4159555058621491095
+      15_IceFeather_17: 1345456493414043094
+      15_IceFeather_18: -6041746243040771087
+      15_IceFeather_19: 9121836097229126645
+      15_IceFeather_2: -3236948061353573837
+      15_IceFeather_20: -3662987755951323069
+      15_IceFeather_3: -8261003529095456578
+      15_IceFeather_4: 6677831345866911364
+      15_IceFeather_5: -5278309515380272768
+      15_IceFeather_6: 6720738980001636473
+      15_IceFeather_7: -801411120819595938
+      15_IceFeather_8: 8821174900141579665
+      15_IceFeather_9: 1792354956543559244
+      KunPeng_IceFeather_00: -3173393974053440759
+      KunPeng_IceFeather_01: 3916405350644056182
+      KunPeng_IceFeather_02: -2489784039723977914
+      KunPeng_IceFeather_03: 6921361723095210869
+      KunPeng_IceFeather_04: 7687970727488277371
+      KunPeng_IceFeather_05: -5127608329934007640
+      KunPeng_IceFeather_06: -5778916446045435376
+      KunPeng_IceFeather_07: 6635609408376544761
+      KunPeng_IceFeather_08: 8558715551206056979
+      KunPeng_IceFeather_09: -3531183355778289558
+      KunPeng_IceFeather_10: -2717878098690813332
+      KunPeng_IceFeather_11: -5814007414727700106
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

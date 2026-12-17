@@ -1,0 +1,27 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.16f1 (a56f230f6470) revision 10841891'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 32370 MB
+[Licensing::IpcConnector] Connection to channel LicenseClient-Minh Trí refused
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-13T18:06:33Z
+Assertion failed on expression: 'SUCCEEDED(hr)'
+Assertion failed on expression: 'wmiOpened'
+Assertion failed on expression: 'ERROR_SUCCESS == status'
+[Licensing::Module] Successfully launched the LicensingClient (PId: 47068)
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.16f1\Editor\Unity.exe
+-projectPath
+C:\DACS
+-batchmode
+-nographics
+-quit
+-executeMethod
+DengsheMigrationTool.ReplaceWithNewPackage
+-logFile
+C:\DACS\_CodexBackups\Dengshe_Migration_2026-12-14\Unity_Migration.log
+Successfully changed project path to: C:\DACS
+C:/DACS
+Exiting without the bug reporter. Application will terminate with return code 1

@@ -1,0 +1,565 @@
+fileFormatVersion: 2
+guid: e9a97aa16a152d14989a530530e49c90
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8084890155863278074
+    second: Dengshe_NEW_20_VFX_TailWhip_0
+  - first:
+      213: -4936815665018031750
+    second: Dengshe_NEW_20_VFX_TailWhip_1
+  - first:
+      213: 7485145922571092550
+    second: Dengshe_NEW_20_VFX_TailWhip_2
+  - first:
+      213: -6873243784661659008
+    second: Dengshe_NEW_20_VFX_TailWhip_3
+  - first:
+      213: 189051834506382677
+    second: Dengshe_NEW_20_VFX_TailWhip_4
+  - first:
+      213: -2407182286727992756
+    second: Dengshe_NEW_20_VFX_TailWhip_5
+  - first:
+      213: 707869033833982642
+    second: Dengshe_NEW_20_VFX_TailWhip_6
+  - first:
+      213: -627391365671498244
+    second: Dengshe_NEW_20_VFX_TailWhip_7
+  - first:
+      213: -2204193745263239779
+    second: Dengshe_NEW_20_VFX_TailWhip_8
+  - first:
+      213: 2024162386715728825
+    second: Dengshe_NEW_20_VFX_TailWhip_9
+  - first:
+      213: -452653102678891709
+    second: Dengshe_NEW_20_VFX_TailWhip_10
+  - first:
+      213: -1145853165422282137
+    second: Dengshe_NEW_20_VFX_TailWhip_11
+  - first:
+      213: -1032600392268489584
+    second: Dengshe_NEW_20_VFX_TailWhip_12
+  - first:
+      213: 2438379151867147706
+    second: Dengshe_NEW_20_VFX_TailWhip_13
+  - first:
+      213: -3099580560344427171
+    second: Dengshe_NEW_20_VFX_TailWhip_14
+  - first:
+      213: 7474824417004511925
+    second: Dengshe_NEW_20_VFX_TailWhip_15
+  - first:
+      213: -5125550516893886640
+    second: Dengshe_NEW_20_VFX_TailWhip_16
+  - first:
+      213: -1793691504519005510
+    second: Dengshe_NEW_20_VFX_TailWhip_17
+  - first:
+      213: -203163912095452155
+    second: Dengshe_NEW_20_VFX_TailWhip_18
+  - first:
+      213: 8770383954791401751
+    second: Dengshe_NEW_20_VFX_TailWhip_19
+  - first:
+      213: 146198293358887508
+    second: Dengshe_NEW_20_VFX_TailWhip_20
+  - first:
+      213: -4204950949577578465
+    second: Dengshe_NEW_20_VFX_TailWhip_21
+  - first:
+      213: 4399442151217322771
+    second: Dengshe_NEW_20_VFX_TailWhip_22
+  - first:
+      213: 7900173204667114700
+    second: Dengshe_NEW_20_VFX_TailWhip_23
+  - first:
+      213: -2685810553586487712
+    second: Dengshe_NEW_20_VFX_TailWhip_24
+  - first:
+      213: -4119113567859896673
+    second: Dengshe_NEW_20_VFX_TailWhip_25
+  - first:
+      213: -1388784427843566480
+    second: Dengshe_NEW_20_VFX_TailWhip_26
+  - first:
+      213: -2008557159063443184
+    second: Dengshe_NEW_20_VFX_TailWhip_27
+  - first:
+      213: 2052176788185869479
+    second: Dengshe_NEW_20_VFX_TailWhip_28
+  - first:
+      213: 4985427722325410308
+    second: Dengshe_NEW_20_VFX_TailWhip_29
+  - first:
+      213: 8947595567136743836
+    second: Dengshe_NEW_20_VFX_TailWhip_30
+  - first:
+      213: 5321588047932480926
+    second: Dengshe_NEW_20_VFX_TailWhip_31
+  - first:
+      213: -2436816842928039471
+    second: Dengshe_NEW_20_VFX_TailWhip_32
+  - first:
+      213: -684104599722250290
+    second: Dengshe_NEW_20_VFX_TailWhip_33
+  - first:
+      213: -5545023149071183042
+    second: Dengshe_NEW_20_VFX_TailWhip_34
+  - first:
+      213: -6645250475354229352
+    second: Dengshe_NEW_20_VFX_TailWhip_35
+  - first:
+      213: 1152787426995356634
+    second: Dengshe_NEW_20_VFX_TailWhip_36
+  - first:
+      213: -2878625086827016431
+    second: Dengshe_NEW_20_VFX_TailWhip_37
+  - first:
+      213: 756195061958680075
+    second: Dengshe_NEW_20_VFX_TailWhip_38
+  - first:
+      213: -5525726492625753756
+    second: Dengshe_NEW_20_VFX_TailWhip_39
+  - first:
+      213: -2923608598077020257
+    second: Dengshe_NEW_20_VFX_TailWhip_40
+  - first:
+      213: 8616790013772182810
+    second: Dengshe_NEW_20_VFX_TailWhip_41
+  - first:
+      213: -7003411011312953028
+    second: Dengshe_NEW_20_VFX_TailWhip_42
+  - first:
+      213: -3184783798986504312
+    second: Dengshe_NEW_20_VFX_TailWhip_43
+  - first:
+      213: 2777513673315169872
+    second: Dengshe_NEW_20_VFX_TailWhip_44
+  - first:
+      213: -2690755173411377553
+    second: Dengshe_NEW_20_VFX_TailWhip_45
+  - first:
+      213: 1632899018918977204
+    second: Dengshe_NEW_20_VFX_TailWhip_46
+  - first:
+      213: -5284658977617481960
+    second: Dengshe_NEW_20_VFX_TailWhip_47
+  - first:
+      213: 6572631240820408191
+    second: Dengshe_NEW_20_VFX_TailWhip_48
+  - first:
+      213: -3114553211252801507
+    second: Dengshe_NEW_20_VFX_TailWhip_49
+  - first:
+      213: -1552035540029913408
+    second: Dengshe_NEW_20_VFX_TailWhip_50
+  - first:
+      213: -7953700097669412736
+    second: Dengshe_NEW_20_VFX_TailWhip_51
+  - first:
+      213: 5066517597344226610
+    second: Dengshe_NEW_20_VFX_TailWhip_52
+  - first:
+      213: -2980228639218959741
+    second: Dengshe_NEW_20_VFX_TailWhip_53
+  - first:
+      213: -9158207207100072999
+    second: Dengshe_NEW_20_VFX_TailWhip_54
+  - first:
+      213: -747123799518587704
+    second: Dengshe_NEW_20_VFX_TailWhip_55
+  - first:
+      213: 4065469956532866333
+    second: Dengshe_NEW_20_VFX_TailWhip_56
+  - first:
+      213: -703001411450644528
+    second: Dengshe_NEW_20_VFX_TailWhip_57
+  - first:
+      213: -7402104255499884213
+    second: Dengshe_NEW_20_VFX_TailWhip_58
+  - first:
+      213: -6890728378482887740
+    second: Dengshe_NEW_20_VFX_TailWhip_59
+  - first:
+      213: -4850234405720162604
+    second: Dengshe_NEW_20_VFX_TailWhip_01
+  - first:
+      213: -9175365889992929274
+    second: Dengshe_NEW_20_VFX_TailWhip_02
+  - first:
+      213: 4478073008329064998
+    second: Dengshe_NEW_20_VFX_TailWhip_03
+  - first:
+      213: -2440146611563993374
+    second: Dengshe_NEW_20_VFX_TailWhip_04
+  - first:
+      213: -1093813925005837715
+    second: Dengshe_NEW_20_VFX_TailWhip_05
+  - first:
+      213: 1237559279737368253
+    second: Dengshe_NEW_20_VFX_TailWhip_06
+  - first:
+      213: 3006264864604556457
+    second: Dengshe_NEW_20_VFX_TailWhip_07
+  - first:
+      213: 5488132121012960561
+    second: Dengshe_NEW_20_VFX_TailWhip_08
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_20_VFX_TailWhip_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4defba1718180bcb0800000000000000
+      internalID: -4850234405720162604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_20_VFX_TailWhip_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6005cb2165d8aa080800000000000000
+      internalID: -9175365889992929274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_20_VFX_TailWhip_03
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62208bbdcaf452e30800000000000000
+      internalID: 4478073008329064998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_20_VFX_TailWhip_04
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6ead1d59bd22ed0800000000000000
+      internalID: -2440146611563993374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_20_VFX_TailWhip_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ab6adc70ef1d0f0800000000000000
+      internalID: -1093813925005837715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_20_VFX_TailWhip_06
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbeeb39ab91bc2110800000000000000
+      internalID: 1237559279737368253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_20_VFX_TailWhip_07
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac0e7b67f568b920800000000000000
+      internalID: 3006264864604556457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_20_VFX_TailWhip_08
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d73613613c92c40800000000000000
+      internalID: 5488132121012960561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_20_VFX_TailWhip_0: 8084890155863278074
+      Dengshe_NEW_20_VFX_TailWhip_01: -4850234405720162604
+      Dengshe_NEW_20_VFX_TailWhip_02: -9175365889992929274
+      Dengshe_NEW_20_VFX_TailWhip_03: 4478073008329064998
+      Dengshe_NEW_20_VFX_TailWhip_04: -2440146611563993374
+      Dengshe_NEW_20_VFX_TailWhip_05: -1093813925005837715
+      Dengshe_NEW_20_VFX_TailWhip_06: 1237559279737368253
+      Dengshe_NEW_20_VFX_TailWhip_07: 3006264864604556457
+      Dengshe_NEW_20_VFX_TailWhip_08: 5488132121012960561
+      Dengshe_NEW_20_VFX_TailWhip_1: -4936815665018031750
+      Dengshe_NEW_20_VFX_TailWhip_10: -452653102678891709
+      Dengshe_NEW_20_VFX_TailWhip_11: -1145853165422282137
+      Dengshe_NEW_20_VFX_TailWhip_12: -1032600392268489584
+      Dengshe_NEW_20_VFX_TailWhip_13: 2438379151867147706
+      Dengshe_NEW_20_VFX_TailWhip_14: -3099580560344427171
+      Dengshe_NEW_20_VFX_TailWhip_15: 7474824417004511925
+      Dengshe_NEW_20_VFX_TailWhip_16: -5125550516893886640
+      Dengshe_NEW_20_VFX_TailWhip_17: -1793691504519005510
+      Dengshe_NEW_20_VFX_TailWhip_18: -203163912095452155
+      Dengshe_NEW_20_VFX_TailWhip_19: 8770383954791401751
+      Dengshe_NEW_20_VFX_TailWhip_2: 7485145922571092550
+      Dengshe_NEW_20_VFX_TailWhip_20: 146198293358887508
+      Dengshe_NEW_20_VFX_TailWhip_21: -4204950949577578465
+      Dengshe_NEW_20_VFX_TailWhip_22: 4399442151217322771
+      Dengshe_NEW_20_VFX_TailWhip_23: 7900173204667114700
+      Dengshe_NEW_20_VFX_TailWhip_24: -2685810553586487712
+      Dengshe_NEW_20_VFX_TailWhip_25: -4119113567859896673
+      Dengshe_NEW_20_VFX_TailWhip_26: -1388784427843566480
+      Dengshe_NEW_20_VFX_TailWhip_27: -2008557159063443184
+      Dengshe_NEW_20_VFX_TailWhip_28: 2052176788185869479
+      Dengshe_NEW_20_VFX_TailWhip_29: 4985427722325410308
+      Dengshe_NEW_20_VFX_TailWhip_3: -6873243784661659008
+      Dengshe_NEW_20_VFX_TailWhip_30: 8947595567136743836
+      Dengshe_NEW_20_VFX_TailWhip_31: 5321588047932480926
+      Dengshe_NEW_20_VFX_TailWhip_32: -2436816842928039471
+      Dengshe_NEW_20_VFX_TailWhip_33: -684104599722250290
+      Dengshe_NEW_20_VFX_TailWhip_34: -5545023149071183042
+      Dengshe_NEW_20_VFX_TailWhip_35: -6645250475354229352
+      Dengshe_NEW_20_VFX_TailWhip_36: 1152787426995356634
+      Dengshe_NEW_20_VFX_TailWhip_37: -2878625086827016431
+      Dengshe_NEW_20_VFX_TailWhip_38: 756195061958680075
+      Dengshe_NEW_20_VFX_TailWhip_39: -5525726492625753756
+      Dengshe_NEW_20_VFX_TailWhip_4: 189051834506382677
+      Dengshe_NEW_20_VFX_TailWhip_40: -2923608598077020257
+      Dengshe_NEW_20_VFX_TailWhip_41: 8616790013772182810
+      Dengshe_NEW_20_VFX_TailWhip_42: -7003411011312953028
+      Dengshe_NEW_20_VFX_TailWhip_43: -3184783798986504312
+      Dengshe_NEW_20_VFX_TailWhip_44: 2777513673315169872
+      Dengshe_NEW_20_VFX_TailWhip_45: -2690755173411377553
+      Dengshe_NEW_20_VFX_TailWhip_46: 1632899018918977204
+      Dengshe_NEW_20_VFX_TailWhip_47: -5284658977617481960
+      Dengshe_NEW_20_VFX_TailWhip_48: 6572631240820408191
+      Dengshe_NEW_20_VFX_TailWhip_49: -3114553211252801507
+      Dengshe_NEW_20_VFX_TailWhip_5: -2407182286727992756
+      Dengshe_NEW_20_VFX_TailWhip_50: -1552035540029913408
+      Dengshe_NEW_20_VFX_TailWhip_51: -7953700097669412736
+      Dengshe_NEW_20_VFX_TailWhip_52: 5066517597344226610
+      Dengshe_NEW_20_VFX_TailWhip_53: -2980228639218959741
+      Dengshe_NEW_20_VFX_TailWhip_54: -9158207207100072999
+      Dengshe_NEW_20_VFX_TailWhip_55: -747123799518587704
+      Dengshe_NEW_20_VFX_TailWhip_56: 4065469956532866333
+      Dengshe_NEW_20_VFX_TailWhip_57: -703001411450644528
+      Dengshe_NEW_20_VFX_TailWhip_58: -7402104255499884213
+      Dengshe_NEW_20_VFX_TailWhip_59: -6890728378482887740
+      Dengshe_NEW_20_VFX_TailWhip_6: 707869033833982642
+      Dengshe_NEW_20_VFX_TailWhip_7: -627391365671498244
+      Dengshe_NEW_20_VFX_TailWhip_8: -2204193745263239779
+      Dengshe_NEW_20_VFX_TailWhip_9: 2024162386715728825
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: TaotieFX_Red
+  m_Controller: {fileID: 9100000, guid: ef9f36b873b2d1a13f3b5ad6f569bdb8, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: abb92c229bc62ea0ca6b46bbe4418684, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 62f32cf44b9f0b4a082f0178d978b023, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 210132d87d8411dc30ce5323f9583225, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1cec592ae6c807cf5b9f790f38e392e8, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: eae7019a411b732a2076a1d412876fa6, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 41e0f5178c3f4fe0ab5ee18d55d501dd, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 41edafb7cd5f102b98c602837491830b, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 0ad97d579414505eb7ffba8b0a79682e, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5e2d7d8cf27af985c19ce2f164bcc0d1, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 08e18ef92dd81228da95af6f9e4baf35, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 485e5a03718f6f049cd10b63b2abd41a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 105ccaa3193f83b438a767d40e06e934, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: bd34682c7521853ca70916724ee468f4, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 6779d71f274527304cf878c2ce122955, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: f89f117af0be9aa16b4d5f975d730d59, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ad9d8eda67b21a0ea5ba932b2b9b92e8, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 1fdca54400a5b8e801d4baa624ce352e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8920f40e4faac9bce95c64703cfab066, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d39971bd38f9bd61eca6065564a2bef2, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 076b711a6c58ab44220b982a691dba74, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: bc8db391bc00b14cee854fda3922851a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: b4072a854bdf656c8add003a25aa8fc3, type: 2}

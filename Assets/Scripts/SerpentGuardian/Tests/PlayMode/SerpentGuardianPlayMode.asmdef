@@ -1,0 +1,5 @@
+{
+  "name": "SerpentGuardianPlayMode",
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

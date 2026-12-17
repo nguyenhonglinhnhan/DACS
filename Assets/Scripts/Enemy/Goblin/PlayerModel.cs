@@ -1,8 +1,8 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
 
-public enum PlayerAction { Melee, Ranged, Dodge, Block, Heal, Jump }
-
+//public enum PlayerAction { Melee, Ranged, Dodge, Block, Heal, Jump }
+public enum PlayerAction { Melee, Ranged, Dodge, Block, Heal, Jump, Retreat }
 // =========================================================
 // DỮ LIỆU LƯU RA JSON (dễ đọc: có tên hành động + phần trăm + tóm tắt)
 // =========================================================

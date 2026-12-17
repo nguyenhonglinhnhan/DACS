@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: 0a4085c48059be54cb6535030686675d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 703436000300754092
+    second: AbyssHound_17_VFX_BiteEffect_07_0
+  - first:
+      213: 1612338467657440618
+    second: AbyssHound_17_VFX_BiteEffect_07_1
+  - first:
+      213: -1562816091285760713
+    second: AbyssHound_17_VFX_BiteEffect_07_2
+  - first:
+      213: -1389569577955734655
+    second: AbyssHound_17_VFX_BiteEffect_07_3
+  - first:
+      213: -5863349643069442764
+    second: AbyssHound_17_VFX_BiteEffect_07_4
+  - first:
+      213: 7490067290553515782
+    second: AbyssHound_17_VFX_BiteEffect_07_5
+  - first:
+      213: -3052271377193514223
+    second: AbyssHound_17_VFX_BiteEffect_07_6
+  - first:
+      213: -8480182159116598503
+    second: AbyssHound_17_VFX_BiteEffect_07_7
+  - first:
+      213: 1983396837310059878
+    second: AbyssHound_17_VFX_BiteEffect_07_8
+  - first:
+      213: -7968319555618498551
+    second: AbyssHound_17_VFX_BiteEffect_07_9
+  - first:
+      213: 6297468003576993192
+    second: AbyssHound_17_VFX_BiteEffect_07_10
+  - first:
+      213: -1707935705509287563
+    second: AbyssHound_17_VFX_BiteEffect_07_11
+  - first:
+      213: 4069304491340669896
+    second: AbyssHound_17_VFX_BiteEffect_07_12
+  - first:
+      213: 1660342042162236929
+    second: AbyssHound_17_VFX_BiteEffect_07_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AbyssHound_17_VFX_BiteEffect_07_0
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 247
+        width: 255
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4e528b05b13c900800000000000000
+      internalID: 703436000300754092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_17_VFX_BiteEffect_07_1
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 338
+        width: 38
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d5b663b4d206610800000000000000
+      internalID: 1612338467657440618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_17_VFX_BiteEffect_07_2
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 297
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735d5ad8b03cf4ae0800000000000000
+      internalID: -1562816091285760713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_17_VFX_BiteEffect_07_3
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 258
+        width: 54
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b4243c4d147bce0800000000000000
+      internalID: -1389569577955734655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_17_VFX_BiteEffect_07_4
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 129
+        width: 174
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435bee2a09231aea0800000000000000
+      internalID: -5863349643069442764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_17_VFX_BiteEffect_07_5
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 233
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ff635448012f760800000000000000
+      internalID: 7490067290553515782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_17_VFX_BiteEffect_07_6
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 201
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bc944aa5724a5d0800000000000000
+      internalID: -3052271377193514223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_17_VFX_BiteEffect_07_7
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 210
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91300479147505a80800000000000000
+      internalID: -8480182159116598503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_17_VFX_BiteEffect_07_8
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 216
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665df704ae0768b10800000000000000
+      internalID: 1983396837310059878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_17_VFX_BiteEffect_07_9
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 175
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9089f860597da6190800000000000000
+      internalID: -7968319555618498551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_17_VFX_BiteEffect_07_10
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 188
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a55899a8c9156750800000000000000
+      internalID: 6297468003576993192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_17_VFX_BiteEffect_07_11
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 167
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579a9ed56813c48e0800000000000000
+      internalID: -1707935705509287563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_17_VFX_BiteEffect_07_12
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 157
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c32341ffd2197830800000000000000
+      internalID: 4069304491340669896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AbyssHound_17_VFX_BiteEffect_07_13
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 130
+        width: 45
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e0abc5a48ba0710800000000000000
+      internalID: 1660342042162236929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AbyssHound_17_VFX_BiteEffect_07_0: 703436000300754092
+      AbyssHound_17_VFX_BiteEffect_07_1: 1612338467657440618
+      AbyssHound_17_VFX_BiteEffect_07_10: 6297468003576993192
+      AbyssHound_17_VFX_BiteEffect_07_11: -1707935705509287563
+      AbyssHound_17_VFX_BiteEffect_07_12: 4069304491340669896
+      AbyssHound_17_VFX_BiteEffect_07_13: 1660342042162236929
+      AbyssHound_17_VFX_BiteEffect_07_2: -1562816091285760713
+      AbyssHound_17_VFX_BiteEffect_07_3: -1389569577955734655
+      AbyssHound_17_VFX_BiteEffect_07_4: -5863349643069442764
+      AbyssHound_17_VFX_BiteEffect_07_5: 7490067290553515782
+      AbyssHound_17_VFX_BiteEffect_07_6: -3052271377193514223
+      AbyssHound_17_VFX_BiteEffect_07_7: -8480182159116598503
+      AbyssHound_17_VFX_BiteEffect_07_8: 1983396837310059878
+      AbyssHound_17_VFX_BiteEffect_07_9: -7968319555618498551
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
