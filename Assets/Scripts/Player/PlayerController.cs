@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 using System.Collections;
 using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
@@ -183,6 +183,13 @@ public class PlayerController : MonoBehaviour
         jump =
             inputActions.Player.Jump.triggered;
 
+        if (!jump && Keyboard.current != null)
+        {
+            jump = Keyboard.current.spaceKey.wasPressedThisFrame ||
+                   Keyboard.current.wKey.wasPressedThisFrame ||
+                   Keyboard.current.upArrowKey.wasPressedThisFrame;
+        }
+
         // =====================================================
         // DASH
         // =====================================================
@@ -194,7 +201,13 @@ public class PlayerController : MonoBehaviour
         // ATTACK
         // =====================================================
 
-        if (inputActions.Player.Attack.triggered)
+        bool attackPressed = inputActions.Player.Attack.triggered;
+        if (!attackPressed && Keyboard.current != null && Keyboard.current.jKey.wasPressedThisFrame)
+            attackPressed = true;
+        if (!attackPressed && Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame)
+            attackPressed = true;
+
+        if (attackPressed)
         {
             if (isAttacking)
             {
@@ -541,12 +554,23 @@ public class PlayerController : MonoBehaviour
 
     void GroundCheck()
     {
-        isGrounded =
-            Physics2D.OverlapCircle(
-                groundCheck.position,
-                groundRadius,
-                groundLayer
-            );
+        float r = Mathf.Max(groundRadius, 0.35f);
+        isGrounded = Physics2D.OverlapCircle(groundCheck.position, r, groundLayer);
+        if (!isGrounded)
+        {
+            Collider2D[] hits = Physics2D.OverlapCircleAll(groundCheck.position, r);
+            foreach (var h in hits)
+            {
+                if (h != null && !h.isTrigger && h.gameObject != gameObject && !h.transform.IsChildOf(transform))
+                {
+                    if (h.CompareTag("Ground") || Mathf.Abs(rb.linearVelocity.y) < 0.05f)
+                    {
+                        isGrounded = true;
+                        break;
+                    }
+                }
+            }
+        }
     }
 
     // =========================================================
