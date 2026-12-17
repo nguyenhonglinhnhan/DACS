@@ -66,11 +66,9 @@ public static class FrostWolfHealthBarBuilder
             var old = root.GetComponentInChildren<BossUI.SharedWorldHealthBar>(true);
             if (old) UnityEngine.Object.DestroyImmediate(old.gameObject);
             if (!controller.healthBar)
-            {
                 controller.healthBar = InstantiateBar(root.transform);
-                controller.healthBar.transform.localPosition = new Vector3(0, 2.1f, 0);
-                controller.healthBar.transform.localScale = Vector3.one * (2.5f / 1024f);
-            }
+            controller.healthBar.transform.localPosition = new Vector3(0, 2.8f, 0);
+            controller.healthBar.transform.localScale = Vector3.one * (3.3f / 1024f);
             PrefabUtility.SaveAsPrefabAsset(root, WolfPath);
         }
         finally { PrefabUtility.UnloadPrefabContents(root); }

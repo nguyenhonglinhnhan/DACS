@@ -61,6 +61,37 @@ public class AdaptiveBrain : MonoBehaviour
 
     PlayerActionTracker tracker;
     bool warnedNoTracker;
+    float sharedRetreatReady, sharedCounterReady;
+
+    /// <summary>One brain per enemy; prefab settings can override the defaults.</summary>
+    public static AdaptiveBrain For(Component owner)
+    {
+        var brain = owner.GetComponent<AdaptiveBrain>();
+        if (!brain)
+        {
+            brain = owner.gameObject.AddComponent<AdaptiveBrain>();
+            brain.showDebug = false;
+        }
+        return brain;
+    }
+
+    /// <summary>Call at a safe decision point. The caller validates and executes the action.</summary>
+    public LearnedAction EvaluateDecision(Transform target, float distance, float hpRatio,
+        float attackRange, bool canDodge, bool canCounter, bool canRetreat)
+    {
+        if (!isActiveAndEnabled || !useAdaptiveAI || !target || distance > decisionRange)
+            return LearnedAction.Default;
+        SetTarget(target);
+        if (!tracker) return LearnedAction.Default;
+        var result = Decide(distance, hpRatio, attackRange,
+            canDodge, canCounter && Time.time >= sharedCounterReady,
+            canRetreat && Time.time >= sharedRetreatReady);
+        if (result == LearnedAction.Dodge)
+            dodgeCooldownTimer = Mathf.Max(0f, dodgeCooldown);
+        if (result == LearnedAction.Retreat) sharedRetreatReady = Time.time + Mathf.Max(1f, dodgeCooldown);
+        if (result == LearnedAction.Counter) sharedCounterReady = Time.time + Mathf.Max(.5f, dodgeCooldown * .5f);
+        return result;
+    }
     float thinkTimer;
     float dodgeCooldownTimer;
     float lastSeenActionTime;
@@ -78,6 +109,7 @@ public class AdaptiveBrain : MonoBehaviour
     void OnValidate() { ApplyPreset(); }
     void Start()
     {
+        if (!showDebug) return;
         string stamp = System.DateTime.Now.ToString("yyyyMMdd_HHmmss");
         logPath = System.IO.Path.Combine(Application.persistentDataPath, $"brain_log_{name}_{stamp}.csv");
         if (!System.IO.File.Exists(logPath))
@@ -88,6 +120,12 @@ public class AdaptiveBrain : MonoBehaviour
     void LogDecision(LearnedAction best, PlayerAction predicted, float prob, bool bySeq,
                   float sDef, float sDodge, float sCounter, float sRetreat, string reason)
     {
+        if (!showDebug) return;
+        if (string.IsNullOrEmpty(logPath))
+        {
+            logPath = System.IO.Path.Combine(Application.persistentDataPath, $"brain_log_{GetInstanceID()}.csv");
+            System.IO.File.AppendAllText(logPath, "time,decision\n");
+        }
         var m = tracker.Model;
         string line =
             $"{Time.time:F2},{m.SampleCount:F1},{m.HasEnoughData}," +
@@ -135,9 +173,18 @@ public class AdaptiveBrain : MonoBehaviour
     {
         if (target == null) return;
 
+        var found = target.GetComponentInParent<PlayerActionTracker>();
+        if (!found) found = target.GetComponentInChildren<PlayerActionTracker>();
+        if (tracker != found)
+        {
+            tracker = found;
+            hasPending = false;
+            lastSeenActionTime = 0f;
+            playerVelX = 0f;
+            if (tracker) lastPlayerX = tracker.transform.position.x;
+        }
         if (tracker == null)
         {
-            tracker = target.GetComponentInParent<PlayerActionTracker>();
             if (tracker == null)
             {
                 if (showDebug && !warnedNoTracker)
@@ -223,7 +270,8 @@ public class AdaptiveBrain : MonoBehaviour
     }
 
     /// <summary>Chấm điểm các hành động dựa trên tình huống, chọn điểm cao nhất.</summary>
-    LearnedAction Decide(float dist, float hpRatio, float attackRange)
+    LearnedAction Decide(float dist, float hpRatio, float attackRange,
+        bool canDodge = true, bool canCounter = true, bool canRetreat = true)
     {
         // Thỉnh thoảng cố ý bỏ lỡ cơ hội cho giống người thật
         if (Random.value < mistakeChance) return LearnedAction.Default;
@@ -231,7 +279,7 @@ public class AdaptiveBrain : MonoBehaviour
         float meleeProb = 0f;
         bool recovering = tracker.IsRecovering;            // người chơi đang hở
         bool close = dist <= threatRange;                  // người chơi với tới được boss
-        bool dodgeReady = allowDodge && dodgeCooldownTimer <= 0f;
+        bool dodgeReady = allowDodge && canDodge && dodgeCooldownTimer <= 0f;
 
         // --- Dự đoán (chỉ khi đã có đủ dữ liệu học) ---
         PlayerAction predicted = default;
@@ -250,7 +298,7 @@ public class AdaptiveBrain : MonoBehaviour
         if (recovering)
         {
             // Người chơi đang hở -> phản đòn (không cần dữ liệu học, chỉ cần đủ gần)
-            if (allowCounter && dist <= attackRange * 1.5f)
+            if (allowCounter && canCounter && dist <= attackRange * 1.5f)
                 sCounter = counterWeight;
         }
         else
@@ -272,7 +320,7 @@ public class AdaptiveBrain : MonoBehaviour
                 sDodge = dodgeWeight * Mathf.Lerp(0.7f, 1f, Mathf.Max(prob, meleeProb));
 
             // Hay đỡ đòn -> lùi lại chờ
-            if (allowRetreat && trust && predicted == PlayerAction.Block)
+            if (allowRetreat && canRetreat && trust && predicted == PlayerAction.Block)
                 sRetreat = retreatWeight * prob;
         }
 
@@ -283,7 +331,7 @@ public class AdaptiveBrain : MonoBehaviour
         // Máu thấp -> thận trọng hơn
         if (hpRatio < 0.3f)
         {
-            if (allowRetreat && !recovering) sRetreat += 20f;
+            if (allowRetreat && canRetreat && !recovering && close) sRetreat += 20f;
             if (sDodge > 0f) sDodge += 15f;
         }
 

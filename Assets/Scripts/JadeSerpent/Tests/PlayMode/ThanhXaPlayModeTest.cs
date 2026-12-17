@@ -12,7 +12,12 @@ public sealed class ThanhXaPlayModeTest
     [UnityTest]
     public IEnumerator CheckCombatAndAdaptation()
     {
-        return RunCheck("Run");
+        var scene = EditorSceneManager.LoadSceneInPlayMode("Assets/JadeSerpent/Editor/Tests/ThanhXaCombatCheck.unity",
+            new LoadSceneParameters(LoadSceneMode.Single));
+        while (!scene.isLoaded) yield return null;
+        yield return null;
+        var run = RunCheck("Run");
+        while (run.MoveNext()) yield return run.Current;
     }
 
     [UnityTest]

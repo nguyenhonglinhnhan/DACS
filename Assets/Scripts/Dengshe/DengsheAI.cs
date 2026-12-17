@@ -171,6 +171,10 @@ public class DengsheAI : MonoBehaviour
             return;
         }
 
+        var response=AdaptiveBrain.For(this).EvaluateDecision(target.transform,distance,
+            boss.Hp/Mathf.Max(1f,boss.MaxHp),biteRange,true,distance<=biteRange,false);
+        if(response==LearnedAction.Dodge && boss.RequestAction(13))return;
+        if(response==LearnedAction.Counter && boss.RequestAction(7))return;
         if (distance <= biteRange && Random.value < defenseChance && boss.RequestAction(12)) return;
         if (distance <= biteRange && Random.value < dodgeChance && boss.RequestAction(13)) return;
         if (distance <= tailRange && Time.time >= nextTail && boss.RequestAction(9))

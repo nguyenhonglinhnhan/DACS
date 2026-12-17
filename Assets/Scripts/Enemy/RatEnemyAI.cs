@@ -167,6 +167,16 @@ public class RatEnemyAI : MonoBehaviour
             return;
         }
 
+        var response=AdaptiveBrain.For(this).EvaluateDecision(player,dist,
+            currentHP/(float)Mathf.Max(1,maxHP),attackRange,false,true,true);
+        if(response==LearnedAction.Retreat)
+        {
+            defenseUntil=Time.time+Mathf.Min(defenseDuration,.6f);
+            currentState=State.Defense;
+            Stop();
+            return;
+        }
+        if(response==LearnedAction.Counter){StartAttack();attackLoopTimer=0;return;}
         attackLoopTimer += Time.deltaTime;
 
         // Nếu hồ sơ chung cho thấy Player đánh dồn dập, Rat ưu tiên phản công nhanh hơn.

@@ -441,7 +441,7 @@ namespace JadeSerpentGame
             movement = GetComponent<JadeSerpentMovement>();
             combat = GetComponent<JadeSerpentCombat>();
             body = GetComponent<Rigidbody2D>();
-            brain = GetComponent<AdaptiveBrain>();
+            brain = AdaptiveBrain.For(this);
         }
 
         private void Start()

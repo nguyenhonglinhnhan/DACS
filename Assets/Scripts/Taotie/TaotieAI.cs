@@ -48,7 +48,6 @@ namespace TaotieBoss {
         int healDamage;
         float entered,duration,nextDecision,recoveryUntil,lastReaction,warningUntil,stunLength;
         float dodgeEnd, nextRoar, jumpGoalX, plannedJumpVx;
-        bool hasRoared;
         TaotieAction? action, pendingOutcome;
         readonly HashSet<string> seen=new HashSet<string>();
         bool Red=>health.Red;
@@ -110,7 +109,7 @@ namespace TaotieBoss {
             if(!initialized)return;
             CancelAction(false);vfx.ClearAll();health.ResetHealth();poise.ResetPoise();combat.ResetCombat();adaptive.ResetObservations();
             transform.position=home;movement.ResetMotor();enrage.SetBase();
-            healBaseUsed=healRedUsed=deathSignaled=hasAggro=hasRoared=false;lastReaction=-999;nextRoar=0;nextDecision=0;
+            healBaseUsed=healRedUsed=deathSignaled=hasAggro=false;lastReaction=-999;nextRoar=Time.time+18f;nextDecision=0;
             if(TargetAlive) movement.SetFacing(TargetDirection);
             Active=false;State=TaotieState.Dormant;SetMotion(TaotieState.Idle,1,true);anim.speed=1;
             ActionToken++;
@@ -118,7 +117,7 @@ namespace TaotieBoss {
         public void Activate(){
             if(!initialized||Active||health.Dead)return;
             if(TargetAlive) movement.SetFacing(TargetDirection);
-            Active=true;health.EncounterActive=true;anim.speed=1;Enter(TaotieState.Spawn,1,1,true);Activated?.Invoke();
+            Active=true;health.EncounterActive=true;anim.speed=1;nextRoar=Time.time+18f;Enter(TaotieState.Spawn,1,1,true);Activated?.Invoke();
         }
         public void ObservePlayer(TaotiePlayerAction a){
             if(Active && !health.Dead && Distance <= config.detection)adaptive.Observe(a);
@@ -312,9 +311,14 @@ namespace TaotieBoss {
                 combat.ClearCombo();movement.Stop();Enter(TaotieState.Turn,.5f,1,true);return;
             }
             if (TryPressureReaction()) return;
-            if(!hasRoared || (Time.time>=nextRoar && Distance>3 && Distance<8 && UnityEngine.Random.value<.08f)){
-                hasRoared=true;nextRoar=Time.time+18;movement.Stop();combat.ClearCombo();Enter(TaotieState.Roar,.8f,1,true);return;
+            if(Time.time>=nextRoar && Distance>3 && Distance<8 && UnityEngine.Random.value<.08f){
+                nextRoar=Time.time+18;movement.Stop();combat.ClearCombo();Enter(TaotieState.Roar,.8f,1,true);return;
             }
+            var response=AdaptiveBrain.For(this).EvaluateDecision(target.TargetTransform,Distance,health.Ratio,
+                config.Get(TaotieAction.Bite).Range(Red),Eligible(TaotieAction.Dodge),
+                Eligible(TaotieAction.Bite),false);
+            if(response==LearnedAction.Dodge){StartAction(TaotieAction.Dodge,false);return;}
+            if(response==LearnedAction.Counter){StartAction(TaotieAction.Bite,false);return;}
             if(combat.TryNext(out var queued)){
                 if(queued!=combat.LastAttack && Eligible(queued)){StartAction(queued,false);return;}combat.ClearCombo();
             }
@@ -353,7 +357,7 @@ namespace TaotieBoss {
                 combat.ClearCombo();
             }
             switch(State){
-                case TaotieState.Spawn:if(ClipComplete()||TimedOut){if(!ClipComplete())WarnMissing();Recover(0);}return;
+                case TaotieState.Spawn:if(ClipComplete()||TimedOut){if(!ClipComplete())WarnMissing();Recover(.15f);}return;
                 case TaotieState.Enrage:if(ClipComplete()||TimedOut){if(!ClipComplete())WarnMissing();CommitEnrage();}return;
                 case TaotieState.Death:if(ClipComplete()||TimedOut){if(!ClipComplete())WarnMissing();Win();}return;
                 case TaotieState.Warning:
@@ -374,7 +378,7 @@ namespace TaotieBoss {
                     if(leftGround&&movement.Grounded&&Elapsed>.2f){movement.Stop();Enter(TaotieState.Landing,.5f,1,true);}
                     else if((!jumpIssued&&TimedOut)||Elapsed>5){WarnMissing();Recover(Rest);}return;
                 case TaotieState.Turn:
-                    if(ClipComplete()){movement.SetFacing(-movement.Facing);Recover(0);}
+                    if(ClipComplete()){movement.SetFacing(-movement.Facing);Recover(.15f);}
                     else if(TimedOut){WarnMissing();Recover(Rest);}return;
                 case TaotieState.DevourStart:
                     if(ClipComplete()&&skills.PullStarted){Enter(TaotieState.DevourHold,skills.PullTime,Red?1.15f:1,true);}

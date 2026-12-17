@@ -247,6 +247,7 @@ namespace JadeSerpentGame.Editor
 
         private static IEnumerator Run()
         {
+            CheckSharedBrain();
             var source = AssetDatabase.LoadAssetAtPath<GameObject>(JadeSerpentCombatBuilder.Actor);
             var config = UnityEngine.Object.Instantiate(source.GetComponent<JadeSerpentRig>().config);
             // Các phép đo sát thương dùng vị trí cố định. Tuần tra được kiểm tra riêng.
@@ -257,6 +258,38 @@ namespace JadeSerpentGame.Editor
                 while (checks.MoveNext()) yield return checks.Current;
             }
             finally { UnityEngine.Object.Destroy(config); }
+        }
+
+        private static void CheckSharedBrain()
+        {
+            var player = new GameObject("BrainTestPlayer");
+            var enemy = new GameObject("BrainTestEnemy");
+            player.SetActive(false);
+            var tracker = player.AddComponent<PlayerActionTracker>();
+            tracker.useSaveFile = false;
+            tracker.showDebug = false;
+            player.SetActive(true);
+            try
+            {
+                var brain = AdaptiveBrain.For(enemy.transform);
+                brain.mistakeChance = 0f;
+                for (int i = 0; i < 8; i++) tracker.Record(PlayerAction.Melee);
+                Expect(brain.EvaluateDecision(player.transform, 1f, 1f, 2f, true, false, false) == LearnedAction.Dodge,
+                    "Bộ não chung chọn né khi người chơi thường đánh gần");
+                Expect(brain.EvaluateDecision(player.transform, 1f, 1f, 2f, true, false, false) == LearnedAction.Default,
+                    "Bộ não chung tôn trọng hồi chiêu né");
+                tracker.Record(PlayerAction.Melee, 1f, 0, 0f);
+                Expect(brain.EvaluateDecision(player.transform, 1f, 1f, 2f, false, true, false) == LearnedAction.Counter,
+                    "Bộ não chung phản đòn khi người chơi hồi chiêu");
+                brain.useAdaptiveAI = false;
+                Expect(brain.EvaluateDecision(player.transform, 1f, 1f, 2f, true, true, true) == LearnedAction.Default,
+                    "Có thể tắt bộ não thích nghi");
+            }
+            finally
+            {
+                UnityEngine.Object.Destroy(player);
+                UnityEngine.Object.Destroy(enemy);
+            }
         }
 
         private static IEnumerator RunCombat(JadeSerpentConfig combatConfig)

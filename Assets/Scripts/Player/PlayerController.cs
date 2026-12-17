@@ -151,9 +151,11 @@ public class PlayerController : MonoBehaviour, ITaotieTarget
         sr = GetComponent<SpriteRenderer>();
         tracker = GetComponent<PlayerActionTracker>();
         if (tracker == null) tracker = GetComponentInChildren<PlayerActionTracker>();
-        if (tracker == null) tracker = Object.FindFirstObjectByType<PlayerActionTracker>();
         if (tracker == null)
-            Debug.LogError("[Player] Không tìm thấy PlayerActionTracker! Hãy gắn vào Player.");
+        {
+            tracker = gameObject.AddComponent<PlayerActionTracker>();
+            tracker.showDebug = false;
+        }
         // Khởi tạo Input System
         inputActions = new PlayerInputActions();
 
@@ -314,10 +316,10 @@ public class PlayerController : MonoBehaviour, ITaotieTarget
 
         hitBox.transform.localPosition = pos;
     }
-    void Track(PlayerAction action, float recovery = 0f, int dodgeDir = 0)
+    void Track(PlayerAction action, float recovery = 0f, int dodgeDir = 0, float activeTime = .1f)
     {
         if (tracker == null) return;
-        tracker.Record(action, recovery, dodgeDir);
+        tracker.Record(action, recovery, dodgeDir, activeTime);
     }
     // =========================================================
     // JUMP
@@ -331,7 +333,7 @@ public class PlayerController : MonoBehaviour, ITaotieTarget
                 rb.linearVelocity.x,
                 jumpForce
             );
-            //Track(PlayerAction.Jump);
+            Track(PlayerAction.Jump);
             CombatAction?.Invoke(TaotiePlayerAction.Jump);
         }
 
@@ -486,7 +488,8 @@ public class PlayerController : MonoBehaviour, ITaotieTarget
         float recovery = isAirAttack
         ? 0.46f
         : 0.07f + GetAttackDuration(comboStep) + 0.15f;
-        Track(PlayerAction.Melee, recovery);
+        Track(PlayerAction.Melee, recovery, 0,
+            isAirAttack ? .28f : .07f + GetAttackDuration(comboStep));
         // Lưu hồ sơ vào bộ nhớ AI chung trước khi báo cho quái trong Scene hiện tại.
         // Các quái ở Scene sau cũng sẽ dùng được thống kê này.
         MonsterLearningDirector.RecordPlayerAttack(transform, comboStep, isAirAttack);

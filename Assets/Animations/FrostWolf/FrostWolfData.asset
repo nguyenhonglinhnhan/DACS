@@ -25,8 +25,8 @@ MonoBehaviour:
   criticalMultiplier: 1.5
   walkSpeed: 2
   runSpeed: 6.5
-  detectionRange: 10
-  chaseRange: 15
+  detectionRange: 22
+  chaseRange: 24
   patrolRange: 6
   verticalDetection: 3
   alertSeconds: 0.6

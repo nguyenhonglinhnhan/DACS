@@ -38,7 +38,7 @@ namespace JadeSerpentGame.Editor
 
             float min = origin, max = origin;
             bool movedLeft = false, movedRight = false, animated = false;
-            float until = Time.time + 9.4f;
+            float until = Time.time + 12f;
             while (Time.time < until)
             {
                 min = Mathf.Min(min, body.position.x);

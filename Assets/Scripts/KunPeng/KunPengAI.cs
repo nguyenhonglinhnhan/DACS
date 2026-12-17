@@ -15,6 +15,10 @@ public sealed class KunPengAI : MonoBehaviour
     [SerializeField, Min(0.1f)] private float flySpeed = 3.2f;
     [SerializeField, Min(0.1f)] private float landingSpeed = 4f;
     [SerializeField, Min(0.1f)] private float stopDistance = 2.2f;
+    [SerializeField, Min(0.1f)] private float evadeThreatRange = 3.5f;
+    [SerializeField, Min(0.1f)] private float evadeDistance = 0.8f;
+    [SerializeField, Min(0.1f)] private float evadeCooldown = 1.25f;
+    [SerializeField, Min(0.1f)] private float evadeDuration = 0.25f;
 
     [Header("Tấn công")]
     [SerializeField, Min(0.1f)] private float attackRange = 7.5f;
@@ -47,6 +51,7 @@ public sealed class KunPengAI : MonoBehaviour
     [SerializeField] private bool dead;
 
     private Rigidbody2D body;
+    private Collider2D bodyCollider;
     private Animator animator;
     private SpriteRenderer sprite;
     private KunPengHealth health;
@@ -60,6 +65,7 @@ public sealed class KunPengAI : MonoBehaviour
     private bool actionStateEntered;
     private bool hitApplied;
     private bool isLanding;
+    private bool takingOff;
     private float nextAttackTime;
     private float nextFeatherTime;
     private float nextPillarTime;
@@ -71,6 +77,8 @@ public sealed class KunPengAI : MonoBehaviour
     private int facing = 1;
     private AttackKind currentAttack;
     private bool enraged;
+    private float evadeUntil;
+    private float nextReactiveEvadeTime;
 
     public bool IsDead => dead;
     // HUD dùng đúng tín hiệu phát hiện Player của AI, kể cả khi KunPeng đã bay xa điểm xuất phát.
@@ -82,6 +90,7 @@ public sealed class KunPengAI : MonoBehaviour
     private void Awake()
     {
         body = GetComponent<Rigidbody2D>();
+        bodyCollider = GetComponent<Collider2D>();
         animator = GetComponentInChildren<Animator>();
         sprite = GetComponentInChildren<SpriteRenderer>();
         health = GetComponent<KunPengHealth>();
@@ -96,7 +105,7 @@ public sealed class KunPengAI : MonoBehaviour
 
     private void Start()
     {
-        homePosition = body.position;
+        homePosition = FindGroundedHomePosition();
         FindPlayer();
         EnsurePlayerAdapter();
         if (target) Face(target.position.x - body.position.x);
@@ -131,14 +140,14 @@ public sealed class KunPengAI : MonoBehaviour
 
         UpdatePlayerHabits();
         CheckEnrage();
-        float distanceFromHome = Vector2.Distance(homePosition, target.position);
-        if (!alerted && distanceFromHome <= detectRange)
+        float distanceToTarget = Vector2.Distance(body.position, target.position);
+        if (!alerted && distanceToTarget <= detectRange)
         {
             alerted = true;
             BeginTakeoff();
             return;
         }
-        else if (alerted && Vector2.Distance(body.position, target.position) > loseRange)
+        else if (alerted && distanceToTarget > loseRange)
         {
             GoIdleOrLand();
             return;
@@ -150,7 +159,16 @@ public sealed class KunPengAI : MonoBehaviour
             BeginTakeoff();
             return;
         }
+        if (takingOff) return;
         Face(target.position.x - body.position.x);
+
+        float horizontal = Mathf.Abs(target.position.x - body.position.x);
+        float vertical = Mathf.Abs(target.position.y - body.position.y);
+        float distance = Vector2.Distance(body.position, target.position);
+        if (Time.time < evadeUntil) return;
+
+        // Né theo áp lực cự ly gần mỗi frame, không đợi hết hồi chiêu tấn công.
+        if (TryReactiveEvade(horizontal, vertical)) return;
 
         if (actionRunning)
         {
@@ -173,11 +191,23 @@ public sealed class KunPengAI : MonoBehaviour
             else return;
         }
 
-        float horizontal = Mathf.Abs(target.position.x - body.position.x);
-        float vertical = Mathf.Abs(target.position.y - body.position.y);
-        float distance = Vector2.Distance(body.position, target.position);
         if (Time.time >= nextAttackTime && vertical <= attackHeightRange && distance <= skillRange)
         {
+            var response = AdaptiveBrain.For(this).EvaluateDecision(target,distance,
+                health && health.MaxHealth>0 ? (float)health.CurrentHealth/health.MaxHealth : 1f,
+                attackRange,true,false,true);
+            if (response == LearnedAction.Dodge || response == LearnedAction.Retreat)
+            {
+                float away = body.position.x >= target.position.x ? 1f : -1f;
+                Vector2 destination = body.position + Vector2.right * away * .8f;
+                if (!Physics2D.Linecast(body.position,destination,groundMask).collider)
+                {
+                    evadeUntil = Time.time + .25f;
+                    MoveTowards(destination,flySpeed);
+                    animator.SetBool("Moving",true);
+                    return;
+                }
+            }
             AttackKind selected = ChooseComboMove(horizontal, distance);
             if (selected != AttackKind.None)
             {
@@ -188,15 +218,82 @@ public sealed class KunPengAI : MonoBehaviour
 
         if (distance > stopDistance)
         {
-            Vector2 desired = (Vector2)target.position + Vector2.up * hoverOffset;
+            Vector2 desired = new Vector2(target.position.x, AttackableHoverY());
             MoveTowards(desired, flySpeed * (enraged ? 1.2f : 1f));
             animator.SetBool("Moving", true);
         }
         else
         {
-            hasMoveTarget = false;
-            animator.SetBool("Moving", false);
+            float hoverY = AttackableHoverY();
+            if (Mathf.Abs(body.position.y - hoverY) > .08f)
+            {
+                MoveTowards(new Vector2(body.position.x, hoverY), flySpeed);
+                animator.SetBool("Moving", true);
+            }
+            else
+            {
+                hasMoveTarget = false;
+                animator.SetBool("Moving", false);
+            }
         }
+    }
+
+    private bool TryReactiveEvade(float horizontal, float vertical)
+    {
+        if (Time.time < nextReactiveEvadeTime || horizontal > evadeThreatRange ||
+            vertical > attackHeightRange || !IsPlayerClosingInOrSwinging())
+            return false;
+
+        // Không hủy Hurt/Knockback/Enrage; chỉ cho phép ngắt đòn đánh của chính KunPeng.
+        if (actionRunning && !IsAttackAnimationActive()) return false;
+
+        float away = body.position.x >= target.position.x ? 1f : -1f;
+        Vector2 destination = body.position + Vector2.right * away * evadeDistance;
+        if (Physics2D.Linecast(body.position, destination, groundMask).collider)
+        {
+            away = -away;
+            destination = body.position + Vector2.right * away * evadeDistance;
+            if (Physics2D.Linecast(body.position, destination, groundMask).collider)
+                return false;
+        }
+
+        if (actionRunning)
+        {
+            actionRunning = false;
+            actionStateEntered = false;
+            hitApplied = true;
+            currentAttack = AttackKind.None;
+            animator.ResetTrigger("Attack");
+            animator.ResetTrigger("Skill1");
+            animator.ResetTrigger("Skill2");
+            animator.Play("Base Layer.Fly", 0, 0f);
+        }
+
+        nextReactiveEvadeTime = Time.time + evadeCooldown;
+        evadeUntil = Time.time + evadeDuration;
+        MoveTowards(destination, flySpeed);
+        animator.SetBool("Moving", true);
+        return true;
+    }
+
+    private bool IsPlayerClosingInOrSwinging()
+    {
+        Rigidbody2D playerBody = target.GetComponent<Rigidbody2D>();
+        float horizontalVelocity = playerBody ? playerBody.linearVelocity.x : 0f;
+        float towardKunPeng = Mathf.Sign(body.position.x - target.position.x);
+        bool closingIn = Mathf.Abs(horizontalVelocity) >= 0.45f &&
+                         Mathf.Sign(horizontalVelocity) == towardKunPeng;
+
+        PlayerActionTracker tracker = target.GetComponentInParent<PlayerActionTracker>();
+        if (!tracker) tracker = target.GetComponentInChildren<PlayerActionTracker>();
+        return closingIn || (tracker && tracker.IsSwinging);
+    }
+
+    private bool IsAttackAnimationActive()
+    {
+        AnimatorStateInfo state = animator.GetCurrentAnimatorStateInfo(0);
+        if (IsCurrentAttackState(state)) return true;
+        return animator.IsInTransition(0) && IsCurrentAttackState(animator.GetNextAnimatorStateInfo(0));
     }
 
     private void FixedUpdate()
@@ -218,10 +315,11 @@ public sealed class KunPengAI : MonoBehaviour
             animator.SetBool("Airborne", false);
             return;
         }
-        if (delta.sqrMagnitude <= 0.01f)
+        if (delta.sqrMagnitude <= (isLanding ? 0.0016f : 0.01f))
         {
             body.linearVelocity = Vector2.zero;
             hasMoveTarget = false;
+            takingOff = false;
         }
         else
         {
@@ -314,17 +412,46 @@ public sealed class KunPengAI : MonoBehaviour
         if (airborne || dead) return;
         airborne = true;
         isLanding = false;
+        takingOff = true;
         animator.SetBool("Airborne", true);
         animator.ResetTrigger("Takeoff");
         animator.SetTrigger("Takeoff");
         Vector2 origin = body.position;
-        float raise = Mathf.Max(flightHeight, 1.5f);
-        MoveTowards(origin + Vector2.up * raise, flySpeed);
+        float ceiling = homePosition.y + Mathf.Max(0.1f, flightHeight);
+        float desiredY = Mathf.Clamp(AttackableHoverY(), homePosition.y, ceiling);
+        MoveTowards(new Vector2(origin.x, desiredY), flySpeed);
+    }
+
+    private Vector2 FindGroundedHomePosition()
+    {
+        Vector2 home = body.position;
+        if (groundMask.value == 0 || !bodyCollider) return home;
+        float bottomFromBody = bodyCollider.bounds.min.y - body.position.y;
+        Vector2 rayOrigin = new Vector2(body.position.x, bodyCollider.bounds.max.y + 0.05f);
+        RaycastHit2D floor = Physics2D.Raycast(rayOrigin, Vector2.down, 100f, groundMask);
+        if (floor.collider) home.y = floor.point.y - bottomFromBody;
+        return home;
+    }
+
+    private float AttackableHoverY()
+    {
+        float desiredY = target.position.y + hoverOffset;
+        var player = target.GetComponentInParent<PlayerController>();
+        if (player && player.hitBox && bodyCollider)
+        {
+            // Leave a small overlap so a standing melee hitbox reaches the body.
+            float bottomFromBody = bodyCollider.bounds.min.y - body.position.y;
+            desiredY = Mathf.Min(desiredY, player.hitBox.bounds.max.y - bottomFromBody - 0.7f);
+        }
+        return Mathf.Max(homePosition.y, desiredY);
     }
 
     private void GoIdleOrLand()
     {
         alerted = false;
+        // Keep the current landing target until FixedUpdate reaches the home height.
+        if (isLanding) return;
+        takingOff = false;
         actionRunning = false;
         actionStateEntered = false;
         hitApplied = true;

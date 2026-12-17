@@ -300,6 +300,10 @@ public sealed class AbyssHoundController : MonoBehaviour
         if (visible && Time.time >= nextDecision)
         {
             nextDecision = Time.time + .18f;
+            var response = AdaptiveBrain.For(this).EvaluateDecision(target,d,health.Ratio,stats.biteRange,
+                Ready(HoundState.Dodge) && move.Grounded,Ready(HoundState.BiteAttack) && d<=stats.biteRange,false);
+            if(response==LearnedAction.Dodge){Enter(HoundState.Dodge);return;}
+            if(response==LearnedAction.Counter){Enter(HoundState.BiteAttack);return;}
             var choice = ai.Choose(d, move.Grounded, move.Safe(move.Facing), stats, adaptive, Ready);
             if (choice != HoundState.Run)
             {

@@ -28,8 +28,8 @@ public static class NewMonstersSetup
         try
         {
             var bar = FrostWolfHealthBarBuilder.InstantiateBar(wolfRoot.transform);
-            bar.transform.localPosition = new Vector3(0, 2.1f, 0);
-            bar.transform.localScale = Vector3.one * (2.5f / 832f);
+            bar.transform.localPosition = new Vector3(0, 2.8f, 0);
+            bar.transform.localScale = Vector3.one * (3.3f / 1024f);
             wolfRoot.GetComponent<FrostWolfController>().healthBar = bar;
             PrefabUtility.SaveAsPrefabAsset(wolfRoot, FrostPrefab);
         }

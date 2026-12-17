@@ -74,6 +74,12 @@ namespace SG
             float dist=Distance;bool far=dist>settings.attackRange;
             if(dist>settings.skillRange){Move(facing*settings.chaseSpeed);return;}
             if(counterUntil>Time.time&&!far){counterUntil=0;Begin(ActionId.CounterAttack);return;}
+            var response=AdaptiveBrain.For(this).EvaluateDecision(player.transform,dist,
+                Health/Mathf.Max(1f,settings.maxHealth),settings.attackRange,
+                Time.time>=cooldown[(int)ActionId.Dodge] && groundMask.value!=0,
+                !far && Time.time>=cooldown[(int)ActionId.CounterAttack],false);
+            if(response==LearnedAction.Dodge){Begin(ActionId.Dodge);return;}
+            if(response==LearnedAction.Counter){Begin(ActionId.CounterAttack);return;}
             choices.Clear();scores.Clear();
             float melee=learn?memory.Habit(PlayerHabit.Melee):0,ranged=learn?memory.Habit(PlayerHabit.Ranged):0,
                 dodge=learn?memory.Habit(PlayerHabit.Dodge):0,block=learn?memory.Habit(PlayerHabit.Block):0,jump=learn?memory.Habit(PlayerHabit.Jump):0;

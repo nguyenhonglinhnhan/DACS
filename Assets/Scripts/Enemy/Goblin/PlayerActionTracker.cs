@@ -69,7 +69,7 @@ public class PlayerActionTracker : MonoBehaviour
     // =============== GHI NHẬN HÀNH ĐỘNG ===============
     public void Record(PlayerAction action, float recoveryTime = 0f, int dodgeDir = 0,float activeTime = 0.1f)
     {
-        Debug.Log($"[Tracker] Ghi nhận: {action}");
+        if (showDebug) Debug.Log($"[Tracker] Ghi nhận: {action}");
         float dist = boss ? Vector2.Distance(transform.position, boss.position) : 3f;
         Model.Record(action, dist, dodgeDir);
         LastAction = action;

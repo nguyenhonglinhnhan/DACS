@@ -9,8 +9,8 @@ namespace FrostGame.Enemies
         IDamageable receiver;
         float nextDecision,nextScan,patrolPauseUntil,lastSeen;
         int patrolDirection=1;
-        bool returning;
-        public void ResetAI(){Target=null;receiver=null;returning=false;nextDecision=nextScan=patrolPauseUntil=lastSeen=0;patrolDirection=1;}
+        bool returning,holdingAttackDistance;
+        public void ResetAI(){Target=null;receiver=null;returning=holdingAttackDistance=false;nextDecision=nextScan=patrolPauseUntil=lastSeen=0;patrolDirection=1;}
         bool Valid()=>Target&&receiver!=null&&receiver.IsAlive;
         void Scan(FrostWolfController wolf)
         {
@@ -32,13 +32,22 @@ namespace FrostGame.Enemies
             if(!m.Grounded){wolf.SetLocomotion(WolfState.Idle,0);return;}
             if(returning)
             {
+                if(!Valid())
+                {
+                    Target=null;receiver=null;Scan(wolf);
+                }
+                if(Valid())
+                {
+                    returning=false;holdingAttackDistance=false;lastSeen=Time.time;
+                    PlayerBehaviorTracker.RecordEncounter();wolf.Enter(WolfState.Alert);return;
+                }
                 float dx=wolf.Home.x-transform.position.x;
                 if(Mathf.Abs(dx)<.35f){returning=false;patrolPauseUntil=Time.time+d.patrolPause;wolf.SetLocomotion(WolfState.Idle,0);return;}
                 int dir=dx>0?1:-1;
                 if(!m.CanWalk(dir)){returning=false;patrolPauseUntil=Time.time+d.patrolPause;wolf.SetLocomotion(WolfState.Idle,0);return;}
                 m.Face(dir);wolf.SetLocomotion(WolfState.Return,dir*d.walkSpeed);return;
             }
-            if(!Valid()){Target=null;receiver=null;Scan(wolf);if(Valid()){lastSeen=Time.time;PlayerBehaviorTracker.RecordEncounter();wolf.Enter(WolfState.Alert);return;}}
+            if(!Valid()){Target=null;receiver=null;holdingAttackDistance=false;Scan(wolf);if(Valid()){lastSeen=Time.time;PlayerBehaviorTracker.RecordEncounter();wolf.Enter(WolfState.Alert);return;}}
             if(!Valid())
             {
                 if(Time.time<patrolPauseUntil){wolf.SetLocomotion(WolfState.Idle,0);return;}
@@ -48,12 +57,20 @@ namespace FrostGame.Enemies
             }
             Vector2 delta=(Vector2)(Target.position-transform.position);float dist=Mathf.Abs(delta.x);int dirTo=delta.x>=0?1:-1;
             if(delta.magnitude>d.chaseRange||Vector2.Distance(wolf.Home,transform.position)>d.chaseRange||Mathf.Abs(delta.y)>d.verticalDetection*1.5f)
-            {Target=null;receiver=null;returning=true;wolf.SetLocomotion(WolfState.Idle,0);return;}
+            {Target=null;receiver=null;holdingAttackDistance=false;returning=true;wolf.SetLocomotion(WolfState.Idle,0);return;}
             m.Face(dirTo);bool line=m.ClearLine((Vector2)Target.position+Vector2.up*.5f);
-            if(line)lastSeen=Time.time;else if(Time.time-lastSeen>d.lostSightSeconds){Target=null;receiver=null;returning=true;wolf.SetLocomotion(WolfState.Idle,0);return;}
+            if(line)lastSeen=Time.time;else if(Time.time-lastSeen>d.lostSightSeconds){Target=null;receiver=null;holdingAttackDistance=false;returning=true;wolf.SetLocomotion(WolfState.Idle,0);return;}
             if(Time.time>=nextDecision)
             {
                 nextDecision=Time.time+Mathf.Max(.05f,d.decisionInterval);
+                var response=d.adaptiveAI ? AdaptiveBrain.For(this).EvaluateDecision(Target,dist,
+                    wolf.CurrentHealth/Mathf.Max(1f,d.maxHealth),d.attackRange,
+                    wolf.CanDodge && m.CanWalk(-dirTo),wolf.Attack.Ready && dist<=d.attackRange,false)
+                    : LearnedAction.Default;
+                if(line && Mathf.Abs(delta.y)<=d.attackHeight && response==LearnedAction.Dodge)
+                {wolf.Enter(WolfState.Dodge);return;}
+                if(line && Mathf.Abs(delta.y)<=d.attackHeight && response==LearnedAction.Counter && wolf.Pack.TryReserve(Target))
+                {wolf.Enter(WolfState.Attack);return;}
                 var p=PlayerBehaviorTracker.Profile;float a=d.adaptiveAI?d.adaptationStrength:0;
                 // Bounded historical weights; no reading of current inputs or guaranteed counters.
                 float skillChance=AdaptiveEnemyPolicy.PounceChance(p,a);
@@ -68,7 +85,9 @@ namespace FrostGame.Enemies
                 }
             }
             // Pack members not holding the attack token wait or approach without overlapping the target.
-            if(dist<=d.attackRange*.8f||!m.CanWalk(dirTo))wolf.SetLocomotion(WolfState.Idle,0);
+            if(dist<=d.attackRange*.8f)holdingAttackDistance=true;
+            else if(dist>=d.attackRange*.95f)holdingAttackDistance=false;
+            if(holdingAttackDistance||!m.CanWalk(dirTo))wolf.SetLocomotion(WolfState.Idle,0);
             else wolf.SetLocomotion(WolfState.Chase,dirTo*d.runSpeed*wolf.Pack.SpeedFactor(d.packRadius,d.packSpeedBonus));
         }
     }

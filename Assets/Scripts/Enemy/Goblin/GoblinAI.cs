@@ -90,7 +90,7 @@ public class GoblinAI : MonoBehaviour
         anim = GetComponent<Animator>();
         col = GetComponent<CapsuleCollider2D>();
         enemyHealth = GetComponent<EnemyHealth>();
-        brain = GetComponent<AdaptiveBrain>();
+        brain = AdaptiveBrain.For(this);
 
         if (enemyHealth == null)
         {

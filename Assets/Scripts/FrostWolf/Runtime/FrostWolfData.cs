@@ -9,7 +9,7 @@ namespace FrostGame.Enemies
         [Range(0,1)] public float knockbackResistance=.15f,stunResistance=.10f;
         public int experience=35,goldMin=15,goldMax=25;
         [Range(0,1)] public float criticalRate=.10f; public float criticalMultiplier=1.5f;
-        [Header("Movement")] public float walkSpeed=2,runSpeed=6.5f,detectionRange=10,chaseRange=15,patrolRange=6,verticalDetection=3;
+        [Header("Movement")] public float walkSpeed=2,runSpeed=6.5f,detectionRange=22,chaseRange=24,patrolRange=6,verticalDetection=3;
         public float alertSeconds=.6f,spawnSeconds=.75f,patrolPause=.6f,decisionInterval=.15f,lostSightSeconds=2;
         [Header("Attack")] public float attackPhysical=15,attackIce=5,attackRange=1.8f,attackCooldown=1.5f,attackSlow=.10f,attackSlowSeconds=2;
         public float attackWindup=1f/3f,attackDuration=8f/12f,attackHeight=1.4f;

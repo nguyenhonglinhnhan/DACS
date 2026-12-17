@@ -29,6 +29,7 @@ namespace FrostGame.Enemies
         float entered,desiredX,defenseReady,dodgeReady,stunTime,knockX,dodgeStartX;bool dodgeLaunched;int mist,defenseFx;bool deathFx,rewarded,initialized;
         public bool CanDefend=>Time.time>=defenseReady;public bool CanDodge=>Time.time>=dodgeReady&&Movement.Grounded;
         float Elapsed=>Time.time-entered;
+        const float SpriteContentWidth=3.3f,SpriteContentTop=2.24f;
         void Awake()
         {
             Movement=GetComponent<FrostWolfMovement>();Combat=GetComponent<FrostWolfCombat>();AI=GetComponent<FrostWolfAI>();Attack=GetComponent<FrostWolfAttack>();Skill=GetComponent<FrostWolfSkill>();Pack=GetComponent<FrostWolfPackAI>();VFX=GetComponent<FrostWolfVFX>();Animation=GetComponent<FrostWolfAnimation>();
@@ -90,6 +91,24 @@ namespace FrostGame.Enemies
                 case WolfState.Stun:if(t>=stunTime)Enter(WolfState.Idle);break;
                 case WolfState.Dead:if(t>=data.dieDuration)DeathVFXEvent();if(t>=data.dieDuration+Mathf.Max(3,data.corpseSeconds))Destroy(gameObject);break;
             }
+        }
+        void LateUpdate()
+        {
+            if(!healthBar||Movement==null||!Movement.visual)return;
+            var visual=Movement.visual;
+            float rootScaleX=Mathf.Max(.0001f,Mathf.Abs(transform.lossyScale.x));
+            float rootScaleY=Mathf.Max(.0001f,Mathf.Abs(transform.lossyScale.y));
+            float visualScaleX=Mathf.Abs(visual.lossyScale.x);
+            float visualScaleY=Mathf.Abs(visual.lossyScale.y);
+            float canvasScaleX=SpriteContentWidth*visualScaleX/(1024f*rootScaleX);
+            float canvasScaleY=SpriteContentWidth*visualScaleX/(1024f*rootScaleY);
+            healthBar.transform.localScale=new Vector3(canvasScaleX,canvasScaleY,canvasScaleX);
+            float barHeight=256f*canvasScaleY*rootScaleY;
+            Vector3 position=healthBar.transform.position;
+            position.x=visual.position.x;
+            position.y=visual.position.y+SpriteContentTop*visualScaleY+.12f+barHeight*.5f;
+            position.z=transform.position.z;
+            healthBar.transform.position=position;
         }
         void FixedUpdate()
         {
