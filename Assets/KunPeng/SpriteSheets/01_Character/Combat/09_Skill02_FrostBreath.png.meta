@@ -1,0 +1,477 @@
+fileFormatVersion: 2
+guid: 1a6bdc9694263944e84acca36ba214ed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6983285614964678152
+    second: 09_Skill02_FrostBreath_0
+  - first:
+      213: -929814984322183813
+    second: 09_Skill02_FrostBreath_1
+  - first:
+      213: -4798235821366491008
+    second: 09_Skill02_FrostBreath_2
+  - first:
+      213: -4780930887577072503
+    second: 09_Skill02_FrostBreath_3
+  - first:
+      213: 1510704580337142472
+    second: 09_Skill02_FrostBreath_4
+  - first:
+      213: -2507777083448601066
+    second: 09_Skill02_FrostBreath_5
+  - first:
+      213: 4855694989384490211
+    second: 09_Skill02_FrostBreath_6
+  - first:
+      213: -6790948536429282003
+    second: 09_Skill02_FrostBreath_7
+  - first:
+      213: 3085275188199968858
+    second: 09_Skill02_FrostBreath_8
+  - first:
+      213: -4050284364056332768
+    second: 09_Skill02_FrostBreath_9
+  - first:
+      213: 3117483069242542578
+    second: 09_Skill02_FrostBreath_10
+  - first:
+      213: -6361170189910894928
+    second: 09_Skill02_FrostBreath_11
+  - first:
+      213: -8680542607379265444
+    second: KunPeng_Skill02_FrostBreath_00
+  - first:
+      213: -8343282506603755667
+    second: KunPeng_Skill02_FrostBreath_01
+  - first:
+      213: 4649335424245955822
+    second: KunPeng_Skill02_FrostBreath_02
+  - first:
+      213: 6477962262801145028
+    second: KunPeng_Skill02_FrostBreath_03
+  - first:
+      213: -3402993227393613503
+    second: KunPeng_Skill02_FrostBreath_04
+  - first:
+      213: 6176878599679843309
+    second: KunPeng_Skill02_FrostBreath_05
+  - first:
+      213: 8765022965822296027
+    second: KunPeng_Skill02_FrostBreath_06
+  - first:
+      213: 322428802942470342
+    second: KunPeng_Skill02_FrostBreath_07
+  - first:
+      213: -8867947811531673037
+    second: KunPeng_Skill02_FrostBreath_08
+  - first:
+      213: -4427125381937021182
+    second: KunPeng_Skill02_FrostBreath_09
+  - first:
+      213: -5662852375439354618
+    second: KunPeng_Skill02_FrostBreath_10
+  - first:
+      213: -3478144737393239656
+    second: KunPeng_Skill02_FrostBreath_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KunPeng_Skill02_FrostBreath_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3516, y: 0.5645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5804857d74888780800000000000000
+      internalID: -8680542607379265444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill02_FrostBreath_01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3516, y: 0.5645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67072dc3c4b63c80800000000000000
+      internalID: -8343282506603755667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill02_FrostBreath_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3516, y: 0.5645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eecf1d36fe1c58040800000000000000
+      internalID: 4649335424245955822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill02_FrostBreath_03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3516, y: 0.5645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ccd5a63b5856e950800000000000000
+      internalID: 6477962262801145028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill02_FrostBreath_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3516, y: 0.5645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141c42480b326c0d0800000000000000
+      internalID: -3402993227393613503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill02_FrostBreath_05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3516, y: 0.5645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb11a22c5ea8b550800000000000000
+      internalID: 6176878599679843309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill02_FrostBreath_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3516, y: 0.5645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf8af5c2fd93a970800000000000000
+      internalID: 8765022965822296027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill02_FrostBreath_07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3516, y: 0.5645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c88db8b94f797400800000000000000
+      internalID: 322428802942470342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill02_FrostBreath_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3516, y: 0.5645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332b3f62378bee480800000000000000
+      internalID: -8867947811531673037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill02_FrostBreath_09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3516, y: 0.5645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f3789cbe0bf82c0800000000000000
+      internalID: -4427125381937021182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill02_FrostBreath_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3516, y: 0.5645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605d57284c18961b0800000000000000
+      internalID: -5662852375439354618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Skill02_FrostBreath_11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3516, y: 0.5645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89918421ac52bbfc0800000000000000
+      internalID: -3478144737393239656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      09_Skill02_FrostBreath_0: -6983285614964678152
+      09_Skill02_FrostBreath_1: -929814984322183813
+      09_Skill02_FrostBreath_10: 3117483069242542578
+      09_Skill02_FrostBreath_11: -6361170189910894928
+      09_Skill02_FrostBreath_2: -4798235821366491008
+      09_Skill02_FrostBreath_3: -4780930887577072503
+      09_Skill02_FrostBreath_4: 1510704580337142472
+      09_Skill02_FrostBreath_5: -2507777083448601066
+      09_Skill02_FrostBreath_6: 4855694989384490211
+      09_Skill02_FrostBreath_7: -6790948536429282003
+      09_Skill02_FrostBreath_8: 3085275188199968858
+      09_Skill02_FrostBreath_9: -4050284364056332768
+      KunPeng_Skill02_FrostBreath_00: -8680542607379265444
+      KunPeng_Skill02_FrostBreath_01: -8343282506603755667
+      KunPeng_Skill02_FrostBreath_02: 4649335424245955822
+      KunPeng_Skill02_FrostBreath_03: 6477962262801145028
+      KunPeng_Skill02_FrostBreath_04: -3402993227393613503
+      KunPeng_Skill02_FrostBreath_05: 6176878599679843309
+      KunPeng_Skill02_FrostBreath_06: 8765022965822296027
+      KunPeng_Skill02_FrostBreath_07: 322428802942470342
+      KunPeng_Skill02_FrostBreath_08: -8867947811531673037
+      KunPeng_Skill02_FrostBreath_09: -4427125381937021182
+      KunPeng_Skill02_FrostBreath_10: -5662852375439354618
+      KunPeng_Skill02_FrostBreath_11: -3478144737393239656
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

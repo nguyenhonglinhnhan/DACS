@@ -1,0 +1,477 @@
+fileFormatVersion: 2
+guid: 18832b49d18087d418943e0fb6bfe1b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3677304138643164051
+    second: 03_Fly_0
+  - first:
+      213: -5984686316021572024
+    second: 03_Fly_1
+  - first:
+      213: -1819149997072633208
+    second: 03_Fly_2
+  - first:
+      213: 105559450213895517
+    second: 03_Fly_3
+  - first:
+      213: -890640765547507555
+    second: 03_Fly_4
+  - first:
+      213: -1884693229833201013
+    second: 03_Fly_5
+  - first:
+      213: -2222486204371658707
+    second: 03_Fly_6
+  - first:
+      213: 2008181257054652659
+    second: 03_Fly_7
+  - first:
+      213: -5278593709471982105
+    second: 03_Fly_8
+  - first:
+      213: 3213773086961609914
+    second: 03_Fly_9
+  - first:
+      213: 5945760075251285343
+    second: 03_Fly_10
+  - first:
+      213: 7908929002458162302
+    second: 03_Fly_11
+  - first:
+      213: 3042069545735457784
+    second: KunPeng_Fly_00
+  - first:
+      213: -9102202155410420895
+    second: KunPeng_Fly_01
+  - first:
+      213: -2674759305842381781
+    second: KunPeng_Fly_02
+  - first:
+      213: 3806951931972106775
+    second: KunPeng_Fly_03
+  - first:
+      213: -7454488110284366783
+    second: KunPeng_Fly_04
+  - first:
+      213: 6036416355813113763
+    second: KunPeng_Fly_05
+  - first:
+      213: 4356790178776967087
+    second: KunPeng_Fly_06
+  - first:
+      213: 26254329676744358
+    second: KunPeng_Fly_07
+  - first:
+      213: 3428989513925521796
+    second: KunPeng_Fly_08
+  - first:
+      213: 385644000942100160
+    second: KunPeng_Fly_09
+  - first:
+      213: 8229075823393247926
+    second: KunPeng_Fly_10
+  - first:
+      213: 6480657425123452211
+    second: KunPeng_Fly_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KunPeng_Fly_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.2793, y: 0.3555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb889f522a973a20800000000000000
+      internalID: 3042069545735457784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Fly_01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.2793, y: 0.3555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b87fc7d5b7ea180800000000000000
+      internalID: -9102202155410420895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Fly_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.2793, y: 0.3555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c2893359851ead0800000000000000
+      internalID: -2674759305842381781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Fly_03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.2793, y: 0.3555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a3f2eac9205d430800000000000000
+      internalID: 3806951931972106775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Fly_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.2793, y: 0.3555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c902c2f865c8890800000000000000
+      internalID: -7454488110284366783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Fly_05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.2793, y: 0.3555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af399c71b8a5c350800000000000000
+      internalID: 6036416355813113763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Fly_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.2793, y: 0.3555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa769e6959d667c30800000000000000
+      internalID: 4356790178776967087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Fly_07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.2793, y: 0.3555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6c23a7c264d5000800000000000000
+      internalID: 26254329676744358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Fly_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.2793, y: 0.3555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481f11c9bc7369f20800000000000000
+      internalID: 3428989513925521796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Fly_09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.2793, y: 0.3555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce0ae5fc251a5500800000000000000
+      internalID: 385644000942100160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Fly_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.2793, y: 0.3555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b21c13acdc833270800000000000000
+      internalID: 8229075823393247926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Fly_11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.2793, y: 0.3555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3352b77979befe950800000000000000
+      internalID: 6480657425123452211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      03_Fly_0: -3677304138643164051
+      03_Fly_1: -5984686316021572024
+      03_Fly_10: 5945760075251285343
+      03_Fly_11: 7908929002458162302
+      03_Fly_2: -1819149997072633208
+      03_Fly_3: 105559450213895517
+      03_Fly_4: -890640765547507555
+      03_Fly_5: -1884693229833201013
+      03_Fly_6: -2222486204371658707
+      03_Fly_7: 2008181257054652659
+      03_Fly_8: -5278593709471982105
+      03_Fly_9: 3213773086961609914
+      KunPeng_Fly_00: 3042069545735457784
+      KunPeng_Fly_01: -9102202155410420895
+      KunPeng_Fly_02: -2674759305842381781
+      KunPeng_Fly_03: 3806951931972106775
+      KunPeng_Fly_04: -7454488110284366783
+      KunPeng_Fly_05: 6036416355813113763
+      KunPeng_Fly_06: 4356790178776967087
+      KunPeng_Fly_07: 26254329676744358
+      KunPeng_Fly_08: 3428989513925521796
+      KunPeng_Fly_09: 385644000942100160
+      KunPeng_Fly_10: 8229075823393247926
+      KunPeng_Fly_11: 6480657425123452211
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

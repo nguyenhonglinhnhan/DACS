@@ -1,0 +1,469 @@
+fileFormatVersion: 2
+guid: f12ca819792f20f41b7808639908cfe5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -424190435163929189
+    second: Dengshe_NEW_19_VFX_WingSlash_0
+  - first:
+      213: 1443137004140071325
+    second: Dengshe_NEW_19_VFX_WingSlash_1
+  - first:
+      213: -4250246280461206405
+    second: Dengshe_NEW_19_VFX_WingSlash_2
+  - first:
+      213: -3690434605017375735
+    second: Dengshe_NEW_19_VFX_WingSlash_3
+  - first:
+      213: -2121599391978769809
+    second: Dengshe_NEW_19_VFX_WingSlash_4
+  - first:
+      213: 6033614008946559766
+    second: Dengshe_NEW_19_VFX_WingSlash_5
+  - first:
+      213: 9020985612515563857
+    second: Dengshe_NEW_19_VFX_WingSlash_6
+  - first:
+      213: -1546557939486128772
+    second: Dengshe_NEW_19_VFX_WingSlash_7
+  - first:
+      213: 6942146235562887276
+    second: Dengshe_NEW_19_VFX_WingSlash_8
+  - first:
+      213: -9038369971803798497
+    second: Dengshe_NEW_19_VFX_WingSlash_9
+  - first:
+      213: -5210774330250050182
+    second: Dengshe_NEW_19_VFX_WingSlash_10
+  - first:
+      213: 3567696901757094031
+    second: Dengshe_NEW_19_VFX_WingSlash_11
+  - first:
+      213: 6061743501502475460
+    second: Dengshe_NEW_19_VFX_WingSlash_12
+  - first:
+      213: 4843855379953691776
+    second: Dengshe_NEW_19_VFX_WingSlash_13
+  - first:
+      213: -8243919326877614852
+    second: Dengshe_NEW_19_VFX_WingSlash_14
+  - first:
+      213: 4599147691517086668
+    second: Dengshe_NEW_19_VFX_WingSlash_15
+  - first:
+      213: 7213934782900888822
+    second: Dengshe_NEW_19_VFX_WingSlash_16
+  - first:
+      213: 4516231876071917424
+    second: Dengshe_NEW_19_VFX_WingSlash_17
+  - first:
+      213: -4389496419282782106
+    second: Dengshe_NEW_19_VFX_WingSlash_18
+  - first:
+      213: 87957125577243214
+    second: Dengshe_NEW_19_VFX_WingSlash_19
+  - first:
+      213: 3219734985582842197
+    second: Dengshe_NEW_19_VFX_WingSlash_20
+  - first:
+      213: -5560008324977629850
+    second: Dengshe_NEW_19_VFX_WingSlash_21
+  - first:
+      213: 7361776902935360461
+    second: Dengshe_NEW_19_VFX_WingSlash_22
+  - first:
+      213: 220713010191505554
+    second: Dengshe_NEW_19_VFX_WingSlash_23
+  - first:
+      213: -2162636281488473950
+    second: Dengshe_NEW_19_VFX_WingSlash_24
+  - first:
+      213: 4048322635069895218
+    second: Dengshe_NEW_19_VFX_WingSlash_25
+  - first:
+      213: -8630985268058057107
+    second: Dengshe_NEW_19_VFX_WingSlash_26
+  - first:
+      213: 8965545279003636475
+    second: Dengshe_NEW_19_VFX_WingSlash_27
+  - first:
+      213: -8157920196769491346
+    second: Dengshe_NEW_19_VFX_WingSlash_28
+  - first:
+      213: -1386025324140527961
+    second: Dengshe_NEW_19_VFX_WingSlash_29
+  - first:
+      213: 1399732775835030495
+    second: Dengshe_NEW_19_VFX_WingSlash_30
+  - first:
+      213: 3822991919937151683
+    second: Dengshe_NEW_19_VFX_WingSlash_31
+  - first:
+      213: 6046406020565339320
+    second: Dengshe_NEW_19_VFX_WingSlash_32
+  - first:
+      213: 8664534740690541935
+    second: Dengshe_NEW_19_VFX_WingSlash_33
+  - first:
+      213: 6359735459492652218
+    second: Dengshe_NEW_19_VFX_WingSlash_34
+  - first:
+      213: -4863992068592670496
+    second: Dengshe_NEW_19_VFX_WingSlash_35
+  - first:
+      213: -6852062929290035850
+    second: Dengshe_NEW_19_VFX_WingSlash_01
+  - first:
+      213: 2496022274726506800
+    second: Dengshe_NEW_19_VFX_WingSlash_02
+  - first:
+      213: 6597911563254263045
+    second: Dengshe_NEW_19_VFX_WingSlash_03
+  - first:
+      213: 5519545265911918438
+    second: Dengshe_NEW_19_VFX_WingSlash_04
+  - first:
+      213: 7436174448327134965
+    second: Dengshe_NEW_19_VFX_WingSlash_05
+  - first:
+      213: 4119952348279441380
+    second: Dengshe_NEW_19_VFX_WingSlash_06
+  - first:
+      213: -491911974728632156
+    second: Dengshe_NEW_19_VFX_WingSlash_07
+  - first:
+      213: -5446614370194003316
+    second: Dengshe_NEW_19_VFX_WingSlash_08
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_19_VFX_WingSlash_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d7b01d11598e0a0800000000000000
+      internalID: -6852062929290035850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_19_VFX_WingSlash_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031398cc807a3a220800000000000000
+      internalID: 2496022274726506800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_19_VFX_WingSlash_03
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d663b0c9d709b50800000000000000
+      internalID: 6597911563254263045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_19_VFX_WingSlash_04
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f6e50fc2d599c40800000000000000
+      internalID: 5519545265911918438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_19_VFX_WingSlash_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe00602349923760800000000000000
+      internalID: 7436174448327134965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_19_VFX_WingSlash_06
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e78bb215d20d2930800000000000000
+      internalID: 4119952348279441380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_19_VFX_WingSlash_07
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8f98d4aa06c29f0800000000000000
+      internalID: -491911974728632156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_19_VFX_WingSlash_08
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a6c04761db964b0800000000000000
+      internalID: -5446614370194003316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_19_VFX_WingSlash_0: -424190435163929189
+      Dengshe_NEW_19_VFX_WingSlash_01: -6852062929290035850
+      Dengshe_NEW_19_VFX_WingSlash_02: 2496022274726506800
+      Dengshe_NEW_19_VFX_WingSlash_03: 6597911563254263045
+      Dengshe_NEW_19_VFX_WingSlash_04: 5519545265911918438
+      Dengshe_NEW_19_VFX_WingSlash_05: 7436174448327134965
+      Dengshe_NEW_19_VFX_WingSlash_06: 4119952348279441380
+      Dengshe_NEW_19_VFX_WingSlash_07: -491911974728632156
+      Dengshe_NEW_19_VFX_WingSlash_08: -5446614370194003316
+      Dengshe_NEW_19_VFX_WingSlash_1: 1443137004140071325
+      Dengshe_NEW_19_VFX_WingSlash_10: -5210774330250050182
+      Dengshe_NEW_19_VFX_WingSlash_11: 3567696901757094031
+      Dengshe_NEW_19_VFX_WingSlash_12: 6061743501502475460
+      Dengshe_NEW_19_VFX_WingSlash_13: 4843855379953691776
+      Dengshe_NEW_19_VFX_WingSlash_14: -8243919326877614852
+      Dengshe_NEW_19_VFX_WingSlash_15: 4599147691517086668
+      Dengshe_NEW_19_VFX_WingSlash_16: 7213934782900888822
+      Dengshe_NEW_19_VFX_WingSlash_17: 4516231876071917424
+      Dengshe_NEW_19_VFX_WingSlash_18: -4389496419282782106
+      Dengshe_NEW_19_VFX_WingSlash_19: 87957125577243214
+      Dengshe_NEW_19_VFX_WingSlash_2: -4250246280461206405
+      Dengshe_NEW_19_VFX_WingSlash_20: 3219734985582842197
+      Dengshe_NEW_19_VFX_WingSlash_21: -5560008324977629850
+      Dengshe_NEW_19_VFX_WingSlash_22: 7361776902935360461
+      Dengshe_NEW_19_VFX_WingSlash_23: 220713010191505554
+      Dengshe_NEW_19_VFX_WingSlash_24: -2162636281488473950
+      Dengshe_NEW_19_VFX_WingSlash_25: 4048322635069895218
+      Dengshe_NEW_19_VFX_WingSlash_26: -8630985268058057107
+      Dengshe_NEW_19_VFX_WingSlash_27: 8965545279003636475
+      Dengshe_NEW_19_VFX_WingSlash_28: -8157920196769491346
+      Dengshe_NEW_19_VFX_WingSlash_29: -1386025324140527961
+      Dengshe_NEW_19_VFX_WingSlash_3: -3690434605017375735
+      Dengshe_NEW_19_VFX_WingSlash_30: 1399732775835030495
+      Dengshe_NEW_19_VFX_WingSlash_31: 3822991919937151683
+      Dengshe_NEW_19_VFX_WingSlash_32: 6046406020565339320
+      Dengshe_NEW_19_VFX_WingSlash_33: 8664534740690541935
+      Dengshe_NEW_19_VFX_WingSlash_34: 6359735459492652218
+      Dengshe_NEW_19_VFX_WingSlash_35: -4863992068592670496
+      Dengshe_NEW_19_VFX_WingSlash_4: -2121599391978769809
+      Dengshe_NEW_19_VFX_WingSlash_5: 6033614008946559766
+      Dengshe_NEW_19_VFX_WingSlash_6: 9020985612515563857
+      Dengshe_NEW_19_VFX_WingSlash_7: -1546557939486128772
+      Dengshe_NEW_19_VFX_WingSlash_8: 6942146235562887276
+      Dengshe_NEW_19_VFX_WingSlash_9: -9038369971803798497
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,376 @@
+fileFormatVersion: 2
+guid: 636ba078ec8541e469c72573f495c08f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4088918219830810210
+    second: FrostWolf_14_VFX_Attack_0
+  - first:
+      213: -6025863474493742860
+    second: FrostWolf_14_VFX_Attack_1
+  - first:
+      213: -4160842562118957138
+    second: FrostWolf_14_VFX_Attack_2
+  - first:
+      213: 667738703767959674
+    second: FrostWolf_14_VFX_Attack_3
+  - first:
+      213: 9108428518763680898
+    second: FrostWolf_14_VFX_Attack_4
+  - first:
+      213: -5848042574487829525
+    second: FrostWolf_14_VFX_Attack_5
+  - first:
+      213: 6672668576962261198
+    second: FrostWolf_14_VFX_Attack_6
+  - first:
+      213: 2090510658899160793
+    second: FrostWolf_14_VFX_Attack_7
+  - first:
+      213: -6313416539375519448
+    second: FrostWolf_14_VFX_Attack_8
+  - first:
+      213: 8117951658922166795
+    second: FrostWolf_14_VFX_Attack_9
+  - first:
+      213: -2185857826562858121
+    second: FrostWolf_14_VFX_Attack_10
+  - first:
+      213: -134103749794414944
+    second: FrostWolf_14_VFX_Attack_11
+  - first:
+      213: -7373697792155485285
+    second: FrostWolf_14_VFX_Attack_12
+  - first:
+      213: -5325425049300740429
+    second: FrostWolf_14_VFX_Attack_13
+  - first:
+      213: 4706185498961047754
+    second: FrostWolf_14_VFX_Attack_14
+  - first:
+      213: 4327715860711393478
+    second: FrostWolf_14_VFX_Attack_15
+  - first:
+      213: -451305419185133959
+    second: FrostWolf_14_VFX_Attack_16
+  - first:
+      213: 4976588561227089932
+    second: FrostWolf_14_VFX_Attack_17
+  - first:
+      213: 6351734907688390673
+    second: FrostWolf_14_VFX_Attack_18
+  - first:
+      213: 24472944377028206
+    second: FrostWolf_14_VFX_Attack_19
+  - first:
+      213: -2669263807380676855
+    second: FrostWolf_14_VFX_Attack_20
+  - first:
+      213: -5719193915937823265
+    second: FrostWolf_14_VFX_Attack_21
+  - first:
+      213: 3178182592075331748
+    second: FrostWolf_14_VFX_Attack_22
+  - first:
+      213: 8375847664344793686
+    second: FrostWolf_14_VFX_Attack_23
+  - first:
+      213: -2167220787493668374
+    second: FrostWolf_14_VFX_Attack_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FrostWolf_14_VFX_Attack_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ac0fa527fec88e4b98f4d3c6df23897
+      internalID: 104027065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWolf_14_VFX_Attack_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ee2ebea851b196449ae4342c53fcb6e
+      internalID: -1028449337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWolf_14_VFX_Attack_03
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f32df71833794de4d90b3609b0d83bc6
+      internalID: -1500984334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWolf_14_VFX_Attack_04
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b60d81a7c2ec6c4bad2e625adb13b63
+      internalID: 242311263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWolf_14_VFX_Attack_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1695f1afbafc4204b9d2adf62e30eaab
+      internalID: 1748531955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWolf_14_VFX_Attack_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e97b4365a4e55541984843b2402866b
+      internalID: 167534575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWolf_14_VFX_Attack_07
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dde8534ffbcea99449714e846a819fa6
+      internalID: 1454252212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWolf_14_VFX_Attack_08
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c147edb69d8142646bde2ed1146ea7d4
+      internalID: 643139226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e08533a24803ff249aea2f48feded059
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FrostWolf_14_VFX_Attack_01: 104027065
+      FrostWolf_14_VFX_Attack_02: -1028449337
+      FrostWolf_14_VFX_Attack_03: -1500984334
+      FrostWolf_14_VFX_Attack_04: 242311263
+      FrostWolf_14_VFX_Attack_05: 1748531955
+      FrostWolf_14_VFX_Attack_06: 167534575
+      FrostWolf_14_VFX_Attack_07: 1454252212
+      FrostWolf_14_VFX_Attack_08: 643139226
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

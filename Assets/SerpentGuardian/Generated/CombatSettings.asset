@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f8cf5cec4a632a4cba247a4f1a81b8d, type: 3}
+  m_Name: CombatSettings
+  m_EditorClassIdentifier: Assembly-CSharp::SG.SGSettings
+  maxHealth: 600
+  patrolSpeed: 1.4
+  chaseSpeed: 2.5
+  retreatSpeed: 4.5
+  aggroRange: 9
+  loseRange: 12
+  attackRange: 2.6
+  skillRange: 5.5
+  verticalTolerance: 1.6
+  patrolRadius: 3
+  thinkInterval: 0.22
+  blockDamageMultiplier: 0.25
+  exploration: 0.15
+  specialHealthThreshold: 0.55
+  attackDamage: 28
+  sweepDamage: 24
+  heavyDamage: 45
+  comboDamage: 19
+  counterDamage: 33
+  skillDamage: 38
+  specialDamage: 42
+  heavyCooldown: 5
+  comboCooldown: 7
+  skillCooldown: 8
+  specialCooldown: 14
+  guardCooldown: 2.2
+  dodgeCooldown: 3
+  recovery: 0.28
+  knockbackThreshold: 3
+  counterWindow: 1.25

@@ -1,0 +1,27 @@
+{
+  "canvas": [
+    1282,
+    307
+  ],
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "fillBoundsPixels": [
+    161,
+    154,
+    1167,
+    223
+  ],
+  "fillMinX": 0.12558502340093602,
+  "fillMaxX": 0.9102964118564743,
+  "layerOrderBottomToTop": [
+    "Background",
+    "Damage",
+    "Fill",
+    "Frame",
+    "Gem"
+  ],
+  "source": "image(7).webp",
+  "notes": "Background and Damage reconstructed; gem socket approximated; full from reference with background removed."
+}

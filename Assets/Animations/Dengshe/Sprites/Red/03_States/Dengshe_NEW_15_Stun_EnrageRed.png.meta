@@ -1,0 +1,357 @@
+fileFormatVersion: 2
+guid: 9c909c8db8e22074d8eb33a20807f361
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6523387226391841169
+    second: Dengshe_NEW_15_Stun_EnrageRed_0
+  - first:
+      213: 6780612992601227948
+    second: Dengshe_NEW_15_Stun_EnrageRed_1
+  - first:
+      213: -1746526537644969499
+    second: Dengshe_NEW_15_Stun_EnrageRed_2
+  - first:
+      213: -1756273548368761262
+    second: Dengshe_NEW_15_Stun_EnrageRed_3
+  - first:
+      213: -2452161873803949500
+    second: Dengshe_NEW_15_Stun_EnrageRed_4
+  - first:
+      213: -2380458381360300526
+    second: Dengshe_NEW_15_Stun_EnrageRed_5
+  - first:
+      213: -2558385631292654245
+    second: Dengshe_NEW_15_Stun_EnrageRed_6
+  - first:
+      213: -4046576282873079640
+    second: Dengshe_NEW_15_Stun_EnrageRed_7
+  - first:
+      213: -4327184872725929866
+    second: Dengshe_NEW_15_Stun_EnrageRed_01
+  - first:
+      213: -3843058412577450306
+    second: Dengshe_NEW_15_Stun_EnrageRed_02
+  - first:
+      213: -7085190042749553298
+    second: Dengshe_NEW_15_Stun_EnrageRed_03
+  - first:
+      213: -1331639707552651384
+    second: Dengshe_NEW_15_Stun_EnrageRed_04
+  - first:
+      213: -2690910707376888565
+    second: Dengshe_NEW_15_Stun_EnrageRed_05
+  - first:
+      213: -3897122097299125210
+    second: Dengshe_NEW_15_Stun_EnrageRed_06
+  - first:
+      213: -1021403466119467072
+    second: Dengshe_NEW_15_Stun_EnrageRed_07
+  - first:
+      213: 8558672763123075034
+    second: Dengshe_NEW_15_Stun_EnrageRed_08
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_15_Stun_EnrageRed_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6702abfd840c2f3c0800000000000000
+      internalID: -4327184872725929866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_15_Stun_EnrageRed_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb69e333cb6baaac0800000000000000
+      internalID: -3843058412577450306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_15_Stun_EnrageRed_03
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6537cfe1395cad90800000000000000
+      internalID: -7085190042749553298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_15_Stun_EnrageRed_04
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887e486cdb0158de0800000000000000
+      internalID: -1331639707552651384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_15_Stun_EnrageRed_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05618cf7f6f7aad0800000000000000
+      internalID: -2690910707376888565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_15_Stun_EnrageRed_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c0920b914aae9c0800000000000000
+      internalID: -3897122097299125210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_15_Stun_EnrageRed_07
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cfa89d85fe33d1f0800000000000000
+      internalID: -1021403466119467072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_15_Stun_EnrageRed_08
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad703c2488386c670800000000000000
+      internalID: 8558672763123075034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_15_Stun_EnrageRed_0: -6523387226391841169
+      Dengshe_NEW_15_Stun_EnrageRed_01: -4327184872725929866
+      Dengshe_NEW_15_Stun_EnrageRed_02: -3843058412577450306
+      Dengshe_NEW_15_Stun_EnrageRed_03: -7085190042749553298
+      Dengshe_NEW_15_Stun_EnrageRed_04: -1331639707552651384
+      Dengshe_NEW_15_Stun_EnrageRed_05: -2690910707376888565
+      Dengshe_NEW_15_Stun_EnrageRed_06: -3897122097299125210
+      Dengshe_NEW_15_Stun_EnrageRed_07: -1021403466119467072
+      Dengshe_NEW_15_Stun_EnrageRed_08: 8558672763123075034
+      Dengshe_NEW_15_Stun_EnrageRed_1: 6780612992601227948
+      Dengshe_NEW_15_Stun_EnrageRed_2: -1746526537644969499
+      Dengshe_NEW_15_Stun_EnrageRed_3: -1756273548368761262
+      Dengshe_NEW_15_Stun_EnrageRed_4: -2452161873803949500
+      Dengshe_NEW_15_Stun_EnrageRed_5: -2380458381360300526
+      Dengshe_NEW_15_Stun_EnrageRed_6: -2558385631292654245
+      Dengshe_NEW_15_Stun_EnrageRed_7: -4046576282873079640
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,357 @@
+fileFormatVersion: 2
+guid: 10ae3275399886c4fb2fde84d71ef54f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9139299931276323502
+    second: Dengshe_NEW_02_Hover_EnrageRed_0
+  - first:
+      213: -6782778680607615754
+    second: Dengshe_NEW_02_Hover_EnrageRed_1
+  - first:
+      213: 2507904256305385226
+    second: Dengshe_NEW_02_Hover_EnrageRed_2
+  - first:
+      213: -1548715787589731368
+    second: Dengshe_NEW_02_Hover_EnrageRed_3
+  - first:
+      213: 2601797020256016313
+    second: Dengshe_NEW_02_Hover_EnrageRed_4
+  - first:
+      213: 3841594431814862664
+    second: Dengshe_NEW_02_Hover_EnrageRed_5
+  - first:
+      213: 8044291880821394872
+    second: Dengshe_NEW_02_Hover_EnrageRed_6
+  - first:
+      213: -5041285138798415350
+    second: Dengshe_NEW_02_Hover_EnrageRed_7
+  - first:
+      213: -8066606583522530467
+    second: Dengshe_NEW_02_Hover_EnrageRed_01
+  - first:
+      213: 7831909063934338252
+    second: Dengshe_NEW_02_Hover_EnrageRed_02
+  - first:
+      213: 3240107715036623700
+    second: Dengshe_NEW_02_Hover_EnrageRed_03
+  - first:
+      213: 967052373445809235
+    second: Dengshe_NEW_02_Hover_EnrageRed_04
+  - first:
+      213: -2068687307234168265
+    second: Dengshe_NEW_02_Hover_EnrageRed_05
+  - first:
+      213: 8151574325420929594
+    second: Dengshe_NEW_02_Hover_EnrageRed_06
+  - first:
+      213: 4098820835921872437
+    second: Dengshe_NEW_02_Hover_EnrageRed_07
+  - first:
+      213: -6613050979447871861
+    second: Dengshe_NEW_02_Hover_EnrageRed_08
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_02_Hover_EnrageRed_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5bef4e0d08ad0090800000000000000
+      internalID: -8066606583522530467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_02_Hover_EnrageRed_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4e7f46cc780bc60800000000000000
+      internalID: 7831909063934338252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_02_Hover_EnrageRed_03
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453b2cccccc27fc20800000000000000
+      internalID: 3240107715036623700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_02_Hover_EnrageRed_04
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3549f6e8209ab6d00800000000000000
+      internalID: 967052373445809235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_02_Hover_EnrageRed_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732b2fcbadb8a43e0800000000000000
+      internalID: -2068687307234168265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_02_Hover_EnrageRed_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32b8eaf8a5302170800000000000000
+      internalID: 8151574325420929594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_02_Hover_EnrageRed_07
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536c71375dfe1e830800000000000000
+      internalID: 4098820835921872437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_02_Hover_EnrageRed_08
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86e570fb29b934a0800000000000000
+      internalID: -6613050979447871861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_02_Hover_EnrageRed_0: 9139299931276323502
+      Dengshe_NEW_02_Hover_EnrageRed_01: -8066606583522530467
+      Dengshe_NEW_02_Hover_EnrageRed_02: 7831909063934338252
+      Dengshe_NEW_02_Hover_EnrageRed_03: 3240107715036623700
+      Dengshe_NEW_02_Hover_EnrageRed_04: 967052373445809235
+      Dengshe_NEW_02_Hover_EnrageRed_05: -2068687307234168265
+      Dengshe_NEW_02_Hover_EnrageRed_06: 8151574325420929594
+      Dengshe_NEW_02_Hover_EnrageRed_07: 4098820835921872437
+      Dengshe_NEW_02_Hover_EnrageRed_08: -6613050979447871861
+      Dengshe_NEW_02_Hover_EnrageRed_1: -6782778680607615754
+      Dengshe_NEW_02_Hover_EnrageRed_2: 2507904256305385226
+      Dengshe_NEW_02_Hover_EnrageRed_3: -1548715787589731368
+      Dengshe_NEW_02_Hover_EnrageRed_4: 2601797020256016313
+      Dengshe_NEW_02_Hover_EnrageRed_5: 3841594431814862664
+      Dengshe_NEW_02_Hover_EnrageRed_6: 8044291880821394872
+      Dengshe_NEW_02_Hover_EnrageRed_7: -5041285138798415350
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

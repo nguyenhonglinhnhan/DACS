@@ -1,0 +1,521 @@
+fileFormatVersion: 2
+guid: e4b59ff1471e5ec4a955d5e1e1fb65f7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1896883508430542439
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_0
+  - first:
+      213: 1579584564489447616
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_1
+  - first:
+      213: 7320011561132982434
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_2
+  - first:
+      213: 5321005802082140374
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_3
+  - first:
+      213: 3806056840080190053
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_4
+  - first:
+      213: -3012175465902258671
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_5
+  - first:
+      213: 242952332055597860
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_6
+  - first:
+      213: -1981889565880866542
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_7
+  - first:
+      213: 7937197894012572733
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_8
+  - first:
+      213: -7385498028220480494
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_9
+  - first:
+      213: -5896094923885662053
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_10
+  - first:
+      213: -4415930139537516879
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_11
+  - first:
+      213: 7948573091180120048
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_12
+  - first:
+      213: 9033463888101555905
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_13
+  - first:
+      213: -4639656008469608506
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_14
+  - first:
+      213: 7109521749404388988
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_15
+  - first:
+      213: 2782550615869809238
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_16
+  - first:
+      213: -6734043396026315990
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_17
+  - first:
+      213: 3792946747908809857
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_18
+  - first:
+      213: -5507481752395542443
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_19
+  - first:
+      213: 5289197341833445151
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_20
+  - first:
+      213: -5130375765080074967
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_21
+  - first:
+      213: 8459121576920362082
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_22
+  - first:
+      213: -4431513759334748849
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_23
+  - first:
+      213: -5638332383773157075
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_24
+  - first:
+      213: -1732031401256485066
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_25
+  - first:
+      213: 2379180868488501595
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_26
+  - first:
+      213: -4509664972126298933
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_27
+  - first:
+      213: -8694991850680256607
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_28
+  - first:
+      213: -3265040366958438605
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_29
+  - first:
+      213: 7167266634655967932
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_30
+  - first:
+      213: 4817160523705006324
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_31
+  - first:
+      213: 660821399468840761
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_32
+  - first:
+      213: -6877742443709836420
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_33
+  - first:
+      213: -3270876097342385002
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_34
+  - first:
+      213: 5977841930136205544
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_35
+  - first:
+      213: 9143975484492845845
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_36
+  - first:
+      213: 7218477337922875997
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_37
+  - first:
+      213: 1201576704709484612
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_38
+  - first:
+      213: -5742679217211549393
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_39
+  - first:
+      213: 4552999656230532945
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_40
+  - first:
+      213: 4052378854367235140
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_41
+  - first:
+      213: 556109847126771310
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_42
+  - first:
+      213: 522657232552961979
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_43
+  - first:
+      213: -2193618538366563124
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_44
+  - first:
+      213: -4762739721555415859
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_45
+  - first:
+      213: -8936331133260372993
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_46
+  - first:
+      213: -5216130472547725627
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_47
+  - first:
+      213: -962740025949226362
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_48
+  - first:
+      213: -8713147036974944535
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_01
+  - first:
+      213: -7767814333775115536
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_02
+  - first:
+      213: 6024205378315942184
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_03
+  - first:
+      213: 7596982786744520191
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_04
+  - first:
+      213: -3983126085257105875
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_05
+  - first:
+      213: 4369713635542642885
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_06
+  - first:
+      213: 1589535261121060687
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_07
+  - first:
+      213: 5721118318269925285
+    second: Dengshe_NEW_23_VFX_Impact_EnrageRed_08
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_23_VFX_Impact_EnrageRed_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee6c512feea41780800000000000000
+      internalID: -8713147036974944535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_23_VFX_Impact_EnrageRed_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa8522e40e233490800000000000000
+      internalID: -7767814333775115536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_23_VFX_Impact_EnrageRed_03
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 829f48cbfd64a9350800000000000000
+      internalID: 6024205378315942184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_23_VFX_Impact_EnrageRed_04
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd0aa01897ed6960800000000000000
+      internalID: 7596982786744520191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_23_VFX_Impact_EnrageRed_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e68a0dde719b8c0800000000000000
+      internalID: -3983126085257105875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_23_VFX_Impact_EnrageRed_06
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c033b8566754ac30800000000000000
+      internalID: 4369713635542642885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_23_VFX_Impact_EnrageRed_07
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f1415f5e92f0610800000000000000
+      internalID: 1589535261121060687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_23_VFX_Impact_EnrageRed_08
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a785767cce756f40800000000000000
+      internalID: 5721118318269925285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_0: 1896883508430542439
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_01: -8713147036974944535
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_02: -7767814333775115536
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_03: 6024205378315942184
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_04: 7596982786744520191
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_05: -3983126085257105875
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_06: 4369713635542642885
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_07: 1589535261121060687
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_08: 5721118318269925285
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_1: 1579584564489447616
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_10: -5896094923885662053
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_11: -4415930139537516879
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_12: 7948573091180120048
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_13: 9033463888101555905
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_14: -4639656008469608506
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_15: 7109521749404388988
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_16: 2782550615869809238
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_17: -6734043396026315990
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_18: 3792946747908809857
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_19: -5507481752395542443
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_2: 7320011561132982434
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_20: 5289197341833445151
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_21: -5130375765080074967
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_22: 8459121576920362082
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_23: -4431513759334748849
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_24: -5638332383773157075
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_25: -1732031401256485066
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_26: 2379180868488501595
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_27: -4509664972126298933
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_28: -8694991850680256607
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_29: -3265040366958438605
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_3: 5321005802082140374
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_30: 7167266634655967932
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_31: 4817160523705006324
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_32: 660821399468840761
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_33: -6877742443709836420
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_34: -3270876097342385002
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_35: 5977841930136205544
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_36: 9143975484492845845
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_37: 7218477337922875997
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_38: 1201576704709484612
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_39: -5742679217211549393
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_4: 3806056840080190053
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_40: 4552999656230532945
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_41: 4052378854367235140
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_42: 556109847126771310
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_43: 522657232552961979
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_44: -2193618538366563124
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_45: -4762739721555415859
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_46: -8936331133260372993
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_47: -5216130472547725627
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_48: -962740025949226362
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_5: -3012175465902258671
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_6: 242952332055597860
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_7: -1981889565880866542
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_8: 7937197894012572733
+      Dengshe_NEW_23_VFX_Impact_EnrageRed_9: -7385498028220480494
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

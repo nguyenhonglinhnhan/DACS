@@ -1,0 +1,597 @@
+fileFormatVersion: 2
+guid: 1ee1a45784f7b514a95686a69459f751
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5871561286127542709
+    second: 14_Death_0
+  - first:
+      213: -1675422423870775285
+    second: 14_Death_1
+  - first:
+      213: 4680974320533113859
+    second: 14_Death_2
+  - first:
+      213: -3612186340577254493
+    second: 14_Death_3
+  - first:
+      213: -8387529067013221249
+    second: 14_Death_4
+  - first:
+      213: 8021948321572414648
+    second: 14_Death_5
+  - first:
+      213: -4494519833845963226
+    second: 14_Death_6
+  - first:
+      213: -7271541558828236538
+    second: 14_Death_7
+  - first:
+      213: -3332088918815971377
+    second: 14_Death_8
+  - first:
+      213: 8724136192159492195
+    second: 14_Death_9
+  - first:
+      213: -4480662119275997276
+    second: 14_Death_10
+  - first:
+      213: -5135767802770210414
+    second: 14_Death_11
+  - first:
+      213: -4233477966956904420
+    second: 14_Death_12
+  - first:
+      213: 6725107513623377331
+    second: 14_Death_13
+  - first:
+      213: 8692546886013666290
+    second: 14_Death_14
+  - first:
+      213: 855708025565514774
+    second: 14_Death_15
+  - first:
+      213: 5453439094023269420
+    second: KunPeng_Death_00
+  - first:
+      213: 7978414594739133510
+    second: KunPeng_Death_01
+  - first:
+      213: -7533837287471487602
+    second: KunPeng_Death_02
+  - first:
+      213: -1788477247766738860
+    second: KunPeng_Death_03
+  - first:
+      213: -4003522633575401519
+    second: KunPeng_Death_04
+  - first:
+      213: -5150653569381338686
+    second: KunPeng_Death_05
+  - first:
+      213: -1741105048048119635
+    second: KunPeng_Death_06
+  - first:
+      213: -5670167008910607795
+    second: KunPeng_Death_07
+  - first:
+      213: 4786415942631245559
+    second: KunPeng_Death_08
+  - first:
+      213: 6401809613635864866
+    second: KunPeng_Death_09
+  - first:
+      213: 6399347922932800383
+    second: KunPeng_Death_10
+  - first:
+      213: -5152723613400646349
+    second: KunPeng_Death_11
+  - first:
+      213: 4757808520142979061
+    second: KunPeng_Death_12
+  - first:
+      213: -4154552554895483882
+    second: KunPeng_Death_13
+  - first:
+      213: 5725950503973693139
+    second: KunPeng_Death_14
+  - first:
+      213: 1255951549253428408
+    second: KunPeng_Death_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KunPeng_Death_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3984, y: 0.5879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c2c7366f18eab40800000000000000
+      internalID: 5453439094023269420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Death_01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3984, y: 0.5879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cd73e6dc509be60800000000000000
+      internalID: 7978414594739133510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Death_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3984, y: 0.5879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e856bac27ee627790800000000000000
+      internalID: -7533837287471487602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Death_03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3984, y: 0.5879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458cefd3b6d0e27e0800000000000000
+      internalID: -1788477247766738860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Death_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3984, y: 0.5879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d770875061a078c0800000000000000
+      internalID: -4003522633575401519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Death_05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3984, y: 0.5879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c17de33ed33588b0800000000000000
+      internalID: -5150653569381338686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Death_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3984, y: 0.5879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0d37efe2a56d7e0800000000000000
+      internalID: -1741105048048119635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Death_07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3984, y: 0.5879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a7eb0b5258f41b0800000000000000
+      internalID: -5670167008910607795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Death_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3984, y: 0.5879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f64dc7b0f3cc6240800000000000000
+      internalID: 4786415942631245559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Death_09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3984, y: 0.5879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2294274ecebc7d850800000000000000
+      internalID: 6401809613635864866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Death_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3984, y: 0.5879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b1b8cd70d0fc850800000000000000
+      internalID: 6399347922932800383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Death_11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3984, y: 0.5879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33dbc758c29dd78b0800000000000000
+      internalID: -5152723613400646349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Death_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3984, y: 0.5879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fff27024a1270240800000000000000
+      internalID: 4757808520142979061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Death_13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3984, y: 0.5879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c53cc86701856c0800000000000000
+      internalID: -4154552554895483882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Death_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3984, y: 0.5879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d622de55a9a67f40800000000000000
+      internalID: 5725950503973693139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KunPeng_Death_15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.3984, y: 0.5879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b42a5c97490e6110800000000000000
+      internalID: 1255951549253428408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      14_Death_0: -5871561286127542709
+      14_Death_1: -1675422423870775285
+      14_Death_10: -4480662119275997276
+      14_Death_11: -5135767802770210414
+      14_Death_12: -4233477966956904420
+      14_Death_13: 6725107513623377331
+      14_Death_14: 8692546886013666290
+      14_Death_15: 855708025565514774
+      14_Death_2: 4680974320533113859
+      14_Death_3: -3612186340577254493
+      14_Death_4: -8387529067013221249
+      14_Death_5: 8021948321572414648
+      14_Death_6: -4494519833845963226
+      14_Death_7: -7271541558828236538
+      14_Death_8: -3332088918815971377
+      14_Death_9: 8724136192159492195
+      KunPeng_Death_00: 5453439094023269420
+      KunPeng_Death_01: 7978414594739133510
+      KunPeng_Death_02: -7533837287471487602
+      KunPeng_Death_03: -1788477247766738860
+      KunPeng_Death_04: -4003522633575401519
+      KunPeng_Death_05: -5150653569381338686
+      KunPeng_Death_06: -1741105048048119635
+      KunPeng_Death_07: -5670167008910607795
+      KunPeng_Death_08: 4786415942631245559
+      KunPeng_Death_09: 6401809613635864866
+      KunPeng_Death_10: 6399347922932800383
+      KunPeng_Death_11: -5152723613400646349
+      KunPeng_Death_12: 4757808520142979061
+      KunPeng_Death_13: -4154552554895483882
+      KunPeng_Death_14: 5725950503973693139
+      KunPeng_Death_15: 1255951549253428408
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

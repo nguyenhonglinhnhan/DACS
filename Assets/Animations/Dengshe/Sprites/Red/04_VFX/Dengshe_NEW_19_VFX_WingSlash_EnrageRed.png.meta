@@ -1,0 +1,469 @@
+fileFormatVersion: 2
+guid: 0f7c414892d7b8745a0c444ccac583a3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3420966430911573532
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_0
+  - first:
+      213: -6765176545466813830
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_1
+  - first:
+      213: 5436214629674001315
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_2
+  - first:
+      213: 6182867907129610875
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_3
+  - first:
+      213: -4230835822371087721
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_4
+  - first:
+      213: -2091008994255958516
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_5
+  - first:
+      213: -557543767494156848
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_6
+  - first:
+      213: -3037343676309074772
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_7
+  - first:
+      213: 2600116955201284378
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_8
+  - first:
+      213: 5355428918572066131
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_9
+  - first:
+      213: 1611830857883621053
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_10
+  - first:
+      213: -4638189380197650455
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_11
+  - first:
+      213: -3840223275685802120
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_12
+  - first:
+      213: -6997966268297904528
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_13
+  - first:
+      213: -2956104339129911447
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_14
+  - first:
+      213: 4112966444800849587
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_15
+  - first:
+      213: 3606017840764124205
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_16
+  - first:
+      213: 6436167341377255121
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_17
+  - first:
+      213: -6692717644951256257
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_18
+  - first:
+      213: 6789246896679238311
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_19
+  - first:
+      213: 7428594809244974934
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_20
+  - first:
+      213: 1236809465299626724
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_21
+  - first:
+      213: 2453337553395154041
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_22
+  - first:
+      213: 2338441712323365491
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_23
+  - first:
+      213: -7433127594441630468
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_24
+  - first:
+      213: 7394931742362614859
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_25
+  - first:
+      213: 278046691811408592
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_26
+  - first:
+      213: 2420919331383919610
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_27
+  - first:
+      213: -7755402375194894069
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_28
+  - first:
+      213: 7913013053363438973
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_29
+  - first:
+      213: 4281079103715914562
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_30
+  - first:
+      213: 1883374590508520137
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_31
+  - first:
+      213: 3075958448895885837
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_32
+  - first:
+      213: -9093722592649479495
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_33
+  - first:
+      213: -1043502689067308566
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_34
+  - first:
+      213: 8558252849840564788
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_35
+  - first:
+      213: 8880182696353644344
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_01
+  - first:
+      213: -6435463264498304260
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_02
+  - first:
+      213: 7107179448785325785
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_03
+  - first:
+      213: -2571344187480233254
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_04
+  - first:
+      213: -5186898373992368424
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_05
+  - first:
+      213: -7017779880440635812
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_06
+  - first:
+      213: -659655030076053662
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_07
+  - first:
+      213: 7411818504982142140
+    second: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_08
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fbab4fc1fbc3b70800000000000000
+      internalID: 8880182696353644344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfab08ae144a0b6a0800000000000000
+      internalID: -6435463264498304260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_03
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de4ecf9d06c1a260800000000000000
+      internalID: 7107179448785325785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_04
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adaa9f5c510c05cd0800000000000000
+      internalID: -2571344187480233254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d63224096f6408b0800000000000000
+      internalID: -5186898373992368424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_06
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ed37a6166db9e90800000000000000
+      internalID: -7017779880440635812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_07
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2676402ce3f68d6f0800000000000000
+      internalID: -659655030076053662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dengshe_NEW_19_VFX_WingSlash_EnrageRed_08
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc902929a11cd660800000000000000
+      internalID: 7411818504982142140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_0: 3420966430911573532
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_01: 8880182696353644344
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_02: -6435463264498304260
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_03: 7107179448785325785
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_04: -2571344187480233254
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_05: -5186898373992368424
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_06: -7017779880440635812
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_07: -659655030076053662
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_08: 7411818504982142140
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_1: -6765176545466813830
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_10: 1611830857883621053
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_11: -4638189380197650455
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_12: -3840223275685802120
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_13: -6997966268297904528
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_14: -2956104339129911447
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_15: 4112966444800849587
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_16: 3606017840764124205
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_17: 6436167341377255121
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_18: -6692717644951256257
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_19: 6789246896679238311
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_2: 5436214629674001315
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_20: 7428594809244974934
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_21: 1236809465299626724
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_22: 2453337553395154041
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_23: 2338441712323365491
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_24: -7433127594441630468
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_25: 7394931742362614859
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_26: 278046691811408592
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_27: 2420919331383919610
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_28: -7755402375194894069
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_29: 7913013053363438973
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_3: 6182867907129610875
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_30: 4281079103715914562
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_31: 1883374590508520137
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_32: 3075958448895885837
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_33: -9093722592649479495
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_34: -1043502689067308566
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_35: 8558252849840564788
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_4: -4230835822371087721
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_5: -2091008994255958516
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_6: -557543767494156848
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_7: -3037343676309074772
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_8: 2600116955201284378
+      Dengshe_NEW_19_VFX_WingSlash_EnrageRed_9: 5355428918572066131
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

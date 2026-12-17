@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b22cfb0825b3054ba9b2ee807bc64e8, type: 3}
+  m_Name: DefaultStats
+  m_EditorClassIdentifier: Assembly-CSharp::AbyssHoundStats
+  maxHP: 200
+  walkSpeed: 1.8
+  runSpeed: 5.5
+  dashSpeed: 14
+  dodgeSpeed: 7
+  pounceSpeed: 7
+  pounceLift: 5
+  detectRange: 8
+  loseRange: 12
+  patrolRange: 5
+  verticalRange: 1.6
+  biteDamage: 20
+  clawDamage: 28
+  pounceDamage: 35
+  dashDamage: 45
+  biteCooldown: 1.2
+  clawCooldown: 2
+  pounceCooldown: 4
+  dashCooldown: 7
+  howlCooldown: 12
+  dodgeCooldown: 4
+  biteRange: 1.5
+  clawRange: 2
+  pounceRange: 4.5
+  dashRange: 7
+  enrageThreshold: 0.3
+  enrageDamage: 1.3
+  enrageSpeed: 1.25
+  enrageAttackSpeed: 1.2
+  enrageCooldown: 0.8
+  stunDuration: 1.5
+  patrolPause: 1
+  attackGap: 0.25
+  experience: 35
+  gold: 15
