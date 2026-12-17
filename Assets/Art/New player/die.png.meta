@@ -1,0 +1,492 @@
+fileFormatVersion: 2
+guid: 12fdbcaad534950499ec0a8bcc38447a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7043857433834112054
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_0
+  - first:
+      213: -1043005748722486261
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_1
+  - first:
+      213: -5016838544602667990
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_2
+  - first:
+      213: 3355136656774506770
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_3
+  - first:
+      213: 2262720913338810084
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_4
+  - first:
+      213: -6499480204409673819
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_5
+  - first:
+      213: 8322374477667144387
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_6
+  - first:
+      213: -3702881610731347045
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_7
+  - first:
+      213: -251694577425135989
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_8
+  - first:
+      213: 8399942554042010823
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_9
+  - first:
+      213: -2485845892236374197
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_10
+  - first:
+      213: -1335552939192916182
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_11
+  - first:
+      213: -3246347283402969908
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_12
+  - first:
+      213: -4454603723303957400
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_13
+  - first:
+      213: 8173017263190869060
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_14
+  - first:
+      213: -421354304177863501
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_15
+  - first:
+      213: -8217883081924478931
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_16
+  - first:
+      213: 3014091046686403464
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_17
+  - first:
+      213: -3420910366068370019
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_18
+  - first:
+      213: 2438673541353864347
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_19
+  - first:
+      213: 3282621353339248134
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_20
+  - first:
+      213: 7206336423344323592
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_21
+  - first:
+      213: -5489990124864964614
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_22
+  - first:
+      213: -969621101078554157
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_23
+  - first:
+      213: 3328895057541426151
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_24
+  - first:
+      213: 1497690638938489063
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_25
+  - first:
+      213: -9116781640832952769
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_26
+  - first:
+      213: 7749998127483877636
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_27
+  - first:
+      213: -3608283583967786904
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_28
+  - first:
+      213: -1540301316810956749
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_29
+  - first:
+      213: 5284029402708595066
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_30
+  - first:
+      213: -7809930619797185710
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_31
+  - first:
+      213: 6035764268276150529
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_32
+  - first:
+      213: -5850406620789880731
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_33
+  - first:
+      213: 1323085321012835213
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_34
+  - first:
+      213: -4556584576365868868
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_35
+  - first:
+      213: -1348888888157459543
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_36
+  - first:
+      213: 8812503289338744891
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_37
+  - first:
+      213: -2691698506906047862
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_38
+  - first:
+      213: -2950495085818802897
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_39
+  - first:
+      213: 6596221071282458493
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_40
+  - first:
+      213: 284471915304802438
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_41
+  - first:
+      213: 2570283916593134378
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_42
+  - first:
+      213: -7829383134306728652
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_43
+  - first:
+      213: -5179686177356063902
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_44
+  - first:
+      213: -1770469792513728775
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_45
+  - first:
+      213: -5470281390312166228
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_46
+  - first:
+      213: 6457507067211222159
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_47
+  - first:
+      213: -7106515322349438518
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_48
+  - first:
+      213: 1914744698629528775
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_49
+  - first:
+      213: 3582619127873221730
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_50
+  - first:
+      213: 1356505293324582438
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_51
+  - first:
+      213: 6211654275385692531
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_52
+  - first:
+      213: 9048680884816276105
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_53
+  - first:
+      213: 1395458818779603042
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_54
+  - first:
+      213: -3839838346247940704
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_55
+  - first:
+      213: -6923219919299970016
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_56
+  - first:
+      213: -3364435721330898022
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_57
+  - first:
+      213: -7426909746524706578
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_58
+  - first:
+      213: 2012278660818654901
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_59
+  - first:
+      213: -4481667644032301236
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_60
+  - first:
+      213: -653764032048973199
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_61
+  - first:
+      213: 3039380970682731660
+    second: Xiao_Yan_death_animation_sequence_d6da2584_2K (1)_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 250
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: die_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 688
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd2a014296d32cd428102719642585db
+      internalID: -1291104340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: die_1
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 768
+        width: 688
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7e0e0412f69de544b5e48e1ecc6cfe9
+      internalID: -2139013186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: die_2
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 768
+        width: 688
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de56d42b7fcaa0a429459d5efef9425f
+      internalID: 680248971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: die_3
+      rect:
+        serializedVersion: 2
+        x: 2064
+        y: 768
+        width: 688
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d377f5c25a316e418c3a2bbcb4263a0
+      internalID: -1004175576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: die_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 688
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b20b0f7c71c9bfb4a9aad165bdeaf231
+      internalID: 19635969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: die_5
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 0
+        width: 688
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a39cad581eafa5e48906e337d826694a
+      internalID: -1395376850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: die_6
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 0
+        width: 688
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 610723d419c9ccf49af54187876e5026
+      internalID: -829413862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: die_7
+      rect:
+        serializedVersion: 2
+        x: 2064
+        y: 0
+        width: 688
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f94c1af6d7530c84589403793b3bd747
+      internalID: -1756053692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4ae5a2a62527cc44cb14b611e12e3cfb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":2.0},"gridSpriteSize":{"x":688.0,"y":768.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      die_0: -1291104340
+      die_1: -2139013186
+      die_2: 680248971
+      die_3: -1004175576
+      die_4: 19635969
+      die_5: -1395376850
+      die_6: -829413862
+      die_7: -1756053692
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
